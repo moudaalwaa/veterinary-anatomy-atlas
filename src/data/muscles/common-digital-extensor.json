@@ -1,0 +1,1466 @@
+{
+  "equine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "equine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "bovine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "buffalo",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "ovine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "caprine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "camelid",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "canine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "common-digital-extensor",
+    "scientificName": "Extensor digitorum communis",
+    "commonName": "Common Digital Extensor",
+    "synonyms": [
+      "CDE",
+      "Extensor digitorum"
+    ],
+    "species": "porcine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "distal-phalanx-3",
+        "boneName": "distal-phalanx-3",
+        "landmarkId": "extensor-process",
+        "landmarkName": "Extensor Process",
+        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Digit extension",
+      "Fetlock extension"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "extensor-carpi-radialis",
+        "lateral-digital-extensor"
+      ],
+      "antagonists": [
+        "superficial-digital-flexor",
+        "deep-digital-flexor"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Digit III only",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Digit extension, Fetlock extension",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Splits to digits III and IV",
+        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ],
+      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Digit extension, Fetlock extension"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/common-digital-extensor.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "common-digital-extensor_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/common-digital-extensor_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

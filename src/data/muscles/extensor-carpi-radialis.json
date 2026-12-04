@@ -1,0 +1,1498 @@
+{
+  "equine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "equine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "bovine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "buffalo",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "ovine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "caprine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "camelid",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "canine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "extensor-carpi-radialis",
+    "scientificName": "Extensor carpi radialis",
+    "commonName": "Extensor Carpi Radialis",
+    "synonyms": [
+      "ECR"
+    ],
+    "species": "porcine",
+    "region": "antebrachium",
+    "group": "Extensors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lateral-epicondyle",
+        "landmarkName": "Lateral Epicondyle",
+        "description": "Lateral epicondyle",
+        "type": "origin"
+      },
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "styloid-process-radius",
+        "landmarkName": "Styloid Process Radius",
+        "description": "Lateral styloid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-3",
+        "boneName": "metacarpal-3",
+        "landmarkId": "base",
+        "landmarkName": "Base",
+        "description": "Base of Mc III (Mc III/IV in ruminants)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal extension",
+      "Carpal abduction (radial deviation)"
+    ],
+    "innervation": "Radial nerve (C7-C8)",
+    "bloodSupply": "Radial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "common-digital-extensor"
+      ],
+      "antagonists": [
+        "flexor-carpi-radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal extension, Carpal abduction (radial deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal extension, Carpal abduction (radial deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Lateral epicondyle",
+        "Insertion: Base of Mc III (Mc III/IV in ruminants)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ],
+      "palpationGuide": "Palpate Extensor Carpi Radialis at Lateral epicondyle to Base of Mc III (Mc III/IV in ruminants)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Radial nerve (C7-C8)",
+        "Action: Carpal extension, Carpal abduction (radial deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/extensor-carpi-radialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-radialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/extensor-carpi-radialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

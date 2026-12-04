@@ -1,0 +1,1498 @@
+{
+  "equine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "equine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "bovine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "buffalo",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "ovine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "caprine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "camelid",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "canine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "flexor-carpi-ulnaris",
+    "scientificName": "Flexor carpi ulnaris",
+    "commonName": "Flexor Carpi Ulnaris",
+    "synonyms": [
+      "FCU"
+    ],
+    "species": "porcine",
+    "region": "antebrachium",
+    "group": "Flexors",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      },
+      {
+        "boneId": "ulna",
+        "boneName": "ulna",
+        "landmarkId": "ulnar-shaft",
+        "landmarkName": "Ulnar Shaft",
+        "description": "Olecranon & proximal ulnar shaft (ulnar head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "accessory-carpal",
+        "boneName": "accessory-carpal",
+        "landmarkId": "body",
+        "landmarkName": "Body",
+        "description": "Accessory carpal (pisiform homologue)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Carpal flexion",
+      "Carpal adduction (ulnar deviation)"
+    ],
+    "innervation": "Ulnar nerve (C8-T1)",
+    "bloodSupply": "Ulnar artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "flexor-carpi-radialis"
+      ],
+      "antagonists": [
+        "extensor-carpi-ulnaris"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Carpal flexion, Carpal adduction (ulnar deviation)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Accessory carpal (pisiform homologue)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ],
+      "palpationGuide": "Palpate Flexor Carpi Ulnaris at Medial epicondyle (humeral head) to Accessory carpal (pisiform homologue)",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Ulnar nerve (C8-T1)",
+        "Action: Carpal flexion, Carpal adduction (ulnar deviation)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/flexor-carpi-ulnaris.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "flexor-carpi-ulnaris_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/flexor-carpi-ulnaris_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

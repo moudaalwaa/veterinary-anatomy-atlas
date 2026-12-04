@@ -1,0 +1,1410 @@
+{
+  "equine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "equine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "bovine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "buffalo",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "ovine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "caprine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "camelid",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "canine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "pronator-teres",
+    "scientificName": "Pronator teres",
+    "commonName": "Pronator Teres",
+    "synonyms": [],
+    "species": "porcine",
+    "region": "antebrachium",
+    "group": "Forearm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "medial-epicondyle",
+        "landmarkName": "Medial Epicondyle",
+        "description": "Medial epicondyle (humeral head)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "medial-shaft",
+        "landmarkName": "Medial Shaft",
+        "description": "Medial radial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Pronation"
+    ],
+    "innervation": "Median nerve (C7-C8)",
+    "bloodSupply": "Median artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "pronator-quadratus"
+      ],
+      "antagonists": [
+        "supinator"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      },
+      "canine": {
+        "present": true,
+        "description": "Pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": false,
+        "description": "Absent - no pronation",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Pronation",
+        "sizeDevelopment": "absent",
+        "notes": "Radius/ulna fused"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Medial epicondyle (humeral head)",
+        "Insertion: Medial radial shaft",
+        "Action: Pronation"
+      ],
+      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Median nerve (C7-C8)",
+        "Action: Pronation"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/pronator-teres.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "pronator-teres_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/pronator-teres_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

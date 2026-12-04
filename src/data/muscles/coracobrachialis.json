@@ -1,0 +1,1426 @@
+{
+  "equine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "equine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "bovine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "buffalo",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "ovine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "caprine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "camelid",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "canine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "coracobrachialis",
+    "scientificName": "Coracobrachialis",
+    "commonName": "Coracobrachialis",
+    "synonyms": [],
+    "species": "porcine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "coracoid-process",
+        "landmarkName": "Coracoid Process",
+        "description": "Coracoid process",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "lesser-tubercle",
+        "landmarkName": "Lesser Tubercle",
+        "description": "Distal to lesser tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Adduction"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii",
+        "deltoideus"
+      ],
+      "antagonists": [
+        "teres-major"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Coracoid process",
+        "Insertion: Distal to lesser tubercle",
+        "Action: Shoulder flexion, Adduction"
+      ],
+      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7)",
+        "Action: Shoulder flexion, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/coracobrachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "coracobrachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/coracobrachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

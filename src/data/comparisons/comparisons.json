@@ -1,0 +1,2553 @@
+[
+  {
+    "id": "comparison-scapula",
+    "structureId": "scapula",
+    "structureName": "Scapula",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "acromion": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Diagnostic: horse/camel lack acromion"
+        },
+        "bovine": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        },
+        "buffalo": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        },
+        "ovine": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        },
+        "caprine": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Diagnostic: horse/camel lack acromion"
+        },
+        "canine": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        },
+        "porcine": {
+          "value": "Present (hook-like)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Hook-like process",
+          "notes": "Articulates with clavicle"
+        }
+      },
+      "supraglenoidTubercle": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Horse: biceps from scapular neck"
+        },
+        "bovine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "buffalo": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "ovine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "caprine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Horse: biceps from scapular neck"
+        },
+        "canine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "porcine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        }
+      },
+      "glenoidShape": {
+        "equine": {
+          "value": "Pear-shaped",
+          "present": true,
+          "development": "normal",
+          "morphology": "Pear-shaped",
+          "notes": "Unique to horse"
+        },
+        "bovine": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "buffalo": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "ovine": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "caprine": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "camelid": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "canine": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        },
+        "porcine": {
+          "value": "Oval",
+          "present": true,
+          "development": "normal",
+          "morphology": "Oval",
+          "notes": "Oval in all other species"
+        }
+      },
+      "spineHeight": {
+        "equine": {
+          "value": "Increases caudally",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "Triangular, thickened caudally",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Ends in acromion",
+          "present": true,
+          "development": "normal",
+          "morphology": "Ends in acromion",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Scapula across 8 domestic species",
+    "distinguishingLandmarks": [
+      "acromion",
+      "supraglenoidTubercle",
+      "glenoidShape",
+      "spineHeight"
+    ],
+    "practicalExamGuide": "Key differences: acromion, supraglenoidTubercle, glenoidShape, spineHeight",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-humerus",
+    "structureId": "humerus",
+    "structureName": "Humerus",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "condyleRatio": {
+        "equine": {
+          "value": "medial > lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial > lateral",
+          "notes": "Medial weight-bearing"
+        },
+        "bovine": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        },
+        "buffalo": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        },
+        "ovine": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        },
+        "caprine": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        },
+        "camelid": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        },
+        "canine": {
+          "value": "medial > lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial > lateral",
+          "notes": "Medial weight-bearing"
+        },
+        "porcine": {
+          "value": "medial ≈ lateral",
+          "present": true,
+          "development": "normal",
+          "morphology": "medial ≈ lateral",
+          "notes": "Equal weight-bearing"
+        }
+      },
+      "deltoidTuberosity": {
+        "equine": {
+          "value": "Very prominent, extends distally",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "Long ridge",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tuberosity",
+          "notes": ""
+        }
+      },
+      "olecranonFossa": {
+        "equine": {
+          "value": "Very deep, often perforated",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "Deep, may perforate",
+          "notes": "Supratrochlear foramen possible"
+        },
+        "bovine": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Deep",
+          "present": true,
+          "development": "normal",
+          "morphology": "Deep",
+          "notes": ""
+        }
+      },
+      "supraglenoidTubercle": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Horse: biceps from scapular neck"
+        },
+        "bovine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "buffalo": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "ovine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "caprine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Horse: biceps from scapular neck"
+        },
+        "canine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        },
+        "porcine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Rounded tubercle",
+          "notes": "Biceps long head origin"
+        }
+      },
+      "greaterTubercle": {
+        "equine": {
+          "value": "Bipartite (cranial larger)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Bipartite",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Bipartite (cranial larger)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Bipartite",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Single prominence",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Humerus across 8 domestic species",
+    "distinguishingLandmarks": [
+      "condyleRatio",
+      "deltoidTuberosity",
+      "olecranonFossa",
+      "supraglenoidTubercle",
+      "greaterTubercle"
+    ],
+    "practicalExamGuide": "Key differences: condyleRatio, deltoidTuberosity, olecranonFossa, supraglenoidTubercle, greaterTubercle",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-radius",
+    "structureId": "radius",
+    "structureName": "Radius",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "ulnaFusion": {
+        "equine": {
+          "value": "Fused to radius",
+          "present": false,
+          "development": "fused",
+          "morphology": "Fused",
+          "notes": "No pronation/supination"
+        },
+        "bovine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        },
+        "buffalo": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        },
+        "ovine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        },
+        "caprine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        },
+        "camelid": {
+          "value": "Fused to radius",
+          "present": false,
+          "development": "fused",
+          "morphology": "Fused",
+          "notes": "No pronation/supination"
+        },
+        "canine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        },
+        "porcine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete separate bone",
+          "notes": "Allows pronation/supination"
+        }
+      },
+      "styloidProcess": {
+        "equine": {
+          "value": "Large lateral styloid",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "Large process",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        }
+      },
+      "interosseousCrest": {
+        "equine": {
+          "value": "Fusion line with ulna",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest (fusion)",
+          "notes": "Marks ulna fusion"
+        },
+        "bovine": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        },
+        "buffalo": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        },
+        "ovine": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        },
+        "caprine": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        },
+        "camelid": {
+          "value": "Fusion line with ulna",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest (fusion)",
+          "notes": "Marks ulna fusion"
+        },
+        "canine": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        },
+        "porcine": {
+          "value": "Interosseous membrane attachment",
+          "present": true,
+          "development": "normal",
+          "morphology": "Sharp crest",
+          "notes": "Interosseous membrane"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Radius across 8 domestic species",
+    "distinguishingLandmarks": [
+      "ulnaFusion",
+      "styloidProcess",
+      "interosseousCrest"
+    ],
+    "practicalExamGuide": "Key differences: ulnaFusion, styloidProcess, interosseousCrest",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-ulna",
+    "structureId": "ulna",
+    "structureName": "Ulna",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "ulnaComplete": {
+        "equine": {
+          "value": "Reduced, fused",
+          "present": false,
+          "development": "fused",
+          "morphology": "Proximal only",
+          "notes": "Only olecranon distinct"
+        },
+        "bovine": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        },
+        "buffalo": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        },
+        "ovine": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        },
+        "caprine": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        },
+        "camelid": {
+          "value": "Reduced, fused",
+          "present": false,
+          "development": "fused",
+          "morphology": "Proximal only",
+          "notes": "Only olecranon distinct"
+        },
+        "canine": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        },
+        "porcine": {
+          "value": "Complete",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete long bone",
+          "notes": "Full separate ulna"
+        }
+      },
+      "styloidProcess": {
+        "equine": {
+          "value": "Large lateral styloid",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "Large process",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Process",
+          "notes": ""
+        }
+      },
+      "shaftFusion": {
+        "equine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Standard",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      },
+      "pronationSupination": {
+        "equine": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "bovine": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "buffalo": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "ovine": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "caprine": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "camelid": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        },
+        "canine": {
+          "value": "Full pronation/supination",
+          "present": true,
+          "development": "normal",
+          "morphology": "Mobile radioulnar joint",
+          "notes": "Dog: complete pronation/supination"
+        },
+        "porcine": {
+          "value": "None (fused)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Fixed",
+          "notes": "Horse/ruminants/camel: fixed"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Ulna across 8 domestic species",
+    "distinguishingLandmarks": [
+      "ulnaComplete",
+      "styloidProcess",
+      "shaftFusion",
+      "pronationSupination"
+    ],
+    "practicalExamGuide": "Key differences: ulnaComplete, styloidProcess, shaftFusion, pronationSupination",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-carpals",
+    "structureId": "carpals",
+    "structureName": "Carpal Bones",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "carpalCount": {
+        "equine": {
+          "value": "7",
+          "present": true,
+          "development": "normal",
+          "morphology": "7 separate carpals",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "6",
+          "present": true,
+          "development": "normal",
+          "morphology": "6 (radial+intermediate fused)",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "6",
+          "present": true,
+          "development": "normal",
+          "morphology": "6 (radial+intermediate fused)",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "6",
+          "present": true,
+          "development": "normal",
+          "morphology": "6 (radial+intermediate fused)",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "6",
+          "present": true,
+          "development": "normal",
+          "morphology": "6 (radial+intermediate fused)",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "7",
+          "present": true,
+          "development": "normal",
+          "morphology": "7 separate carpals",
+          "notes": ""
+        },
+        "canine": {
+          "value": "7",
+          "present": true,
+          "development": "normal",
+          "morphology": "7 separate carpals",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "6",
+          "present": true,
+          "development": "normal",
+          "morphology": "6 (radial+intermediate fused)",
+          "notes": ""
+        }
+      },
+      "radialIntermediateFusion": {
+        "equine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        },
+        "bovine": {
+          "value": "Fused",
+          "present": true,
+          "development": "fused",
+          "morphology": "Fused radial+intermediate",
+          "notes": "Common in ruminants"
+        },
+        "buffalo": {
+          "value": "Fused",
+          "present": true,
+          "development": "fused",
+          "morphology": "Fused radial+intermediate",
+          "notes": "Common in ruminants"
+        },
+        "ovine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        },
+        "caprine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        },
+        "camelid": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        },
+        "canine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        },
+        "porcine": {
+          "value": "Separate",
+          "present": true,
+          "development": "normal",
+          "morphology": "Separate",
+          "notes": "Common in ruminants"
+        }
+      },
+      "carpal1Presence": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Absent in horse and camel"
+        },
+        "bovine": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        },
+        "buffalo": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        },
+        "ovine": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        },
+        "caprine": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Absent in horse and camel"
+        },
+        "canine": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        },
+        "porcine": {
+          "value": "Present (small)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Small",
+          "notes": "Absent in horse and camel"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Carpal Bones across 8 domestic species",
+    "distinguishingLandmarks": [
+      "carpalCount",
+      "radialIntermediateFusion",
+      "carpal1Presence"
+    ],
+    "practicalExamGuide": "Key differences: carpalCount, radialIntermediateFusion, carpal1Presence",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-metacarpals",
+    "structureId": "metacarpals",
+    "structureName": "Metacarpals",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "cannonBone": {
+        "equine": {
+          "value": "McIII",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single main metacarpal",
+          "notes": "Single weight-bearing"
+        },
+        "bovine": {
+          "value": "McIII+IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "Fused cannon bone",
+          "notes": "McIII+IV fused"
+        },
+        "buffalo": {
+          "value": "McIII+IV (robust)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Fused cannon bone",
+          "notes": "McIII+IV fused"
+        },
+        "ovine": {
+          "value": "McIII+IV (slender)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Fused cannon bone",
+          "notes": "McIII+IV fused"
+        },
+        "caprine": {
+          "value": "McIII+IV (slender)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Fused cannon bone",
+          "notes": "McIII+IV fused"
+        },
+        "camelid": {
+          "value": "McIII+IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "Fused cannon bone",
+          "notes": "McIII+IV fused"
+        },
+        "canine": {
+          "value": "None (all separate)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single main metacarpal",
+          "notes": "Single weight-bearing"
+        },
+        "porcine": {
+          "value": "None (McII-V separate)",
+          "present": true,
+          "development": "normal",
+          "morphology": "Single main metacarpal",
+          "notes": "Single weight-bearing"
+        }
+      },
+      "splintBones": {
+        "equine": {
+          "value": "McII, IV, V present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete metacarpals",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "McII and McV (vestigial)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Vestigial splint bones",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "McII and McV (vestigial)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Vestigial splint bones",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "McII and McV (vestigial)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Vestigial splint bones",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "McII and McV (vestigial)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Vestigial splint bones",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "McII and McV (vestigial)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "Vestigial splint bones",
+          "notes": ""
+        },
+        "canine": {
+          "value": "McII, IV, V present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete metacarpals",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "McII, IV, V present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Complete metacarpals",
+          "notes": ""
+        }
+      },
+      "mcCount": {
+        "equine": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "3 functional",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "5",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "5",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Metacarpals across 8 domestic species",
+    "distinguishingLandmarks": [
+      "cannonBone",
+      "splintBones",
+      "mcCount"
+    ],
+    "practicalExamGuide": "Key differences: cannonBone, splintBones, mcCount",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-digits",
+    "structureId": "digits",
+    "structureName": "Digits & Phalanges",
+    "structureType": "bone",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "digitFormula": {
+        "equine": {
+          "value": "I 0, II 0, III 3, IV 0, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "I 0, II 0, III 3, IV 3, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "I 0, II 0, III 3, IV 3, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "I 0, II 0, III 3, IV 3, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "I 0, II 0, III 3, IV 3, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "I 0, II 0, III 3, IV 3, V 0",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "I 2, II 3, III 3, IV 3, V 3",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "I 0, II 3, III 3, IV 3, V 3",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      },
+      "weightBearingDigits": {
+        "equine": {
+          "value": "Digit 3 only",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 1 digit(s)"
+        },
+        "bovine": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        },
+        "buffalo": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        },
+        "ovine": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        },
+        "caprine": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        },
+        "camelid": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        },
+        "canine": {
+          "value": "Digits 2, 3, 4, 5",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 4 digit(s)"
+        },
+        "porcine": {
+          "value": "Digits 3, 4",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": "Weight-bearing on 2 digit(s)"
+        }
+      },
+      "phalangealCount": {
+        "equine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "bovine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "buffalo": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "ovine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "caprine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "camelid": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "canine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        },
+        "porcine": {
+          "value": "3 phalanges per digit",
+          "present": true,
+          "development": "normal",
+          "morphology": "Proximal, middle, distal",
+          "notes": "Standard across species"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Digits & Phalanges across 8 domestic species",
+    "distinguishingLandmarks": [
+      "digitFormula",
+      "weightBearingDigits",
+      "phalangealCount"
+    ],
+    "practicalExamGuide": "Key differences: digitFormula, weightBearingDigits, phalangealCount",
+    "functionalSignificance": "Species-specific adaptations for weight-bearing and locomotion",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-biceps-brachii",
+    "structureId": "biceps-brachii",
+    "structureName": "Biceps Brachii",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "supraglenoidOrigin": {
+        "equine": {
+          "value": "From scapular neck (no tubercle)",
+          "present": false,
+          "development": "absent",
+          "morphology": "Scapular neck",
+          "notes": "Horse unique"
+        },
+        "bovine": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "buffalo": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "ovine": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "caprine": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "camelid": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "canine": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        },
+        "porcine": {
+          "value": "From supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "Supraglenoid tubercle",
+          "notes": "Horse unique"
+        }
+      },
+      "originVariation": {
+        "equine": {
+          "value": "Long head from caudal neck",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Long head from supraglenoid tubercle",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Biceps Brachii across 8 domestic species",
+    "distinguishingLandmarks": [
+      "supraglenoidOrigin",
+      "originVariation"
+    ],
+    "practicalExamGuide": "Key differences: supraglenoidOrigin, originVariation",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-triceps-brachii",
+    "structureId": "triceps-brachii",
+    "structureName": "Triceps Brachii",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "longHeadDevelopment": {
+        "equine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "enlarged",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Moderate",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Triceps Brachii across 8 domestic species",
+    "distinguishingLandmarks": [
+      "longHeadDevelopment"
+    ],
+    "practicalExamGuide": "Key differences: longHeadDevelopment",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-supinator",
+    "structureId": "supinator",
+    "structureName": "Supinator",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "presence": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "bovine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "buffalo": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "ovine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "caprine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "canine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Functional",
+          "notes": "Allows pronation/supination"
+        },
+        "porcine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Supinator across 8 domestic species",
+    "distinguishingLandmarks": [
+      "presence"
+    ],
+    "practicalExamGuide": "Key differences: presence",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-pronator-teres",
+    "structureId": "pronator-teres",
+    "structureName": "Pronator Teres",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "presence": {
+        "equine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "bovine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "buffalo": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "ovine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "caprine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "camelid": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        },
+        "canine": {
+          "value": "Present",
+          "present": true,
+          "development": "normal",
+          "morphology": "Functional",
+          "notes": "Allows pronation/supination"
+        },
+        "porcine": {
+          "value": "Absent",
+          "present": false,
+          "development": "absent",
+          "morphology": "Absent",
+          "notes": "Radius/ulna fused"
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Pronator Teres across 8 domestic species",
+    "distinguishingLandmarks": [
+      "presence"
+    ],
+    "practicalExamGuide": "Key differences: presence",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-extensor-carpi-radialis",
+    "structureId": "extensor-carpi-radialis",
+    "structureName": "Extensor Carpi Radialis",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "insertionDigit": {
+        "equine": {
+          "value": "Mc III",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Mc III/IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Mc III/IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Mc III/IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Mc III/IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Mc III/IV",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Mc III",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Mc III",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Extensor Carpi Radialis across 8 domestic species",
+    "distinguishingLandmarks": [
+      "insertionDigit"
+    ],
+    "practicalExamGuide": "Key differences: insertionDigit",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "comparison-flexor-carpi-ulnaris",
+    "structureId": "flexor-carpi-ulnaris",
+    "structureName": "Flexor Carpi Ulnaris",
+    "structureType": "muscle",
+    "species": [
+      "equine",
+      "bovine",
+      "buffalo",
+      "ovine",
+      "caprine",
+      "camelid",
+      "canine",
+      "porcine"
+    ],
+    "features": {
+      "ulnarHead": {
+        "equine": {
+          "value": "Reduced (ulna fused)",
+          "present": true,
+          "development": "reduced",
+          "morphology": "",
+          "notes": ""
+        },
+        "bovine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "buffalo": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "ovine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "caprine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "camelid": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "canine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        },
+        "porcine": {
+          "value": "Well developed",
+          "present": true,
+          "development": "normal",
+          "morphology": "",
+          "notes": ""
+        }
+      }
+    },
+    "summary": "Comparative anatomy of Flexor Carpi Ulnaris across 8 domestic species",
+    "distinguishingLandmarks": [
+      "ulnarHead"
+    ],
+    "practicalExamGuide": "Key differences: ulnarHead",
+    "functionalSignificance": "Species-specific adaptations for muscle function and joint mechanics",
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending"
+  }
+]

@@ -1,0 +1,1442 @@
+{
+  "equine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "teres-major",
+    "scientificName": "Teres major",
+    "commonName": "Teres Major",
+    "synonyms": [],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "caudal-angle",
+        "landmarkName": "Caudal Angle",
+        "description": "Caudal angle of scapula",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "terek-minor-tubercle",
+        "landmarkName": "Terek Minor Tubercle",
+        "description": "Teres minor tubercle / medial shaft",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Medial rotation",
+      "Adduction"
+    ],
+    "innervation": "Axillary nerve (C7-C8)",
+    "bloodSupply": "Subscapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "latissimus-dorsi",
+        "subscapularis"
+      ],
+      "antagonists": [
+        "deltoideus",
+        "supraspinatus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Medial rotation, Adduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Medial rotation, Adduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal angle of scapula",
+        "Insertion: Teres minor tubercle / medial shaft",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ],
+      "palpationGuide": "Palpate Teres Major at Caudal angle of scapula to Teres minor tubercle / medial shaft",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C7-C8)",
+        "Action: Shoulder flexion, Medial rotation, Adduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/teres-major.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "teres-major_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/teres-major_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

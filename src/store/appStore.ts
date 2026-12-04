@@ -1,0 +1,336 @@
+import { create } from 'zustand'
+import { persist } from 'zustand/middleware'
+import type {
+  SpeciesCategory,
+  AnatomicalRegion,
+  AnatomicalView,
+  LayerType,
+  BoneData,
+  MuscleData,
+  ViewerState,
+  ComparisonState,
+  SearchResult,
+  BreadcrumbItem,
+  QuizSession,
+  AppState,
+} from '../types/anatomy'
+
+interface AppStore extends AppState {
+  // Viewer actions
+  setSelectedSpecies: (species: SpeciesCategory | null) => void
+  setSelectedRegion: (region: AnatomicalRegion | null) => void
+  setSelectedStructure: (structureId: string | null) => void
+  setSelectedLandmark: (landmarkId: string | null) => void
+  setCurrentView: (view: AnatomicalView) => void
+  toggleLayer: (layer: LayerType) => void
+  setActiveLayers: (layers: LayerType[]) => void
+  setIsolatedStructure: (structureId: string | null) => void
+  toggleTransparentStructure: (structureId: string) => void
+  clearTransparentStructures: () => void
+  toggleLabels: () => void
+  setCameraPosition: (position: [number, number, number]) => void
+  setCameraTarget: (target: [number, number, number]) => void
+  resetViewer: () => void
+
+  // Comparison actions
+  setComparisonStructure: (structureId: string, structureType: 'bone' | 'muscle') => void
+  toggleComparisonSpecies: (species: SpeciesCategory) => void
+  setComparisonSpecies: (species: SpeciesCategory[]) => void
+  setSynchronizedViews: (synced: boolean) => void
+  setComparisonView: (view: AnatomicalView) => void
+  resetComparison: () => void
+
+  // Search actions
+  setSearchQuery: (query: string) => void
+  setSearchResults: (results: SearchResult[]) => void
+  clearSearch: () => void
+
+  // Navigation actions
+  setBreadcrumbs: (breadcrumbs: BreadcrumbItem[]) => void
+  pushBreadcrumb: (breadcrumb: BreadcrumbItem) => void
+  popBreadcrumb: () => void
+  clearBreadcrumbs: () => void
+
+  // Quiz actions
+  setQuizSession: (session: QuizSession | null) => void
+  updateQuizScore: (score: number) => void
+  addIncorrectQuestion: (questionId: string) => void
+  completeQuiz: () => void
+
+  // UI actions
+  toggleSidebar: () => void
+  setSidebarOpen: (open: boolean) => void
+  openPanel: (type: 'info' | 'landmarks' | 'comparison' | 'identification' | 'quiz' | null) => void
+  closePanel: () => void
+  setTheme: (theme: 'light' | 'dark') => void
+  setReducedMotion: (reduced: boolean) => void
+
+  // Structure data
+  setCurrentBone: (bone: BoneData | null) => void
+  setCurrentMuscle: (muscle: MuscleData | null) => void
+}
+
+const defaultViewerState: ViewerState = {
+  selectedSpecies: null,
+  selectedRegion: null,
+  selectedStructure: null,
+  selectedLandmark: null,
+  currentView: 'lateral',
+  activeLayers: ['bones'],
+  isolatedStructure: null,
+  transparentStructures: [],
+  labelsVisible: true,
+  cameraPosition: [0, 0, 5],
+  cameraTarget: [0, 0, 0],
+}
+
+const defaultComparisonState: ComparisonState = {
+  structureId: '',
+  structureType: 'bone',
+  selectedSpecies: [],
+  synchronizedViews: true,
+  currentView: 'lateral',
+}
+
+const defaultUIState = {
+  sidebarOpen: true,
+  panelOpen: false,
+  panelType: null as 'info' | 'landmarks' | 'comparison' | 'identification' | 'quiz' | null,
+  theme: 'light' as 'light' | 'dark',
+  reducedMotion: false,
+}
+
+export const useAppStore = create<AppStore>()(
+  persist(
+    (set) => ({
+      // Initial state
+      viewer: defaultViewerState,
+      comparison: defaultComparisonState,
+      searchQuery: '',
+      searchResults: [],
+      breadcrumbs: [],
+      quizSession: null,
+      ui: defaultUIState,
+      currentBone: null,
+      currentMuscle: null,
+
+      // Viewer actions
+      setSelectedSpecies: (species) =>
+        set((state) => ({
+          viewer: { ...state.viewer, selectedSpecies: species },
+        })),
+
+      setSelectedRegion: (region) =>
+        set((state) => ({
+          viewer: { ...state.viewer, selectedRegion: region },
+        })),
+
+      setSelectedStructure: (structureId) =>
+        set((state) => ({
+          viewer: { ...state.viewer, selectedStructure: structureId },
+        })),
+
+      setSelectedLandmark: (landmarkId) =>
+        set((state) => ({
+          viewer: { ...state.viewer, selectedLandmark: landmarkId },
+        })),
+
+      setCurrentView: (view) =>
+        set((state) => ({
+          viewer: { ...state.viewer, currentView: view },
+          comparison: { ...state.comparison, currentView: view },
+        })),
+
+      toggleLayer: (layer) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            activeLayers: state.viewer.activeLayers.includes(layer)
+              ? state.viewer.activeLayers.filter((l) => l !== layer)
+              : [...state.viewer.activeLayers, layer],
+          },
+        })),
+
+      setActiveLayers: (layers) =>
+        set((state) => ({
+          viewer: { ...state.viewer, activeLayers: layers },
+        })),
+
+      setIsolatedStructure: (structureId) =>
+        set((state) => ({
+          viewer: { ...state.viewer, isolatedStructure: structureId },
+        })),
+
+      toggleTransparentStructure: (structureId) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            transparentStructures: state.viewer.transparentStructures.includes(structureId)
+              ? state.viewer.transparentStructures.filter((s) => s !== structureId)
+              : [...state.viewer.transparentStructures, structureId],
+          },
+        })),
+
+      clearTransparentStructures: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, transparentStructures: [] },
+        })),
+
+      toggleLabels: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, labelsVisible: !state.viewer.labelsVisible },
+        })),
+
+      setCameraPosition: (position) =>
+        set((state) => ({
+          viewer: { ...state.viewer, cameraPosition: position },
+        })),
+
+      setCameraTarget: (target) =>
+        set((state) => ({
+          viewer: { ...state.viewer, cameraTarget: target },
+        })),
+
+      resetViewer: () =>
+        set({
+          viewer: defaultViewerState,
+        }),
+
+      // Comparison actions
+      setComparisonStructure: (structureId, structureType) =>
+        set((state) => ({
+          comparison: { ...state.comparison, structureId, structureType },
+        })),
+
+      toggleComparisonSpecies: (species) =>
+        set((state) => ({
+          comparison: {
+            ...state.comparison,
+            selectedSpecies: state.comparison.selectedSpecies.includes(species)
+              ? state.comparison.selectedSpecies.filter((s) => s !== species)
+              : [...state.comparison.selectedSpecies, species],
+          },
+        })),
+
+      setComparisonSpecies: (species) =>
+        set((state) => ({
+          comparison: { ...state.comparison, selectedSpecies: species },
+        })),
+
+      setSynchronizedViews: (synced) =>
+        set((state) => ({
+          comparison: { ...state.comparison, synchronizedViews: synced },
+        })),
+
+      setComparisonView: (view) =>
+        set((state) => ({
+          comparison: { ...state.comparison, currentView: view },
+        })),
+
+      resetComparison: () =>
+        set({
+          comparison: defaultComparisonState,
+        }),
+
+      // Search actions
+      setSearchQuery: (query) =>
+        set({ searchQuery: query }),
+
+      setSearchResults: (results) =>
+        set({ searchResults: results }),
+
+      clearSearch: () =>
+        set({ searchQuery: '', searchResults: [] }),
+
+      // Navigation actions
+      setBreadcrumbs: (breadcrumbs) =>
+        set({ breadcrumbs }),
+
+      pushBreadcrumb: (breadcrumb) =>
+        set((state) => ({
+          breadcrumbs: [...state.breadcrumbs, breadcrumb],
+        })),
+
+      popBreadcrumb: () =>
+        set((state) => ({
+          breadcrumbs: state.breadcrumbs.slice(0, -1),
+        })),
+
+      clearBreadcrumbs: () =>
+        set({ breadcrumbs: [] }),
+
+      // Quiz actions
+      setQuizSession: (session) =>
+        set({ quizSession: session }),
+
+      updateQuizScore: (score) =>
+        set((state) => ({
+          quizSession: state.quizSession
+            ? { ...state.quizSession, score }
+            : null,
+        })),
+
+      addIncorrectQuestion: (questionId) =>
+        set((state) => ({
+          quizSession: state.quizSession
+            ? {
+                ...state.quizSession,
+                incorrectQuestions: [...state.quizSession.incorrectQuestions, questionId],
+              }
+            : null,
+        })),
+
+      completeQuiz: () =>
+        set((state) => ({
+          quizSession: state.quizSession
+            ? { ...state.quizSession, completed: true, completedAt: new Date().toISOString() }
+            : null,
+        })),
+
+      // UI actions
+      toggleSidebar: () =>
+        set((state) => ({
+          ui: { ...state.ui, sidebarOpen: !state.ui.sidebarOpen },
+        })),
+
+      setSidebarOpen: (open) =>
+        set((state) => ({
+          ui: { ...state.ui, sidebarOpen: open },
+        })),
+
+      openPanel: (type) =>
+        set((state) => ({
+          ui: { ...state.ui, panelOpen: type !== null, panelType: type },
+        })),
+
+      closePanel: () =>
+        set((state) => ({
+          ui: { ...state.ui, panelOpen: false, panelType: null },
+        })),
+
+      setTheme: (theme) =>
+        set((state) => ({
+          ui: { ...state.ui, theme },
+        })),
+
+      setReducedMotion: (reduced) =>
+        set((state) => ({
+          ui: { ...state.ui, reducedMotion: reduced },
+        })),
+
+      // Structure data
+      setCurrentBone: (bone) =>
+        set({ currentBone: bone }),
+
+      setCurrentMuscle: (muscle) =>
+        set({ currentMuscle: muscle }),
+    }),
+    {
+      name: 'veterinary-anatomy-atlas',
+      partialize: (state) => ({
+        ui: state.ui,
+        // Don't persist viewer state, comparison state, search, breadcrumbs, quiz
+      }),
+    }
+  )
+)

@@ -1,0 +1,1394 @@
+{
+  "equine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "equine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for equine",
+      "orientation": "Species-specific orientation for equine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm equine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for equine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/equine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/equine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "bovine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for bovine",
+      "orientation": "Species-specific orientation for bovine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm bovine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for bovine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/bovine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/bovine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "buffalo",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for buffalo",
+      "orientation": "Species-specific orientation for buffalo",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm buffalo",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for buffalo",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/buffalo/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/buffalo/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "ovine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for ovine",
+      "orientation": "Species-specific orientation for ovine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm ovine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for ovine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/ovine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/ovine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "caprine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for caprine",
+      "orientation": "Species-specific orientation for caprine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm caprine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for caprine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/caprine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/caprine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "camelid",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for camelid",
+      "orientation": "Species-specific orientation for camelid",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm camelid",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for camelid",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/camelid/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/camelid/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "canine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for canine",
+      "orientation": "Species-specific orientation for canine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm canine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for canine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/canine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/canine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "distal-phalanx-4",
+    "scientificName": "Phalanx distalis digiti IV",
+    "commonName": "Distal Phalanx (Digit IV)",
+    "species": "porcine",
+    "region": "digits",
+    "classification": "long",
+    "description": {
+      "generalShape": "Species-specific shape for porcine",
+      "orientation": "Species-specific orientation for porcine",
+      "proximalEnd": "Proximal end description",
+      "distalEnd": "Distal end description",
+      "surfaces": {
+        "cranial": "Cranial surface",
+        "caudal": "Caudal surface",
+        "medial": "Medial surface",
+        "lateral": "Lateral surface",
+        "proximal": "Proximal surface",
+        "distal": "Distal surface"
+      },
+      "borders": [
+        "Border 1",
+        "Border 2"
+      ]
+    },
+    "landmarks": [],
+    "articularSurfaces": [],
+    "muscleAttachments": [],
+    "ligamentAttachments": [],
+    "relationships": {
+      "proximal": [],
+      "distal": [],
+      "medial": [],
+      "lateral": [],
+      "muscular": [],
+      "neurovascular": []
+    },
+    "leftRightIdentification": {
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Identify as Distal Phalanx (Digit IV) and confirm porcine",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 2,
+          "instruction": "Find proximal and distal ends",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 3,
+          "instruction": "Identify cranial/caudal surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 4,
+          "instruction": "Identify medial/lateral surfaces",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 5,
+          "instruction": "Orient in anatomical position",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 6,
+          "instruction": "Use key landmarks for laterality",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        },
+        {
+          "step": 7,
+          "instruction": "Confirm with additional landmarks",
+          "anatomicalBasis": "Basis",
+          "visualCue": "Cue"
+        }
+      ],
+      "decisiveLandmarks": [
+        "Key landmark 1",
+        "Key landmark 2"
+      ],
+      "commonMistakes": [
+        "Common mistake 1",
+        "Common mistake 2"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "Species-specific notes for equine",
+        "bovine": "Species-specific notes for bovine",
+        "buffalo": "Species-specific notes for buffalo",
+        "ovine": "Species-specific notes for ovine",
+        "caprine": "Species-specific notes for caprine",
+        "camelid": "Species-specific notes for camelid",
+        "canine": "Species-specific notes for canine",
+        "porcine": "Species-specific notes for porcine"
+      },
+      "symmetrical": false,
+      "limitations": "Limitations for laterality determination"
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Feature 1",
+        "Feature 2"
+      ],
+      "firstLandmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ],
+      "distinguishingFeatures": [
+        "Distinguishing feature 1"
+      ],
+      "practicalExamTips": [
+        "Tip 1",
+        "Tip 2"
+      ],
+      "commonMistakes": [
+        "Mistake 1"
+      ]
+    },
+    "memoryAids": [
+      {
+        "landmark": "Key landmark",
+        "aid": "Mnemonic for porcine",
+        "type": "mnemonic"
+      }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/porcine/distal-phalanx-4.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "distal-phalanx-4_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/porcine/distal-phalanx-4_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

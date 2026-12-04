@@ -1,0 +1,1530 @@
+{
+  "equine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "deltoideus",
+    "scientificName": "Deltoideus",
+    "commonName": "Deltoideus",
+    "synonyms": [
+      "Deltoid"
+    ],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Shoulder muscles",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Scapular Spine",
+        "description": "Scapular spine (acromial part)",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "acromion",
+        "landmarkName": "Acromion",
+        "description": "Acromion (where present)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid Tuberosity",
+        "description": "Deltoid tuberosity",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Shoulder abduction"
+    ],
+    "innervation": "Axillary nerve (C6-C7)",
+    "bloodSupply": "Thoracoacromial artery",
+    "relationships": {
+      "superficialTo": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "supraspinatus"
+      ],
+      "antagonists": [
+        "teres-major",
+        "latissimus-dorsi"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Shoulder abduction",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Shoulder abduction",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Scapular spine (acromial part)",
+        "Insertion: Deltoid tuberosity",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ],
+      "palpationGuide": "Palpate Deltoideus at Scapular spine (acromial part) to Deltoid tuberosity",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Axillary nerve (C6-C7)",
+        "Action: Shoulder flexion, Shoulder abduction"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/deltoideus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "deltoideus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/deltoideus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

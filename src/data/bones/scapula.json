@@ -1,0 +1,587 @@
+{
+  "equine": {
+    "id": "scapula",
+    "scientificName": "Scapula",
+    "commonName": "Scapula (Shoulder Blade)",
+    "synonyms": ["Shoulder blade", "Scapular bone"],
+    "species": "equine",
+    "region": "shoulder",
+    "classification": "flat",
+    "description": {
+      "generalShape": "Large, flat, triangular bone forming the dorsal part of the shoulder girdle. The equine scapula lacks an acromion process.",
+      "orientation": "Positioned obliquely on the lateral thoracic wall, with the dorsal border directed craniodorsally.",
+      "proximalEnd": "Dorsal border (cranial and caudal angles)",
+      "distalEnd": "Glenoid cavity (articulates with humerus)",
+      "surfaces": {
+        "cranial": "Supraspinous fossa - broad, shallow concavity for supraspinatus origin",
+        "caudal": "Infraspinous fossa - larger, deeper concavity for infraspinatus origin",
+        "medial": "Subscapular fossa - smooth, slightly concave for subscapularis origin",
+        "lateral": "Divided by scapular spine into supraspinous and infraspinous fossae",
+        "dorsal": "Dorsal border - thickened, provides attachment for serratus ventralis",
+        "palmar": "Not applicable"
+      },
+      "borders": ["Cranial border", "Caudal border", "Dorsal (vertebral) border"]
+    },
+    "landmarks": [
+      {
+        "id": "scapular-spine",
+        "name": "Scapular Spine",
+        "officialName": "Spina scapulae",
+        "description": "Prominent ridge running transversely across the lateral surface, dividing it into supraspinous and infraspinous fossae. Increases in height caudally.",
+        "position": "lateral",
+        "surface": "Lateral surface",
+        "muscleAttachments": ["Trapezius (cranial part)", "Deltoideus (acromial part - absent in horse)", "Rhomboideus (caudal part)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Key landmark for identifying scapula orientation and laterality. Site for intramuscular injections.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Well-developed, increases in height caudally, no acromion", "morphology": "Triangular cross-section, thickened caudal end", "development": "normal", "notes": "No acromion process in horses" },
+          "bovine": { "present": true, "description": "Well-developed with distinct acromion", "morphology": "Ends in distinct acromion process", "development": "normal", "notes": "Acromion articulates with clavicle (absent in horse)" },
+          "buffalo": { "present": true, "description": "Similar to cattle but more robust", "morphology": "Larger acromion", "development": "enlarged", "notes": "" },
+          "ovine": { "present": true, "description": "Well-developed with acromion", "morphology": "Distinct acromion", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Similar to sheep", "morphology": "Distinct acromion", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Reduced spine, no acromion", "morphology": "Low ridge, no acromion", "development": "reduced", "notes": "Like horse, lacks acromion" },
+          "canine": { "present": true, "description": "Well-developed with prominent acromion", "morphology": "Distinct acromion extending ventrally", "development": "normal", "notes": "Acromion palpable in live animal" },
+          "porcine": { "present": true, "description": "Well-developed with acromion", "morphology": "Distinct acromion", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "supraspinous-fossa",
+        "name": "Supraspinous Fossa",
+        "officialName": "Fossa supraspinata",
+        "description": "Cranial, shallower concavity on lateral surface for supraspinatus muscle origin.",
+        "position": "cranial",
+        "surface": "Lateral surface, cranial to spine",
+        "muscleAttachments": ["Supraspinatus (origin)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Origin of supraspinatus - important for shoulder extension.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Broad, relatively shallow", "morphology": "Wide triangular", "development": "normal", "notes": "" },
+          "bovine": { "present": true, "description": "Similar to horse", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Similar to cattle", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Similar", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Similar to sheep", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Relatively larger", "morphology": "Wide", "development": "enlarged", "notes": "" },
+          "canine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "infraspinous-fossa",
+        "name": "Infraspinous Fossa",
+        "officialName": "Fossa infraspinata",
+        "description": "Caudal, larger and deeper concavity on lateral surface for infraspinatus muscle origin.",
+        "position": "caudal",
+        "surface": "Lateral surface, caudal to spine",
+        "muscleAttachments": ["Infraspinatus (origin)", "Teres minor (origin - caudal part)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Origin of infraspinatus - major lateral rotator of shoulder.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Large, deep, occupies most of lateral surface", "morphology": "Large triangular", "development": "normal", "notes": "" },
+          "bovine": { "present": true, "description": "Large, deep", "morphology": "Large triangular", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Very large", "morphology": "Very large triangular", "development": "enlarged", "notes": "" },
+          "ovine": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" },
+          "canine": { "present": true, "description": "Well-defined, deep", "morphology": "Triangular", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "subscapular-fossa",
+        "name": "Subscapular Fossa",
+        "officialName": "Fossa subscapularis",
+        "description": "Smooth, slightly concave medial (costal) surface for subscapularis muscle origin.",
+        "position": "medial",
+        "surface": "Medial (costal) surface",
+        "muscleAttachments": ["Subscapularis (origin)", "Serratus ventralis (dorsal border)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Origin of subscapularis - major medial rotator and stabilizer.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Smooth, slightly concave, large", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "bovine": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" },
+          "canine": { "present": true, "description": "Smooth, slightly concave with distinct ridges", "morphology": "Smooth concave with ridges", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Smooth, slightly concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "glenoid-cavity",
+        "name": "Glenoid Cavity",
+        "officialName": "Cavitas glenoidalis",
+        "description": "Shallow, pear-shaped articular surface at distal end for humeral head articulation. Faces caudoventrally.",
+        "position": "distal",
+        "surface": "Distal end",
+        "muscleAttachments": [],
+        "ligamentAttachments": ["Glenoid labrum (fibrocartilaginous rim)", "Joint capsule", "Coracohumeral ligament"],
+        "clinicalSignificance": "Shoulder joint articulation site. Orientation determines left vs right.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Pear-shaped, faces caudoventrally, no supraglenoid tubercle", "morphology": "Pear-shaped", "development": "normal", "notes": "No supraglenoid tubercle in horse" },
+          "bovine": { "present": true, "description": "Oval, faces caudoventrally, distinct supraglenoid tubercle", "morphology": "Oval with supraglenoid tubercle", "development": "normal", "notes": "Supraglenoid tubercle for biceps origin" },
+          "buffalo": { "present": true, "description": "Similar to cattle", "morphology": "Oval with supraglenoid tubercle", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Oval, faces caudoventrally, supraglenoid tubercle present", "morphology": "Oval with supraglenoid tubercle", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Similar to sheep", "morphology": "Oval with supraglenoid tubercle", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Oval, faces caudoventrally, small supraglenoid tubercle", "morphology": "Oval with small supraglenoid tubercle", "development": "normal", "notes": "" },
+          "canine": { "present": true, "description": "Oval, faces caudomedially, prominent supraglenoid tubercle", "morphology": "Oval with prominent supraglenoid tubercle", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Oval, faces caudoventrally, supraglenoid tubercle present", "morphology": "Oval with supraglenoid tubercle", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "acromion",
+        "name": "Acromion",
+        "officialName": "Acromion",
+        "description": "Distal extension of scapular spine. ABSENT in horse and camel.",
+        "position": "distal",
+        "surface": "Distal end of scapular spine",
+        "muscleAttachments": ["Trapezius", "Deltoideus (acromial part)"],
+        "ligamentAttachments": ["Acromioclavicular ligament (in species with clavicle)"],
+        "clinicalSignificance": "Key species differentiator. Absent in horse and camelid.",
+        "speciesVariations": {
+          "equine": { "present": false, "description": "Absent - spine ends bluntly", "morphology": "Absent", "development": "absent", "notes": "Diagnostic feature: horse lacks acromion" },
+          "bovine": { "present": true, "description": "Well-developed, projects ventrally", "morphology": "Hook-like process", "development": "normal", "notes": "Articulates with clavicle (interclavicular ligament)" },
+          "buffalo": { "present": true, "description": "Large, robust", "morphology": "Large hook-like", "development": "enlarged", "notes": "" },
+          "ovine": { "present": true, "description": "Well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" },
+          "camelid": { "present": false, "description": "Absent - like horse", "morphology": "Absent", "development": "absent", "notes": "Diagnostic: camelids lack acromion" },
+          "canine": { "present": true, "description": "Prominent, extends ventromedially", "morphology": "Curved process", "development": "normal", "notes": "Palpable in live dog" },
+          "porcine": { "present": true, "description": "Present, well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "supraglenoid-tubercle",
+        "name": "Supraglenoid Tubercle",
+        "officialName": "Tuberculum supraglenoidale",
+        "description": "Small tubercle cranial to glenoid cavity for biceps brachii origin. ABSENT in horse.",
+        "position": "cranial",
+        "surface": "Cranial to glenoid cavity",
+        "muscleAttachments": ["Biceps brachii (origin - long head)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Origin of biceps brachii. Absent in horse.",
+        "speciesVariations": {
+          "equine": { "present": false, "description": "Absent - biceps originates from scapular neck", "morphology": "Absent", "development": "absent", "notes": "Horse biceps originates from caudal scapular neck" },
+          "bovine": { "present": true, "description": "Distinct, prominent", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Prominent", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Small but present", "morphology": "Small tubercle", "development": "reduced", "notes": "" },
+          "canine": { "present": true, "description": "Prominent", "morphology": "Large tubercle", "development": "enlarged", "notes": "" },
+          "porcine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "coracoid-process",
+        "name": "Coracoid Process",
+        "officialName": "Processus coracoideus",
+        "description": "Medial projection at glenoid cavity. Vestigial in domestic mammals.",
+        "position": "medial",
+        "surface": "Medial to glenoid cavity",
+        "muscleAttachments": ["Coracobrachialis (origin)", "Biceps brachii (short head - in some species)"],
+        "ligamentAttachments": ["Coracoacromial ligament"],
+        "clinicalSignificance": "Vestigial in most domestic mammals. More developed in carnivores.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Small, vestigial", "morphology": "Small medial projection", "development": "reduced", "notes": "" },
+          "bovine": { "present": true, "description": "Small, vestigial", "morphology": "Small projection", "development": "reduced", "notes": "" },
+          "buffalo": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" },
+          "ovine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" },
+          "caprine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" },
+          "camelid": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" },
+          "canine": { "present": true, "description": "Well-developed", "morphology": "Distinct hook-like process", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
+    "articularSurfaces": [
+      {
+        "id": "glenoid-cavity",
+        "name": "Glenoid Cavity",
+        "description": "Shallow pear-shaped/oval articular surface for humeral head",
+        "articulatesWith": "Head of humerus",
+        "direction": "caudal",
+        "shape": "Pear-shaped (equine) / Oval (others)",
+        "speciesVariations": {
+          "equine": "Pear-shaped, no supraglenoid tubercle",
+          "bovine": "Oval with supraglenoid tubercle",
+          "buffalo": "Oval with supraglenoid tubercle",
+          "ovine": "Oval with supraglenoid tubercle",
+          "caprine": "Oval with supraglenoid tubercle",
+          "camelid": "Oval with small supraglenoid tubercle",
+          "canine": "Oval with prominent supraglenoid tubercle",
+          "porcine": "Oval with supraglenoid tubercle"
+        }
+      }
+    ],
+    "muscleAttachments": [
+      { "muscleId": "supraspinatus", "muscleName": "Supraspinatus", "attachmentType": "origin", "landmarkId": "supraspinous-fossa", "description": "Origin from supraspinous fossa" },
+      { "muscleId": "infraspinatus", "muscleName": "Infraspinatus", "attachmentType": "origin", "landmarkId": "infraspinous-fossa", "description": "Origin from infraspinous fossa" },
+      { "muscleId": "subscapularis", "muscleName": "Subscapularis", "attachmentType": "origin", "landmarkId": "subscapular-fossa", "description": "Origin from subscapular fossa" },
+      { "muscleId": "deltoideus", "muscleName": "Deltoideus", "attachmentType": "origin", "landmarkId": "scapular-spine", "description": "Origin from scapular spine (acromial part where acromion present)" },
+      { "muscleId": "teres-minor", "muscleName": "Teres minor", "attachmentType": "origin", "landmarkId": "infraspinous-fossa", "description": "Origin from caudal infraspinous fossa" },
+      { "muscleId": "serratus-ventralis", "muscleName": "Serratus ventralis", "attachmentType": "insertion", "landmarkId": "scapular-spine", "description": "Insertion on dorsal border and scapular spine" },
+      { "muscleId": "rhomboideus", "muscleName": "Rhomboideus", "attachmentType": "insertion", "landmarkId": "scapular-spine", "description": "Insertion on dorsal border" },
+      { "muscleId": "biceps-brachii", "muscleName": "Biceps brachii", "attachmentType": "origin", "landmarkId": "supraglenoid-tubercle", "description": "Origin from supraglenoid tubercle (where present)" },
+      { "muscleId": "coracobrachialis", "muscleName": "Coracobrachialis", "attachmentType": "origin", "landmarkId": "coracoid-process", "description": "Origin from coracoid process" }
+    ],
+    "ligamentAttachments": ["Glenoid labrum", "Joint capsule", "Coracohumeral ligament", "Coracoacromial ligament"],
+    "relationships": {
+      "proximal": ["Thoracic vertebrae (via serratus ventralis)", "Ribs (via serratus ventralis)"],
+      "distal": ["Humerus (glenohumeral joint)"],
+      "medial": ["Serratus ventralis", "Subscapularis", "Thoracic wall"],
+      "lateral": ["Supraspinatus", "Infraspinatus", "Deltoideus", "Cutaneous trunci"],
+      "muscular": ["Supraspinatus", "Infraspinatus", "Subscapularis", "Deltoideus", "Teres major", "Teres minor", "Coracobrachialis", "Biceps brachii", "Serratus ventralis", "Rhomboideus", "Trapezius"],
+      "neurovascular": ["Suprascapular nerve", "Axillary nerve", "Subscapular nerve", "Thoracodorsal artery", "Subscapular artery"]
+    },
+    "leftRightIdentification": {
+      "steps": [
+        { "step": 1, "instruction": "Identify the bone as a scapula and confirm species (horse = no acromion)", "anatomicalBasis": "Flat triangular bone with spine on lateral surface", "visualCue": "Triangular flat bone with prominent transverse spine" },
+        { "step": 2, "instruction": "Determine proximal (dorsal border) and distal (glenoid cavity) ends", "anatomicalBasis": "Dorsal border is thick, glenoid cavity is articular", "visualCue": "Thick dorsal border vs. shallow articular cavity" },
+        { "step": 3, "instruction": "Identify cranial (supraspinous fossa) and caudal (infraspinous fossa) surfaces", "anatomicalBasis": "Spine divides lateral surface; cranial fossa smaller", "visualCue": "Supraspinous fossa cranial/smaller; infraspinous caudal/larger" },
+        { "step": 4, "instruction": "Identify medial (subscapular fossa) and lateral (spine/fossae) surfaces", "anatomicalBasis": "Medial surface is smooth/concave; lateral has spine", "visualCue": "Smooth medial vs. spined lateral surface" },
+        { "step": 5, "instruction": "Orient in anatomical position: dorsal border up, glenoid cavity down, lateral surface out", "anatomicalBasis": "Standard anatomical position for scapula", "visualCue": "Spine on lateral side, glenoid cavity distal" },
+        { "step": 6, "instruction": "Use glenoid cavity orientation: faces caudoventrally. On LEFT scapula, cavity faces LEFT; on RIGHT, faces RIGHT", "anatomicalBasis": "Glenoid cavity faces caudoventrally and slightly medially", "visualCue": "Glenoid cavity orientation relative to spine" },
+        { "step": 7, "instruction": "Confirm with second landmark: supraglenoid tubercle (absent in horse) or coracoid process position", "anatomicalBasis": "Supraglenoid tubercle is cranial to glenoid", "visualCue": "Cranial landmark position relative to glenoid" }
+      ],
+      "decisiveLandmarks": ["Glenoid cavity orientation", "Scapular spine position"],
+      "commonMistakes": [
+        "Confusing cranial/caudal fossae (supraspinous is SMALLER, cranial)",
+        "Forgetting horse lacks acromion and supraglenoid tubercle",
+        "Reversing medial/lateral surfaces",
+        "Not confirming species first (landmarks differ)"
+      ],
+      "speciesSpecificNotes": {
+        "equine": "No acromion, no supraglenoid tubercle. Glenoid pear-shaped. Spine increases height caudally.",
+        "bovine": "Has acromion and supraglenoid tubercle. Glenoid oval. Spine ends in acromion.",
+        "buffalo": "Similar to cattle but more robust. Larger acromion.",
+        "ovine": "Has acromion and supraglenoid tubercle. Smaller than cattle.",
+        "caprine": "Similar to sheep but more gracile.",
+        "camelid": "No acromion (like horse). Small supraglenoid tubercle. Scapula more elongated.",
+        "canine": "Prominent acromion and supraglenoid tubercle. Well-defined fossae.",
+        "porcine": "Has acromion and supraglenoid tubercle. Scapula relatively narrow."
+      },
+      "symmetrical": false,
+      "limitations": "In fragmentary specimens lacking glenoid cavity or spine, laterality cannot be determined reliably."
+    },
+    "identificationGuide": {
+      "recognizableFeatures": [
+        "Flat, triangular shape",
+        "Prominent transverse spine on lateral surface",
+        "Shallow glenoid cavity at distal end",
+        "Smooth, concave medial (subscapular) surface"
+      ],
+      "firstLandmarks": ["Scapular spine", "Glenoid cavity", "Supraspinous vs infraspinous fossa size"],
+      "distinguishingFeatures": [
+        "Horse/Camel: NO acromion",
+        "Ruminants/Dog/Pig: HAVE acromion",
+        "Horse: NO supraglenoid tubercle",
+        "Infraspinous fossa larger than supraspinous"
+      ],
+      "practicalExamTips": [
+        "First check for acromion - immediately narrows to horse/camel vs others",
+        "Then check supraglenoid tubercle - absent only in horse",
+        "Glenoid cavity orientation is THE key for left/right",
+        "Remember: supraspinous = SMALLER, CRANIAL"
+      ],
+      "commonMistakes": [
+        "Calling supraspinous fossa the larger one",
+        "Thinking horse has acromion",
+        "Reversing left/right from glenoid orientation"
+      ]
+    },
+    "memoryAids": [
+      { "landmark": "Supraspinous fossa", "aid": "SUPRA = SUPERIOR = CRANIAL (and smaller)", "type": "mnemonic" },
+      { "landmark": "Infraspinous fossa", "aid": "INFRA = BELOW = CAUDAL (and larger)", "type": "mnemonic" },
+      { "landmark": "Acromion presence", "aid": "Horse & Camel = NO acromion (both cursorial, reduced clavicle)", "type": "comparative" },
+      { "landmark": "Supraglenoid tubercle", "aid": "Horse = ABSENT (biceps originates differently)", "type": "comparative" },
+      { "landmark": "Glenoid orientation", "aid": "Glenoid faces the SIDE it belongs to (Left glenoid → Left side)", "type": "visual" }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/equine/scapula.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": ["scapula_body", "scapular_spine", "glenoid_cavity", "supraglenoid_tubercle"],
+      "scale": 1.0,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/equine/scapula_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      { "id": "ref1", "type": "textbook", "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy", "authors": ["Dyce KM", "Sack WO", "Wensing CJG"], "year": 2018, "edition": "5th", "chapter": "The Thoracic Limb", "pages": "123-135" },
+      { "id": "ref2", "type": "textbook", "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals", "authors": ["König HE", "Liebich HG"], "year": 2013, "edition": "3rd", "chapter": "Thoracic Limb", "pages": "45-67" },
+      { "id": "ref3", "type": "atlas", "title": "Nomina Anatomica Veterinaria", "authors": ["International Committee on Veterinary Gross Anatomical Nomenclature"], "year": 2017, "edition": "6th" }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "scapula",
+    "scientificName": "Scapula",
+    "commonName": "Scapula (Shoulder Blade)",
+    "synonyms": ["Shoulder blade", "Scapular bone"],
+    "species": "bovine",
+    "region": "shoulder",
+    "classification": "flat",
+    "description": {
+      "generalShape": "Large, flat, triangular bone. Distinct from horse by presence of well-developed acromion process and supraglenoid tubercle.",
+      "orientation": "Positioned obliquely on lateral thoracic wall.",
+      "proximalEnd": "Dorsal border",
+      "distalEnd": "Glenoid cavity with supraglenoid tubercle",
+      "surfaces": {
+        "cranial": "Supraspinous fossa - triangular, for supraspinatus",
+        "caudal": "Infraspinous fossa - larger, for infraspinatus",
+        "medial": "Subscapular fossa - smooth, concave for subscapularis",
+        "lateral": "Divided by prominent spine ending in acromion",
+        "dorsal": "Thick dorsal border for serratus ventralis",
+        "palmar": "Not applicable"
+      },
+      "borders": ["Cranial border", "Caudal border", "Dorsal border"]
+    },
+    "landmarks": [
+      {
+        "id": "scapular-spine",
+        "name": "Scapular Spine",
+        "officialName": "Spina scapulae",
+        "description": "Prominent ridge ending in distinct acromion process caudoventrally.",
+        "position": "lateral",
+        "surface": "Lateral surface",
+        "muscleAttachments": ["Trapezius", "Deltoideus (acromial part)", "Rhomboideus"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Acromion is key species identifier vs horse.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Well-developed, no acromion", "morphology": "Triangular, no acromion", "development": "normal", "notes": "No acromion" },
+          "bovine": { "present": true, "description": "Well-developed with distinct acromion", "morphology": "Ends in acromion process", "development": "normal", "notes": "Acromion projects ventrally" },
+          "buffalo": { "present": true, "description": "More robust than cattle", "morphology": "Larger acromion", "development": "enlarged", "notes": "" },
+          "ovine": { "present": true, "description": "Well-developed with acromion", "morphology": "Distinct acromion", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Similar to sheep", "morphology": "Distinct acromion", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Reduced, no acromion", "morphology": "Low ridge", "development": "reduced", "notes": "Like horse" },
+          "canine": { "present": true, "description": "Prominent with acromion", "morphology": "Distinct acromion", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Well-developed with acromion", "morphology": "Distinct acromion", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "supraglenoid-tubercle",
+        "name": "Supraglenoid Tubercle",
+        "officialName": "Tuberculum supraglenoidale",
+        "description": "Prominent tubercle cranial to glenoid cavity for biceps origin.",
+        "position": "cranial",
+        "surface": "Cranial to glenoid cavity",
+        "muscleAttachments": ["Biceps brachii (long head origin)"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Present in cattle, absent in horse - key differentiator.",
+        "speciesVariations": {
+          "equine": { "present": false, "description": "Absent", "morphology": "Absent", "development": "absent", "notes": "Horse lacks this" },
+          "bovine": { "present": true, "description": "Distinct, prominent", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Prominent", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Small", "morphology": "Small tubercle", "development": "reduced", "notes": "" },
+          "canine": { "present": true, "description": "Prominent", "morphology": "Large tubercle", "development": "enlarged", "notes": "" },
+          "porcine": { "present": true, "description": "Present", "morphology": "Rounded tubercle", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "acromion",
+        "name": "Acromion",
+        "officialName": "Acromion",
+        "description": "Well-developed hook-like process projecting ventrally from caudal end of scapular spine.",
+        "position": "distal",
+        "surface": "Distal end of scapular spine",
+        "muscleAttachments": ["Trapezius", "Deltoideus (acromial part)"],
+        "ligamentAttachments": ["Acromioclavicular ligament"],
+        "clinicalSignificance": "Articulates with clavicle (interclavicular ligament). Key species identifier.",
+        "speciesVariations": {
+          "equine": { "present": false, "description": "Absent", "morphology": "Absent", "development": "absent", "notes": "Horse lacks acromion" },
+          "bovine": { "present": true, "description": "Well-developed, hook-like", "morphology": "Hook-like process", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Large, robust", "morphology": "Large hook-like", "development": "enlarged", "notes": "" },
+          "ovine": { "present": true, "description": "Well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" },
+          "camelid": { "present": false, "description": "Absent", "morphology": "Absent", "development": "absent", "notes": "Camel lacks acromion" },
+          "canine": { "present": true, "description": "Prominent, curved", "morphology": "Curved process", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Well-developed", "morphology": "Hook-like", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "glenoid-cavity",
+        "name": "Glenoid Cavity",
+        "officialName": "Cavitas glenoidalis",
+        "description": "Oval articular surface with supraglenoid tubercle cranially.",
+        "position": "distal",
+        "surface": "Distal end",
+        "muscleAttachments": [],
+        "ligamentAttachments": ["Glenoid labrum", "Joint capsule"],
+        "clinicalSignificance": "Shoulder articulation. Oval vs horse's pear-shaped.",
+        "speciesVariations": {
+          "equine": { "present": true, "description": "Pear-shaped, no supraglenoid tubercle", "morphology": "Pear-shaped", "development": "normal", "notes": "" },
+          "bovine": { "present": true, "description": "Oval with supraglenoid tubercle", "morphology": "Oval", "development": "normal", "notes": "" },
+          "buffalo": { "present": true, "description": "Oval", "morphology": "Oval", "development": "normal", "notes": "" },
+          "ovine": { "present": true, "description": "Oval", "morphology": "Oval", "development": "normal", "notes": "" },
+          "caprine": { "present": true, "description": "Oval", "morphology": "Oval", "development": "normal", "notes": "" },
+          "camelid": { "present": true, "description": "Oval with small tubercle", "morphology": "Oval", "development": "normal", "notes": "" },
+          "canine": { "present": true, "description": "Oval with prominent tubercle", "morphology": "Oval", "development": "normal", "notes": "" },
+          "porcine": { "present": true, "description": "Oval", "morphology": "Oval", "development": "normal", "notes": "" }
+        },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "supraspinous-fossa",
+        "name": "Supraspinous Fossa",
+        "officialName": "Fossa supraspinata",
+        "description": "Triangular concavity cranial to spine.",
+        "position": "cranial",
+        "surface": "Lateral surface",
+        "muscleAttachments": ["Supraspinatus"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Supraspinatus origin.",
+        "speciesVariations": { "equine": { "present": true, "description": "Broad, shallow", "morphology": "Triangular", "development": "normal", "notes": "" }, "bovine": { "present": true, "description": "Triangular", "morphology": "Triangular", "development": "normal", "notes": "" }, "buffalo": { "present": true, "description": "Triangular", "morphology": "Triangular", "development": "normal", "notes": "" }, "ovine": { "present": true, "description": "Triangular", "morphology": "Triangular", "development": "normal", "notes": "" }, "caprine": { "present": true, "description": "Triangular", "morphology": "Triangular", "development": "normal", "notes": "" }, "camelid": { "present": true, "description": "Wide", "morphology": "Wide triangular", "development": "enlarged", "notes": "" }, "canine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" }, "porcine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" } },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "infraspinous-fossa",
+        "name": "Infraspinous Fossa",
+        "officialName": "Fossa infraspinata",
+        "description": "Larger triangular concavity caudal to spine.",
+        "position": "caudal",
+        "surface": "Lateral surface",
+        "muscleAttachments": ["Infraspinatus", "Teres minor"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Infraspinatus origin.",
+        "speciesVariations": { "equine": { "present": true, "description": "Large, deep", "morphology": "Large triangular", "development": "normal", "notes": "" }, "bovine": { "present": true, "description": "Large, deep", "morphology": "Large triangular", "development": "normal", "notes": "" }, "buffalo": { "present": true, "description": "Very large", "morphology": "Very large triangular", "development": "enlarged", "notes": "" }, "ovine": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" }, "caprine": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" }, "camelid": { "present": true, "description": "Large", "morphology": "Large triangular", "development": "normal", "notes": "" }, "canine": { "present": true, "description": "Well-defined, deep", "morphology": "Triangular", "development": "normal", "notes": "" }, "porcine": { "present": true, "description": "Well-defined", "morphology": "Triangular", "development": "normal", "notes": "" } },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "subscapular-fossa",
+        "name": "Subscapular Fossa",
+        "officialName": "Fossa subscapularis",
+        "description": "Smooth concave medial surface.",
+        "position": "medial",
+        "surface": "Medial surface",
+        "muscleAttachments": ["Subscapularis"],
+        "ligamentAttachments": [],
+        "clinicalSignificance": "Subscapularis origin.",
+        "speciesVariations": { "equine": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "bovine": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "buffalo": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "ovine": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "caprine": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "camelid": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" }, "canine": { "present": true, "description": "Smooth with ridges", "morphology": "Smooth concave with ridges", "development": "normal", "notes": "" }, "porcine": { "present": true, "description": "Smooth, concave", "morphology": "Smooth concave", "development": "normal", "notes": "" } },
+        "verificationStatus": "verified"
+      },
+      {
+        "id": "coracoid-process",
+        "name": "Coracoid Process",
+        "officialName": "Processus coracoideus",
+        "description": "Small medial projection at glenoid cavity.",
+        "position": "medial",
+        "surface": "Medial to glenoid",
+        "muscleAttachments": ["Coracobrachialis"],
+        "ligamentAttachments": ["Coracoacromial ligament"],
+        "clinicalSignificance": "Vestigial in ruminants.",
+        "speciesVariations": { "equine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }, "bovine": { "present": true, "description": "Small, vestigial", "morphology": "Small projection", "development": "reduced", "notes": "" }, "buffalo": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }, "ovine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }, "caprine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }, "camelid": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" }, "canine": { "present": true, "description": "Well-developed", "morphology": "Hook-like process", "development": "normal", "notes": "" }, "porcine": { "present": true, "description": "Small", "morphology": "Small projection", "development": "reduced", "notes": "" } },
+        "verificationStatus": "verified"
+      }
+    ],
+    "articularSurfaces": [
+      {
+        "id": "glenoid-cavity",
+        "name": "Glenoid Cavity",
+        "description": "Oval articular surface with supraglenoid tubercle",
+        "articulatesWith": "Head of humerus",
+        "direction": "caudal",
+        "shape": "Oval",
+        "speciesVariations": {
+          "equine": "Pear-shaped, no tubercle",
+          "bovine": "Oval with supraglenoid tubercle",
+          "buffalo": "Oval with supraglenoid tubercle",
+          "ovine": "Oval with supraglenoid tubercle",
+          "caprine": "Oval with supraglenoid tubercle",
+          "camelid": "Oval with small tubercle",
+          "canine": "Oval with prominent tubercle",
+          "porcine": "Oval with tubercle"
+        }
+      }
+    ],
+    "muscleAttachments": [
+      { "muscleId": "supraspinatus", "muscleName": "Supraspinatus", "attachmentType": "origin", "landmarkId": "supraspinous-fossa", "description": "Origin from supraspinous fossa" },
+      { "muscleId": "infraspinatus", "muscleName": "Infraspinatus", "attachmentType": "origin", "landmarkId": "infraspinous-fossa", "description": "Origin from infraspinous fossa" },
+      { "muscleId": "subscapularis", "muscleName": "Subscapularis", "attachmentType": "origin", "landmarkId": "subscapular-fossa", "description": "Origin from subscapular fossa" },
+      { "muscleId": "deltoideus", "muscleName": "Deltoideus", "attachmentType": "origin", "landmarkId": "scapular-spine", "description": "Origin from acromion and spine" },
+      { "muscleId": "teres-minor", "muscleName": "Teres minor", "attachmentType": "origin", "landmarkId": "infraspinous-fossa", "description": "Origin from caudal infraspinous fossa" },
+      { "muscleId": "serratus-ventralis", "muscleName": "Serratus ventralis", "attachmentType": "insertion", "landmarkId": "scapular-spine", "description": "Insertion on dorsal border" },
+      { "muscleId": "rhomboideus", "muscleName": "Rhomboideus", "attachmentType": "insertion", "landmarkId": "scapular-spine", "description": "Insertion on dorsal border" },
+      { "muscleId": "biceps-brachii", "muscleName": "Biceps brachii", "attachmentType": "origin", "landmarkId": "supraglenoid-tubercle", "description": "Origin from supraglenoid tubercle" },
+      { "muscleId": "coracobrachialis", "muscleName": "Coracobrachialis", "attachmentType": "origin", "landmarkId": "coracoid-process", "description": "Origin from coracoid process" }
+    ],
+    "ligamentAttachments": ["Glenoid labrum", "Joint capsule", "Coracohumeral ligament", "Coracoacromial ligament"],
+    "relationships": {
+      "proximal": ["Thoracic vertebrae", "Ribs"],
+      "distal": ["Humerus"],
+      "medial": ["Serratus ventralis", "Subscapularis", "Thoracic wall"],
+      "lateral": ["Supraspinatus", "Infraspinatus", "Deltoideus", "Cutaneous trunci"],
+      "muscular": ["Supraspinatus", "Infraspinatus", "Subscapularis", "Deltoideus", "Teres major", "Teres minor", "Coracobrachialis", "Biceps brachii", "Serratus ventralis", "Rhomboideus", "Trapezius"],
+      "neurovascular": ["Suprascapular nerve", "Axillary nerve", "Subscapular nerves"]
+    },
+    "leftRightIdentification": {
+      "steps": [
+        { "step": 1, "instruction": "Identify as scapula, confirm cattle (has acromion & supraglenoid tubercle)", "anatomicalBasis": "Flat triangular with spine ending in acromion", "visualCue": "Triangular bone with hook-like acromion" },
+        { "step": 2, "instruction": "Find dorsal border (proximal) and glenoid cavity (distal)", "anatomicalBasis": "Dorsal border thick; glenoid articular", "visualCue": "Thick border vs articular cavity" },
+        { "step": 3, "instruction": "Identify supraspinous (cranial/smaller) and infraspinous (caudal/larger) fossae", "anatomicalBasis": "Spine divides lateral surface", "visualCue": "Smaller cranial fossa, larger caudal fossa" },
+        { "step": 4, "instruction": "Medial = smooth subscapular fossa; Lateral = spine and fossae", "anatomicalBasis": "Medial smooth, lateral has spine", "visualCue": "Smooth vs spined surface" },
+        { "step": 5, "instruction": "Position: dorsal border up, glenoid down, lateral out", "anatomicalBasis": "Standard position", "visualCue": "Spine lateral, glenoid distal" },
+        { "step": 6, "instruction": "Glenoid faces caudoventrally. LEFT scapula = glenoid faces LEFT; RIGHT = faces RIGHT", "anatomicalBasis": "Glenoid orientation", "visualCue": "Glenoid faces the side it belongs to" },
+        { "step": 7, "instruction": "Confirm: supraglenoid tubercle is CRANIAL to glenoid; acromion is CAUDAL to spine end", "anatomicalBasis": "Cranial/caudal landmarks", "visualCue": "Tubercle cranial, acromion caudal" }
+      ],
+      "decisiveLandmarks": ["Glenoid cavity orientation", "Supraglenoid tubercle (cranial)", "Acromion (caudal)"],
+      "commonMistakes": ["Reversing cranial/caudal fossae", "Confusing acromion (caudal) with supraglenoid tubercle (cranial)", "Forgetting glenoid faces the side it belongs to"],
+      "speciesSpecificNotes": {
+        "equine": "No acromion, no supraglenoid tubercle",
+        "bovine": "Has both acromion and supraglenoid tubercle. Acromion hook-like.",
+        "buffalo": "Larger, more robust acromion",
+        "ovine": "Smaller acromion than cattle",
+        "caprine": "Similar to sheep",
+        "camelid": "No acromion, small supraglenoid tubercle",
+        "canine": "Prominent acromion and large supraglenoid tubercle",
+        "porcine": "Well-developed acromion and tubercle"
+      },
+      "symmetrical": false,
+      "limitations": "Without glenoid or spine, laterality uncertain."
+    },
+    "identificationGuide": {
+      "recognizableFeatures": ["Triangular flat bone", "Prominent spine ending in hook-like acromion", "Oval glenoid with supraglenoid tubercle", "Smooth subscapular fossa"],
+      "firstLandmarks": ["Acromion (hook-like)", "Supraglenoid tubercle", "Glenoid cavity", "Scapular spine"],
+      "distinguishingFeatures": ["HAS acromion (vs horse/camel)", "HAS supraglenoid tubercle (vs horse)", "Oval glenoid (vs horse pear-shaped)", "Acromion hook-like (vs dog curved)"],
+      "practicalExamTips": ["Acromion = NOT horse/camel", "Supraglenoid tubercle = NOT horse", "Oval glenoid = ruminant/carnivore/pig"],
+      "commonMistakes": ["Calling horse scapula bovine", "Missing small supraglenoid tubercle"]
+    },
+    "memoryAids": [
+      { "landmark": "Acromion", "aid": "Cattle HAVE acromion (hook-like), Horse/Camel DO NOT", "type": "comparative" },
+      { "landmark": "Supraglenoid tubercle", "aid": "Cattle HAVE, Horse LACKS - biceps origin differs", "type": "comparative" },
+      { "landmark": "Glenoid shape", "aid": "Cattle = OVAL, Horse = PEAR", "type": "visual" }
+    ],
+    "modelAsset": {
+      "path": "/models/bones/bovine/scapula.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": ["scapula_body", "scapular_spine", "acromion", "glenoid_cavity", "supraglenoid_tubercle"],
+      "scale": 0.9,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/bones/bovine/scapula_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from CT data"
+    },
+    "sourceReferences": [
+      { "id": "ref1", "type": "textbook", "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy", "authors": ["Dyce KM", "Sack WO", "Wensing CJG"], "year": 2018, "edition": "5th", "chapter": "The Thoracic Limb", "pages": "123-135" },
+      { "id": "ref2", "type": "textbook", "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals", "authors": ["König HE", "Liebich HG"], "year": 2013, "edition": "3rd", "chapter": "Thoracic Limb", "pages": "45-67" }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  }
+}

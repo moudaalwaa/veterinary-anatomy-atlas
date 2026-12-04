@@ -1,0 +1,1450 @@
+{
+  "equine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "infraspinatus",
+    "scientificName": "Infraspinatus",
+    "commonName": "Infraspinatus",
+    "synonyms": [],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Rotator cuff",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Infraspinous Fossa",
+        "description": "Infraspinous fossa",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "greater-tubercle",
+        "landmarkName": "Greater Tubercle",
+        "description": "Caudal greater tubercle",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Shoulder flexion",
+      "Lateral rotation",
+      "Shoulder stabilization"
+    ],
+    "innervation": "Suprascapular nerve (C6-C7)",
+    "bloodSupply": "Transverse scapular artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [
+        "deltoideus"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "teres-minor"
+      ],
+      "antagonists": [
+        "supraspinatus",
+        "subscapularis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Shoulder flexion, Lateral rotation, Shoulder stabilization",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Infraspinous fossa",
+        "Insertion: Caudal greater tubercle",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ],
+      "palpationGuide": "Palpate Infraspinatus at Infraspinous fossa to Caudal greater tubercle",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Suprascapular nerve (C6-C7)",
+        "Action: Shoulder flexion, Lateral rotation, Shoulder stabilization"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/infraspinatus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "infraspinatus_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/infraspinatus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}

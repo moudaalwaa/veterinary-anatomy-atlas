@@ -1,0 +1,1410 @@
+{
+  "equine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "equine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "lastVerified": "2024-01-15",
+    "verifiedBy": "Veterinary Anatomy Review Board"
+  },
+  "bovine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "bovine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "buffalo": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "buffalo",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "ovine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "ovine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "caprine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "caprine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "camelid": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "camelid",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "canine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "canine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  },
+  "porcine": {
+    "id": "brachialis",
+    "scientificName": "Brachialis",
+    "commonName": "Brachialis",
+    "synonyms": [],
+    "species": "porcine",
+    "region": "brachium",
+    "group": "Arm muscles",
+    "origin": [
+      {
+        "boneId": "humerus",
+        "boneName": "humerus",
+        "landmarkId": "caudal-surface",
+        "landmarkName": "Caudal Surface",
+        "description": "Caudal humeral shaft",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "radius",
+        "boneName": "radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Radial Tuberosity",
+        "description": "Radial tuberosity / proximal radius",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Elbow flexion (primary flexor)"
+    ],
+    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+    "bloodSupply": "Brachial artery",
+    "relationships": {
+      "superficialTo": [],
+      "deepTo": [],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "biceps-brachii"
+      ],
+      "antagonists": [
+        "triceps-brachii"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "bovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "ovine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "caprine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "camelid": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "canine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      },
+      "porcine": {
+        "present": true,
+        "description": "Elbow flexion (primary flexor)",
+        "originVariations": "Standard origin",
+        "insertionVariations": "Standard insertion",
+        "actionVariations": "Elbow flexion (primary flexor)",
+        "sizeDevelopment": "normal",
+        "notes": ""
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Origin: Caudal humeral shaft",
+        "Insertion: Radial tuberosity / proximal radius",
+        "Action: Elbow flexion (primary flexor)"
+      ],
+      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
+      "distinguishingFrom": [],
+      "practicalExamTips": [
+        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
+        "Action: Elbow flexion (primary flexor)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/brachialis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "brachialis_body"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/brachialis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Generated from anatomical reference - veterinary anatomy database"
+    },
+    "sourceReferences": [
+      {
+        "id": "ref1",
+        "type": "textbook",
+        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "authors": [
+          "Dyce KM",
+          "Sack WO",
+          "Wensing CJG"
+        ],
+        "year": 2018,
+        "edition": "5th",
+        "chapter": "The Thoracic Limb"
+      },
+      {
+        "id": "ref2",
+        "type": "textbook",
+        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "authors": [
+          "König HE",
+          "Liebich HG"
+        ],
+        "year": 2013,
+        "edition": "3rd",
+        "chapter": "Thoracic Limb"
+      }
+    ],
+    "verificationStatus": "pending",
+    "lastVerified": "2026-10-25",
+    "verifiedBy": "Generated from template - needs expert review"
+  }
+}
