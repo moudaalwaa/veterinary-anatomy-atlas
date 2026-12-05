@@ -289,7 +289,10 @@ function TubeMesh({
   const mid = structure.points[Math.floor(structure.points.length / 2)]
   const band = (index % 3) - 1 // -1, 0, +1
   const side = index % 2 === 0 ? 1 : -1
-  const labelPos: [number, number, number] = [mid[0], mid[1] + band * 1.0, mid[2] + side * 0.8]
+  // Clamp the label height so no pill drifts off the top of the viewer
+  // (the Axillary Vein label was getting clipped by the header).
+  const labelY = Math.min(mid[1] + band * 1.0, 2.0)
+  const labelPos: [number, number, number] = [mid[0], labelY, mid[2] + side * 0.8]
 
   return (
     <group
@@ -531,10 +534,12 @@ function JointMesh({
         <Html
           position={[0, 0.9, 0]}
           style={{
-            fontSize: '12px',
-            fontWeight: 500,
+            fontSize: '11px',
+            fontWeight: 600,
             color: '#fff',
-            textShadow: '0 0 4px #000',
+            background: 'rgba(0,0,0,0.6)',
+            padding: '1px 6px',
+            borderRadius: '4px',
             pointerEvents: 'none',
             whiteSpace: 'nowrap',
           }}
