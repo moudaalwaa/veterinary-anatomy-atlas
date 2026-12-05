@@ -816,6 +816,18 @@ function RealModelScene({
     return [0, 0, 0] // already longest along Z
   }, [scene, structureId, type])
 
+  // For a real long-bone scan, ignore the procedural non-uniform scale.
+  // That scale (e.g. [0.4, 2, 0.4]) is shaped for the procedural lathe:
+  // it stretches the lathe's Y axis and squashes X/Z. Applied to a real
+  // scan it distorts the true proportions — after the axis alignment the
+  // bone's long axis sits on Z, so the 0.4 squash shortens it and the 2x
+  // stretch fattens a short axis, leaving a short fat spool. A real scan
+  // already has correct anatomy; it only needs the uniform normScale.
+  const isLongBone = type === 'bone' && getProceduralLongestDim(structureId, type) === 3.0
+  const effectiveScale: [number, number, number] = isLongBone
+    ? [1, 1, 1]
+    : (scale as [number, number, number])
+
   // Colour the scan like the procedural shape (bone / muscle colour, plus
   // the selection highlight and the transparent / isolated dimming). The
   // cached scene is rendered once per bone, so mutating its materials in
@@ -839,7 +851,7 @@ function RealModelScene({
     <group
       position={position as [number, number, number]}
       rotation={rotation as [number, number, number]}
-      scale={scale as [number, number, number]}
+      scale={effectiveScale}
       onClick={(e) => {
         e.stopPropagation()
         onClick()
