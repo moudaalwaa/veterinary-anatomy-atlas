@@ -9,18 +9,19 @@ import { LayerControls } from './LayerControls'
 import { LoadingOverlay } from './LoadingOverlay'
 
 // Predefined camera positions for anatomical views
-// Distances are set so the tallest structure (scapula, top ≈ y 2.7) fits:
-// at distance 9.5 with fov 35 the visible half-height is ~3.0.
+// Distances are set so the tallest structure (scapula, top ≈ y 3.2) fits:
+// at distance 11 with fov 35 the visible half-height is ~3.47, centred on
+// y 0.3 so the whole shoulder fits in the default Lateral view.
 const ANATOMICAL_VIEWS: Record<AnatomicalView, { position: [number, number, number]; target: [number, number, number]; fov: number }> = {
-  cranial: { position: [0, 0, 9.5] as const, target: [0, 0, 0] as const, fov: 35 },
-  caudal: { position: [0, 0, -9.5] as const, target: [0, 0, 0] as const, fov: 35 },
-  medial: { position: [-9.5, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  lateral: { position: [9.5, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  dorsal: { position: [0, 9.5, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  palmar: { position: [0, -9.5, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  proximal: { position: [0, 0, 10] as const, target: [0, 0, 0] as const, fov: 30 },
-  distal: { position: [0, 0, -10] as const, target: [0, 0, 0] as const, fov: 30 },
-  threeQuarter: { position: [6, 6, 6] as const, target: [0, 0, 0] as const, fov: 40 },
+  cranial: { position: [0, 0.3, 11] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  caudal: { position: [0, 0.3, -11] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  medial: { position: [-11, 0.3, 0] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  lateral: { position: [11, 0.3, 0] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  dorsal: { position: [0, 11, 0.3] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  palmar: { position: [0, -11, 0.3] as const, target: [0, 0.3, 0] as const, fov: 35 },
+  proximal: { position: [0, 0.3, 10] as const, target: [0, 0.3, 0] as const, fov: 30 },
+  distal: { position: [0, 0.3, -10] as const, target: [0, 0.3, 0] as const, fov: 30 },
+  threeQuarter: { position: [7, 7, 7] as const, target: [0, 0.3, 0] as const, fov: 40 },
 }
 
 // Available views per region
@@ -246,6 +247,7 @@ function TubeMesh({
   transparent,
   isolated,
   labelsVisible,
+  index = 0,
   onClick,
 }: {
   structure: TubeStructure
@@ -253,6 +255,7 @@ function TubeMesh({
   transparent: boolean
   isolated: boolean
   labelsVisible: boolean
+  index?: number
   onClick: () => void
 }) {
   const [hovered, setHovered] = useState(false)
@@ -278,8 +281,11 @@ function TubeMesh({
     })
   }, [structure.color, transparent, isolated, isActive])
 
-  // Label sits at the middle of the cord.
+  // Label sits at the middle of the cord, staggered vertically by index
+  // so neighbouring tubes' labels don't pile on top of each other in
+  // lateral view (where many tube midpoints share the same screen area).
   const mid = structure.points[Math.floor(structure.points.length / 2)]
+  const labelPos: [number, number, number] = [mid[0], mid[1] + ((index % 3) - 1) * 0.55, mid[2]]
 
   return (
     <group
@@ -290,7 +296,7 @@ function TubeMesh({
       <mesh geometry={geometry} material={material} castShadow receiveShadow />
       {labelsVisible && (
         <Html
-          position={mid}
+          position={labelPos}
           style={{
             fontSize: '11px',
             fontWeight: 600,
@@ -730,10 +736,11 @@ function ThoracicLimbModel({
       {/* Tendons Layer */}
       {activeLayers.includes('tendons') && (
         <group name="tendons">
-          {tendonStructures.map((tendon) => (
+          {tendonStructures.map((tendon, i) => (
             <TubeMesh
               key={`${region}-${tendon.id}`}
               structure={tendon}
+              index={i}
               selected={selectedStructure === tendon.id && !highlightedStructure}
               transparent={transparentStructures.includes(tendon.id)}
               isolated={!!isolatedStructure && isolatedStructure !== tendon.id}
@@ -752,10 +759,11 @@ function ThoracicLimbModel({
       {/* Nerves & Vessels Layer */}
       {activeLayers.includes('neurovascular') && (
         <group name="neurovascular">
-          {vesselStructures.map((vessel) => (
+          {vesselStructures.map((vessel, i) => (
             <TubeMesh
               key={`${region}-${vessel.id}`}
               structure={vessel}
+              index={i}
               selected={selectedStructure === vessel.id && !highlightedStructure}
               transparent={transparentStructures.includes(vessel.id)}
               isolated={!!isolatedStructure && isolatedStructure !== vessel.id}
