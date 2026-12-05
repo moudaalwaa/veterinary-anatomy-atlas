@@ -538,6 +538,31 @@ export function ViewerArea() {
         />
       </Canvas>
 
+      {/* Species picked but no region: the scene is empty (ThoracicLimbModel
+          renders nothing without a region), so say so instead of showing a
+          blank dark viewer that looks like broken 3D. */}
+      {!viewer.selectedRegion && (
+        <div
+          className="empty-state"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            pointerEvents: 'none',
+            background: 'transparent',
+          }}
+        >
+          <div className="empty-state-icon">🦴</div>
+          <h2 className="empty-state-title">Select a Region</h2>
+          <p className="empty-state-text">
+            Pick a region in the sidebar (Shoulder, Brachium, Carpus…) to see its bones in 3D.
+          </p>
+        </div>
+      )}
+
       <ViewerControls
         currentView={viewer.currentView}
         onViewChange={setCurrentView}

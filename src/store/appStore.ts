@@ -128,7 +128,18 @@ export const useAppStore = create<AppStore>()(
       // Viewer actions
       setSelectedSpecies: (species) =>
         set((state) => ({
-          viewer: { ...state.viewer, selectedSpecies: species },
+          viewer: {
+            ...state.viewer,
+            selectedSpecies: species,
+            // Picking a species with no region selected left the 3D viewer
+            // blank (ThoracicLimbModel renders nothing without a region),
+            // so users thought the 3D was broken. Default to the first
+            // region so bones appear immediately. A region already chosen
+            // is kept, so switching species compares the same region.
+            selectedRegion: species
+              ? (state.viewer.selectedRegion ?? 'shoulder')
+              : state.viewer.selectedRegion,
+          },
         })),
 
       setSelectedRegion: (region) =>
