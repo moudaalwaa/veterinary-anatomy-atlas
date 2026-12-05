@@ -1400,7 +1400,9 @@ code {
 @media (max-width: 768px) {
   .app {
     grid-template-columns: 1fr;
-    grid-template-rows: var(--header-height) auto 1fr auto;
+    /* Header row is auto: on phones the header wraps to two rows
+       (title row + search row), so a fixed 64px row would clip it. */
+    grid-template-rows: auto auto 1fr auto;
   }
 
   /* Single-column layout must win over the collapsed/panel-open rules. */
@@ -1408,6 +1410,57 @@ code {
   .app.panel-open,
   .app.sidebar-collapsed.panel-open {
     grid-template-columns: 1fr;
+  }
+
+  /* No grid child may force the page wider than the viewport. */
+  .app > * {
+    min-width: 0;
+  }
+
+  /* --- Header: two rows on phones ---
+     Row 1: toggle + (truncated) title + theme + help.
+     Row 2: full-width search.
+     The breadcrumb ("Select a species to begin") is hidden here — the
+     viewer empty state already says it, and it was wrapping over the
+     title and pushing the page wider than the screen. */
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: var(--header-height);
+    padding: var(--space-2) var(--space-3);
+    row-gap: var(--space-2);
+  }
+
+  .header-left {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .header-title {
+    font-size: var(--font-size-base);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-center {
+    display: none;
+  }
+
+  .header-right {
+    flex: 1 1 100%;
+    order: 3;
+    min-width: 0;
+  }
+
+  .header-right .search-container {
+    flex: 1;
+    max-width: none;
+  }
+
+  .search-input {
+    width: 100%;
+    min-width: 0;
   }
 
   .sidebar {
@@ -1431,12 +1484,9 @@ code {
     max-height: 50vh;
   }
 
-  .header-title {
-    font-size: var(--font-size-lg);
-  }
-
+  /* 4 columns is too cramped below tablet widths — keep 2. */
   .animal-cards {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .viewer-controls {
