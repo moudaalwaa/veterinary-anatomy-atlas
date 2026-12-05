@@ -281,11 +281,15 @@ function TubeMesh({
     })
   }, [structure.color, transparent, isolated, isActive])
 
-  // Label sits at the middle of the cord, staggered vertically by index
-  // so neighbouring tubes' labels don't pile on top of each other in
-  // lateral view (where many tube midpoints share the same screen area).
+  // Label sits near the middle of the cord, fanned out in both Y and Z so
+  // neighbouring tubes' labels don't pile on top of each other in lateral
+  // view (where many tube midpoints share the same screen area). The
+  // spread (±1.0 in Y, ±0.8 in Z) is wider than a label pill, so pills
+  // in different bands can't cover each other.
   const mid = structure.points[Math.floor(structure.points.length / 2)]
-  const labelPos: [number, number, number] = [mid[0], mid[1] + ((index % 3) - 1) * 0.55, mid[2]]
+  const band = (index % 3) - 1 // -1, 0, +1
+  const side = index % 2 === 0 ? 1 : -1
+  const labelPos: [number, number, number] = [mid[0], mid[1] + band * 1.0, mid[2] + side * 0.8]
 
   return (
     <group
@@ -763,7 +767,9 @@ function ThoracicLimbModel({
             <TubeMesh
               key={`${region}-${vessel.id}`}
               structure={vessel}
-              index={i}
+              // +10 so vessel labels use different stagger bands than the
+              // tendon labels (the two lists have separate indices).
+              index={i + 10}
               selected={selectedStructure === vessel.id && !highlightedStructure}
               transparent={transparentStructures.includes(vessel.id)}
               isolated={!!isolatedStructure && isolatedStructure !== vessel.id}
