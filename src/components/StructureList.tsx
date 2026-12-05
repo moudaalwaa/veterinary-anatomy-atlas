@@ -121,6 +121,15 @@ export function StructureList({ species }: { species: SpeciesCategory }) {
             />
             <span className="checkbox-label">Tendons</span>
           </label>
+          <label className="checkbox">
+            <input
+              type="checkbox"
+              className="checkbox-input"
+              checked={activeLayers.includes('neurovascular')}
+              onChange={() => toggleLayer('neurovascular')}
+            />
+            <span className="checkbox-label">Nerves &amp; Vessels</span>
+          </label>
         </div>
       </div>
 
