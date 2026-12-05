@@ -9,16 +9,18 @@ import { LayerControls } from './LayerControls'
 import { LoadingOverlay } from './LoadingOverlay'
 
 // Predefined camera positions for anatomical views
+// Distances are set so the tallest structure (scapula, top ≈ y 2.7) fits:
+// at distance 9.5 with fov 35 the visible half-height is ~3.0.
 const ANATOMICAL_VIEWS: Record<AnatomicalView, { position: [number, number, number]; target: [number, number, number]; fov: number }> = {
-  cranial: { position: [0, 0, 8] as const, target: [0, 0, 0] as const, fov: 35 },
-  caudal: { position: [0, 0, -8] as const, target: [0, 0, 0] as const, fov: 35 },
-  medial: { position: [-8, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  lateral: { position: [8, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  dorsal: { position: [0, 8, 0] as const, target: [0, 0, 0] as const, fov: 35 },
-  palmar: { position: [0, -8, 0] as const, target: [0, 0, 0] as const, fov: 35 },
+  cranial: { position: [0, 0, 9.5] as const, target: [0, 0, 0] as const, fov: 35 },
+  caudal: { position: [0, 0, -9.5] as const, target: [0, 0, 0] as const, fov: 35 },
+  medial: { position: [-9.5, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
+  lateral: { position: [9.5, 0, 0] as const, target: [0, 0, 0] as const, fov: 35 },
+  dorsal: { position: [0, 9.5, 0] as const, target: [0, 0, 0] as const, fov: 35 },
+  palmar: { position: [0, -9.5, 0] as const, target: [0, 0, 0] as const, fov: 35 },
   proximal: { position: [0, 0, 10] as const, target: [0, 0, 0] as const, fov: 30 },
   distal: { position: [0, 0, -10] as const, target: [0, 0, 0] as const, fov: 30 },
-  threeQuarter: { position: [5, 5, 5] as const, target: [0, 0, 0] as const, fov: 40 },
+  threeQuarter: { position: [6, 6, 6] as const, target: [0, 0, 0] as const, fov: 40 },
 }
 
 // Available views per region
@@ -290,10 +292,12 @@ function TubeMesh({
         <Html
           position={mid}
           style={{
-            fontSize: '12px',
-            fontWeight: 500,
+            fontSize: '11px',
+            fontWeight: 600,
             color: '#fff',
-            textShadow: '0 0 4px #000',
+            background: 'rgba(0,0,0,0.6)',
+            padding: '1px 6px',
+            borderRadius: '4px',
             pointerEvents: 'none',
             whiteSpace: 'nowrap',
           }}
@@ -382,7 +386,10 @@ function getVesselStructures(species: SpeciesCategory, region: string): TubeStru
   switch (region) {
     case 'shoulder':
       structures.push(
-        { id: 'axillary-artery', label: 'Axillary Artery', points: P([[0.15, 2.4, -0.3], [0.15, 1.5, -0.25], [0.15, 0.7, -0.2]]), radius: 0.075 * s, color: ARTERY, systemId: 'arterial-tree' },
+        // NOTE: the artery runs IN FRONT of the scapula blade (positive z),
+        // not behind it — the blade is rotated 45° and swallows anything at
+        // z ≈ -0.3, which is why the first version was invisible.
+        { id: 'axillary-artery', label: 'Axillary Artery', points: P([[0.55, 2.4, 0.4], [0.55, 1.5, 0.35], [0.5, 0.7, 0.3]]), radius: 0.09 * s, color: ARTERY, systemId: 'arterial-tree' },
         { id: 'axillary-vein', label: 'Axillary Vein', points: P([[-0.15, 2.4, -0.35], [-0.15, 1.5, -0.3], [-0.15, 0.7, -0.25]]), radius: 0.09 * s, color: VEIN },
         { id: 'brachial-plexus', label: 'Brachial Plexus', points: P([[0.4, 2.3, 0.1], [0.45, 1.5, 0.15], [0.4, 0.8, 0.2]]), radius: 0.05 * s, color: NERVE, systemId: 'brachial-plexus' },
       )
@@ -625,10 +632,12 @@ function StructureMesh({
         <Html
           position={[0, 2.5, 0]}
           style={{
-            fontSize: '12px',
-            fontWeight: 500,
+            fontSize: '11px',
+            fontWeight: 600,
             color: '#fff',
-            textShadow: '0 0 4px #000',
+            background: 'rgba(0,0,0,0.6)',
+            padding: '1px 6px',
+            borderRadius: '4px',
             pointerEvents: 'none',
             whiteSpace: 'nowrap',
           }}
@@ -1023,7 +1032,7 @@ export function ViewerArea() {
   return (
     <div className="viewer-area">
       <Canvas
-        camera={{ position: [0, 0, 5] }}
+        camera={{ position: [0, 0, 6.5] }}
         gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true }}
         shadows={true}
         performance={{ min: 0.5, max: 2 }}
