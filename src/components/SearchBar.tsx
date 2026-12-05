@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { Search, X, Bone, Dumbbell, Landmark, Globe, Layers } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
+import { anatomicalDatabase } from '../data/database'
 import { SearchResult, SpeciesCategory, AnatomicalRegion, BreadcrumbItem } from '../types/anatomy'
 
 const SPECIES_LABELS: Record<SpeciesCategory, string> = {
@@ -40,6 +41,11 @@ export function SearchBar() {
     setSearchResults,
     clearSearch,
     pushBreadcrumb,
+    selectStructure,
+    selectSystemItem,
+    setSelectedLandmark,
+    setSelectedSpecies,
+    setSelectedRegion,
     viewer: { selectedSpecies },
   } = useAppStore()
 
@@ -61,10 +67,9 @@ export function SearchBar() {
   const handleSearch = (query: string) => {
     setSearchQuery(query)
     if (query.trim().length >= 2) {
-      // In a real implementation, this would search the anatomical database
-      // For now, we'll show mock results
-      const mockResults = generateMockResults(query, selectedSpecies)
-      setSearchResults(mockResults)
+      // Search the anatomical database (bones, landmarks, muscles, system items)
+      const results = anatomicalDatabase.search(query, selectedSpecies ?? undefined)
+      setSearchResults(results)
       setShowResults(true)
     } else {
       setSearchResults([])
@@ -73,7 +78,22 @@ export function SearchBar() {
   }
 
   const handleResultClick = (result: SearchResult) => {
-    // Navigate to the result
+    // Resolve the result against the database and open its detail view.
+    // Search ran against the currently selected species (or equine), so
+    // switch the viewer to the result's species/region as well.
+    setSelectedSpecies(result.species)
+    setSelectedRegion(result.region)
+    if (result.type === 'bone' || result.type === 'muscle') {
+      selectStructure(result.dataId, result.type)
+    } else if (result.type === 'landmark' && result.parentBoneId) {
+      // Landmarks live on a bone: select the parent bone, then highlight
+      // the landmark itself.
+      selectStructure(result.parentBoneId, 'bone')
+      setSelectedLandmark(result.dataId)
+    } else if (result.type === 'comparison') {
+      // System items (joints, nerves, arteries, hoof) from systems.ts.
+      selectSystemItem(result.dataId)
+    }
     pushBreadcrumb({
       label: result.name,
       path: `/${result.species}/${result.region}/${result.dataId}`,
@@ -179,132 +199,4 @@ export function SearchBar() {
       )}
     </div>
   )
-}
-
-// Mock search results generator - in production this would query the anatomical database
-function generateMockResults(query: string, species: SpeciesCategory | null): SearchResult[] {
-  const lowerQuery = query.toLowerCase()
-  const results: SearchResult[] = []
-
-  // Mock bone data
-  const bones = [
-    { id: 'scapula', name: 'Scapula', scientificName: 'Scapula', region: 'shoulder' as AnatomicalRegion },
-    { id: 'humerus', name: 'Humerus', scientificName: 'Humerus', region: 'brachium' as AnatomicalRegion },
-    { id: 'radius', name: 'Radius', scientificName: 'Radius', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'ulna', name: 'Ulna', scientificName: 'Ulna', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'radial-carpal', name: 'Radial Carpal', scientificName: 'Os carpi radiale', region: 'carpus' as AnatomicalRegion },
-    { id: 'intermediate-carpal', name: 'Intermediate Carpal', scientificName: 'Os carpi intermedium', region: 'carpus' as AnatomicalRegion },
-    { id: 'ulnar-carpal', name: 'Ulnar Carpal', scientificName: 'Os carpi ulnare', region: 'carpus' as AnatomicalRegion },
-    { id: 'accessory-carpal', name: 'Accessory Carpal', scientificName: 'Os carpi accessorium', region: 'carpus' as AnatomicalRegion },
-    { id: 'mc3', name: 'Third Metacarpal', scientificName: 'Os metacarpale III', region: 'metacarpus' as AnatomicalRegion },
-    { id: 'mc4', name: 'Fourth Metacarpal', scientificName: 'Os metacarpale IV', region: 'metacarpus' as AnatomicalRegion },
-    { id: 'proximal-phalanx', name: 'Proximal Phalanx', scientificName: 'Phalanx proximalis', region: 'digits' as AnatomicalRegion },
-    { id: 'middle-phalanx', name: 'Middle Phalanx', scientificName: 'Phalanx media', region: 'digits' as AnatomicalRegion },
-    { id: 'distal-phalanx', name: 'Distal Phalanx', scientificName: 'Phalanx distalis', region: 'digits' as AnatomicalRegion },
-  ]
-
-  // Mock muscle data
-  const muscles = [
-    { id: 'supraspinatus', name: 'Supraspinatus', scientificName: 'Musculus supraspinatus', region: 'shoulder' as AnatomicalRegion },
-    { id: 'infraspinatus', name: 'Infraspinatus', scientificName: 'Musculus infraspinatus', region: 'shoulder' as AnatomicalRegion },
-    { id: 'subscapularis', name: 'Subscapularis', scientificName: 'Musculus subscapularis', region: 'shoulder' as AnatomicalRegion },
-    { id: 'deltoideus', name: 'Deltoideus', scientificName: 'Musculus deltoideus', region: 'shoulder' as AnatomicalRegion },
-    { id: 'biceps-brachii', name: 'Biceps Brachii', scientificName: 'Musculus biceps brachii', region: 'brachium' as AnatomicalRegion },
-    { id: 'triceps-brachii', name: 'Triceps Brachii', scientificName: 'Musculus triceps brachii', region: 'brachium' as AnatomicalRegion },
-    { id: 'brachialis', name: 'Brachialis', scientificName: 'Musculus brachialis', region: 'brachium' as AnatomicalRegion },
-    { id: 'extensor-carpi-radialis', name: 'Extensor Carpi Radialis', scientificName: 'Musculus extensor carpi radialis', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'common-digital-extensor', name: 'Common Digital Extensor', scientificName: 'Musculus extensor digitorum communis', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'flexor-carpi-radialis', name: 'Flexor Carpi Radialis', scientificName: 'Musculus flexor carpi radialis', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'superficial-digital-flexor', name: 'Superficial Digital Flexor', scientificName: 'Musculus flexor digitorum superficialis', region: 'antebrachium' as AnatomicalRegion },
-    { id: 'deep-digital-flexor', name: 'Deep Digital Flexor', scientificName: 'Musculus flexor digitorum profundus', region: 'antebrachium' as AnatomicalRegion },
-  ]
-
-  // Mock landmarks
-  const landmarks = [
-    { id: 'scapular-spine', name: 'Scapular Spine', scientificName: 'Spina scapulae', parentId: 'scapula' },
-    { id: 'supraspinous-fossa', name: 'Supraspinous Fossa', scientificName: 'Fossa supraspinata', parentId: 'scapula' },
-    { id: 'infraspinous-fossa', name: 'Infraspinous Fossa', scientificName: 'Fossa infraspinata', parentId: 'scapula' },
-    { id: 'glenoid-cavity', name: 'Glenoid Cavity', scientificName: 'Cavitas glenoidalis', parentId: 'scapula' },
-    { id: 'acromion', name: 'Acromion', scientificName: 'Acromion', parentId: 'scapula' },
-    { id: 'greater-tubercle', name: 'Greater Tubercle', scientificName: 'Tuberculum majus', parentId: 'humerus' },
-    { id: 'lesser-tubercle', name: 'Lesser Tubercle', scientificName: 'Tuberculum minus', parentId: 'humerus' },
-    { id: 'intertubercular-groove', name: 'Intertubercular Groove', scientificName: 'Sulcus intertubercularis', parentId: 'humerus' },
-    { id: 'deltoid-tuberosity', name: 'Deltoid Tuberosity', scientificName: 'Tuberositas deltoidea', parentId: 'humerus' },
-    { id: 'radial-groove', name: 'Radial Groove', scientificName: 'Sulcus radialis', parentId: 'humerus' },
-    { id: 'olecranon', name: 'Olecranon', scientificName: 'Olecranon', parentId: 'ulna' },
-    { id: 'trochlear-notch', name: 'Trochlear Notch', scientificName: 'Incisura trochlearis', parentId: 'ulna' },
-    { id: 'radial-head', name: 'Radial Head', scientificName: 'Caput radii', parentId: 'radius' },
-    { id: 'styloid-process-radius', name: 'Styloid Process (Radius)', scientificName: 'Processus styloideus radii', parentId: 'radius' },
-    { id: 'styloid-process-ulna', name: 'Styloid Process (Ulna)', scientificName: 'Processus styloideus ulnae', parentId: 'ulna' },
-  ]
-
-  const targetSpecies = species || 'equine'
-
-  // Search bones
-  bones.forEach((bone) => {
-    const matchedTerms: string[] = []
-    if (bone.name.toLowerCase().includes(lowerQuery)) matchedTerms.push(bone.name)
-    if (bone.scientificName.toLowerCase().includes(lowerQuery)) matchedTerms.push(bone.scientificName)
-    if (matchedTerms.length > 0) {
-      results.push({
-        id: `search-bone-${bone.id}`,
-        type: 'bone',
-        name: bone.name,
-        scientificName: bone.scientificName,
-        species: targetSpecies,
-        region: bone.region,
-        description: `${bone.name} of the ${SPECIES_LABELS[targetSpecies].toLowerCase()}`,
-        matchedTerms,
-        relevanceScore: 100,
-        dataId: bone.id,
-      })
-    }
-  })
-
-  // Search muscles
-  muscles.forEach((muscle) => {
-    const matchedTerms: string[] = []
-    if (muscle.name.toLowerCase().includes(lowerQuery)) matchedTerms.push(muscle.name)
-    if (muscle.scientificName.toLowerCase().includes(lowerQuery)) matchedTerms.push(muscle.scientificName)
-    if (matchedTerms.length > 0) {
-      results.push({
-        id: `search-muscle-${muscle.id}`,
-        type: 'muscle',
-        name: muscle.name,
-        scientificName: muscle.scientificName,
-        species: targetSpecies,
-        region: muscle.region,
-        description: `${muscle.name} of the ${SPECIES_LABELS[targetSpecies].toLowerCase()}`,
-        matchedTerms,
-        relevanceScore: 90,
-        dataId: muscle.id,
-      })
-    }
-  })
-
-  // Search landmarks
-  landmarks.forEach((landmark) => {
-    const matchedTerms: string[] = []
-    if (landmark.name.toLowerCase().includes(lowerQuery)) matchedTerms.push(landmark.name)
-    if (landmark.scientificName.toLowerCase().includes(lowerQuery)) matchedTerms.push(landmark.scientificName)
-    if (matchedTerms.length > 0) {
-      results.push({
-        id: `search-landmark-${landmark.id}`,
-        type: 'landmark',
-        name: landmark.name,
-        scientificName: landmark.scientificName,
-        species: targetSpecies,
-        region: 'shoulder' as AnatomicalRegion, // Would be derived from parent bone
-        description: `${landmark.name} on the ${SPECIES_LABELS[targetSpecies].toLowerCase()}`,
-        matchedTerms,
-        relevanceScore: 80,
-        dataId: landmark.id,
-      })
-    }
-  })
-
-  // Sort by relevance and limit
-  return results
-    .sort((a, b) => b.relevanceScore - a.relevanceScore)
-    .slice(0, 10)
 }

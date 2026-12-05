@@ -2,6 +2,7 @@
 // Handles GLB/gltf loading with fallback to illustrations
 
 import * as THREE from 'three'
+import { useEffect, useState } from 'react'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import type { ModelAsset } from '../types/anatomy'
 
@@ -25,9 +26,19 @@ class AnatomicalModelLoader {
   private loadingPromises: Map<string, Promise<ModelLoadResult>> = new Map()
   private basePath: string
 
-  constructor(basePath: string = '/models') {
+  // basePath defaults to '' because modelAsset.path already carries the
+  // full public path (e.g. '/models/bones/equine/scapula.glb'). A previous
+  // default of '/models' produced '/models/models/...' and 404'd every load.
+  constructor(basePath: string = '') {
     this.loader = new GLTFLoader()
     this.basePath = basePath
+  }
+
+  /** Resolve the fetch URL for an asset without ever doubling the base path. */
+  private resolvePath(assetPath: string): string {
+    const path = assetPath.startsWith('/') ? assetPath : `/${assetPath}`
+    if (this.basePath && path.startsWith(this.basePath)) return path
+    return `${this.basePath}${path}`
   }
 
   async loadModel(asset: ModelAsset): Promise<ModelLoadResult> {
@@ -58,7 +69,7 @@ class AnatomicalModelLoader {
   }
 
   private async loadModelInternal(asset: ModelAsset): Promise<ModelLoadResult> {
-    const fullPath = `${this.basePath}${asset.path}`
+    const fullPath = this.resolvePath(asset.path)
 
     try {
       const gltf = await this.loadGLTF(fullPath)
@@ -246,15 +257,58 @@ class AnatomicalModelLoader {
 // Singleton instance
 export const modelLoader = new AnatomicalModelLoader()
 
-// React hook for using models
-export function useAnatomicalModel(asset: ModelAsset | null) {
-  // This would be a React hook using useState/useEffect
-  // For now, return the loader interface
-  return {
-    load: () => asset ? modelLoader.loadModel(asset) : Promise.resolve({ success: false, error: 'No asset' }),
-    getMesh: (name: string) => asset ? modelLoader.getMesh(asset.path, name) : undefined,
-    clone: () => asset ? modelLoader.cloneModel(asset.path) : null,
-  }
+// React hook for using models: loads the GLB for the given asset (or its
+// fallback) and reports loading / error state. Returns a fresh result when
+// the asset changes; safe to call with null (reports "No asset" error).
+export function useAnatomicalModel(asset: ModelAsset | null): {
+  model: LoadedModel | null
+  loading: boolean
+  error: string | null
+  fallbackUsed: boolean
+} {
+  const [model, setModel] = useState<LoadedModel | null>(null)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const [fallbackUsed, setFallbackUsed] = useState(false)
+
+  useEffect(() => {
+    let cancelled = false
+    if (!asset) {
+      setModel(null)
+      setLoading(false)
+      setError('No asset')
+      setFallbackUsed(false)
+      return
+    }
+    setLoading(true)
+    setError(null)
+    setFallbackUsed(false)
+    modelLoader
+      .loadModel(asset)
+      .then((result) => {
+        if (cancelled) return
+        if (result.success && result.model) {
+          setModel(result.model)
+          setFallbackUsed(!!result.fallbackUsed)
+        } else {
+          setModel(null)
+          setError(result.error ?? 'Failed to load model')
+        }
+      })
+      .catch((err: unknown) => {
+        if (cancelled) return
+        setModel(null)
+        setError(err instanceof Error ? err.message : 'Failed to load model')
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [asset?.path])
+
+  return { model, loading, error, fallbackUsed }
 }
 
 // Utility to create anatomical coordinate axes helper

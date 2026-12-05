@@ -62,7 +62,11 @@ export function IdentificationTab({ structure }: IdentificationTabProps) {
   ]
   const [testOrientation, setTestOrientation] = useState(testOrientations[0])
 
-  const correctSide = 'left' // In production, this would be randomized
+  // The correct side is randomized per question (previously hardcoded
+  // to 'left', so the test always expected the same answer).
+  const [correctSide, setCorrectSide] = useState<'left' | 'right'>(
+    () => (Math.random() < 0.5 ? 'left' : 'right'),
+  )
 
   const handleTestAnswer = (answer: 'left' | 'right') => {
     setTestAnswer(answer)
@@ -74,6 +78,7 @@ export function IdentificationTab({ structure }: IdentificationTabProps) {
     setTestAnswer(null)
     setTestResult(null)
     setShowExplanation(false)
+    setCorrectSide(Math.random() < 0.5 ? 'left' : 'right')
     setTestOrientation(testOrientations[Math.floor(Math.random() * testOrientations.length)])
     setCurrentStep(0)
   }

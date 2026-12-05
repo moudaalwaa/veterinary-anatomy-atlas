@@ -1,6 +1,10 @@
 // Veterinary Thoracic Limb Anatomy Atlas - Core Type Definitions
 // Based on Nomina Anatomica Veterinaria and standard veterinary anatomy references
 
+// Type-only import (erased at compile time) — systems.ts only imports
+// types from this file, so there is no runtime circular dependency.
+import type { AnatomicalSystemItem } from '../data/systems'
+
 // ============================================
 // SPECIES AND CATEGORIES
 // ============================================
@@ -281,6 +285,8 @@ export interface SpeciesComparison {
   functionalSignificance: string;
   sourceReferences: SourceReference[];
   verificationStatus: 'verified' | 'pending' | 'disputed';
+  // Textbook pages for the comparison (comparisons.json carries `pages`).
+  pages?: string;
 }
 
 export interface ComparisonFeatureData {
@@ -373,6 +379,8 @@ export interface SearchResult {
   matchedTerms: string[];
   relevanceScore: number;
   dataId: string;
+  // For landmark results: the id of the bone the landmark belongs to.
+  parentBoneId?: string;
 }
 
 export interface BreadcrumbItem {
@@ -442,6 +450,9 @@ export interface AppState {
   };
   currentBone: BoneData | null;
   currentMuscle: MuscleData | null;
+  // System item (joint / nerve / artery / hoof) selected from the 3D view
+  // or search — rendered by SystemItemDetail in the info panel.
+  currentSystemItem: AnatomicalSystemItem | null;
 }
 
 // ============================================

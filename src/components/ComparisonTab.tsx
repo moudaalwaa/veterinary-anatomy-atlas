@@ -1,7 +1,8 @@
 import React, { useState } from 'react'
 import { Layers, ChevronRight, Globe, BookOpen, AlertCircle, CheckCircle } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
-import { SpeciesCategory, SpeciesComparison, ComparisonFeatureData, ComparisonFeatureEntry, SpeciesInfo } from '../types/anatomy'
+import { anatomicalDatabase } from '../data/database'
+import { SpeciesCategory, SpeciesComparison, SpeciesInfo } from '../types/anatomy'
 
 interface ComparisonTabProps {
   structureId: string
@@ -34,198 +35,20 @@ const SPECIES_INFO: SpeciesInfo[] = [
   { id: 'buffalo', name: 'Buffalo', commonName: 'Buffalo', group: 'greater_ruminant', scientificName: 'Bubalus bubalis', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 6, verified: true, referenceSources: [] },
   { id: 'ovine', name: 'Ovine', commonName: 'Sheep', group: 'small_ruminant', scientificName: 'Ovis aries', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 6, verified: true, referenceSources: [] },
   { id: 'caprine', name: 'Caprine', commonName: 'Goat', group: 'small_ruminant', scientificName: 'Capra hircus', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 6, verified: true, referenceSources: [] },
-  { id: 'camelid', name: 'Camelid', commonName: 'Camel', group: 'camelid', scientificName: 'Camelus dromedarius', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: false, ulnaComplete: false, radiusUlnaFused: true, metacarpalFusion: '', carpalBoneCount: 7, verified: true, referenceSources: [] },
+  { id: 'camelid', name: 'Camelid', commonName: 'Camel', group: 'camelid', scientificName: 'Camelus dromedarius', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: false, radiusUlnaFused: true, metacarpalFusion: '', carpalBoneCount: 7, verified: true, referenceSources: [] },
   { id: 'canine', name: 'Canine', commonName: 'Dog', group: 'canine', scientificName: 'Canis lupus familiaris', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 7, verified: true, referenceSources: [] },
-  { id: 'porcine', name: 'Porcine', commonName: 'Pig', group: 'porcine', scientificName: 'Sus scrofa domesticus', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: true, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 8, verified: true, referenceSources: [] },
+  { id: 'porcine', name: 'Porcine', commonName: 'Pig', group: 'porcine', scientificName: 'Sus scrofa domesticus', description: '', thoracicLimbCharacteristics: '', digitFormula: '', weightBearingDigits: [], accessoryDigits: [], hasAcromion: false, ulnaComplete: true, radiusUlnaFused: false, metacarpalFusion: '', carpalBoneCount: 8, verified: true, referenceSources: [] },
 ]
-
-const ALL_SPECIES: SpeciesCategory[] = ['equine', 'bovine', 'buffalo', 'ovine', 'caprine', 'camelid', 'canine', 'porcine']
-
-function createDefaultSpeciesData(): Record<SpeciesCategory, ComparisonFeatureData> {
-  const speciesData: Record<SpeciesCategory, ComparisonFeatureData> = {} as Record<SpeciesCategory, ComparisonFeatureData>
-  for (const species of ALL_SPECIES) {
-    speciesData[species] = {
-      value: 'Present',
-      present: true,
-      development: 'normal',
-      morphology: '',
-      notes: '',
-    }
-  }
-  return speciesData
-}
-
-function generateMockComparison(structureId: string, structureType: 'bone' | 'muscle'): SpeciesComparison {
-  const features: Record<string, ComparisonFeatureEntry> = {}
-
-  if (structureType === 'bone') {
-    const boneFeatures = getBoneComparisonFeatures(structureId)
-    Object.assign(features, boneFeatures)
-  } else {
-    const muscleFeatures = getMuscleComparisonFeatures()
-    Object.assign(features, muscleFeatures)
-  }
-
-  return {
-    id: `comp-${structureId}`,
-    structureId,
-    structureName: structureId,
-    structureType,
-    species: ALL_SPECIES,
-    features,
-    summary: generateComparisonSummary(features),
-    distinguishingLandmarks: getDistinguishingLandmarks(structureId),
-    practicalExamGuide: generatePracticalGuide(structureId),
-    functionalSignificance: generateFunctionalSignificance(structureId),
-    sourceReferences: [],
-    verificationStatus: 'pending',
-  }
-}
-
-function getBoneComparisonFeatures(structureId: string): Record<string, ComparisonFeatureEntry> {
-  const featureMap: Record<string, Array<{feature: string, category: 'morphology' | 'development' | 'fusion' | 'presence' | 'orientation' | 'function', significance: 'major' | 'moderate' | 'minor' | 'diagnostic'}>> = {
-    scapula: [
-      { feature: 'Overall Shape', category: 'morphology', significance: 'major' },
-      { feature: 'Scapular Spine', category: 'morphology', significance: 'major' },
-      { feature: 'Acromion', category: 'presence', significance: 'diagnostic' },
-      { feature: 'Supraspinous Fossa', category: 'morphology', significance: 'major' },
-      { feature: 'Infraspinous Fossa', category: 'morphology', significance: 'major' },
-      { feature: 'Subscapular Fossa', category: 'morphology', significance: 'moderate' },
-      { feature: 'Glenoid Cavity Shape', category: 'morphology', significance: 'major' },
-      { feature: 'Borders & Angles', category: 'morphology', significance: 'moderate' },
-    ],
-    humerus: [
-      { feature: 'Head Shape', category: 'morphology', significance: 'major' },
-      { feature: 'Greater Tubercle', category: 'morphology', significance: 'diagnostic' },
-      { feature: 'Lesser Tubercle', category: 'morphology', significance: 'major' },
-      { feature: 'Intertubercular Groove', category: 'morphology', significance: 'major' },
-      { feature: 'Deltoid Tuberosity', category: 'morphology', significance: 'major' },
-      { feature: 'Radial Groove', category: 'morphology', significance: 'moderate' },
-      { feature: 'Distal Condyles', category: 'morphology', significance: 'major' },
-      { feature: 'Epicondyles', category: 'morphology', significance: 'moderate' },
-    ],
-    radius: [
-      { feature: 'Proximal Articulation', category: 'morphology', significance: 'major' },
-      { feature: 'Shaft Curvature', category: 'morphology', significance: 'moderate' },
-      { feature: 'Styloid Process', category: 'morphology', significance: 'diagnostic' },
-      { feature: 'Interosseous Border', category: 'morphology', significance: 'moderate' },
-    ],
-    ulna: [
-      { feature: 'Completeness', category: 'development', significance: 'diagnostic' },
-      { feature: 'Olecranon Size', category: 'morphology', significance: 'major' },
-      { feature: 'Trochlear Notch', category: 'morphology', significance: 'major' },
-      { feature: 'Anconeal Process', category: 'presence', significance: 'diagnostic' },
-      { feature: 'Fusion to Radius', category: 'fusion', significance: 'diagnostic' },
-    ],
-    'radial-carpal': [
-      { feature: 'Size & Shape', category: 'morphology', significance: 'major' },
-      { feature: 'Fusion with Intermediate', category: 'fusion', significance: 'diagnostic' },
-    ],
-    'intermediate-carpal': [
-      { feature: 'Size & Shape', category: 'morphology', significance: 'moderate' },
-      { feature: 'Fusion Patterns', category: 'fusion', significance: 'diagnostic' },
-    ],
-    'ulnar-carpal': [
-      { feature: 'Size & Shape', category: 'morphology', significance: 'moderate' },
-      { feature: 'Fusion with Accessory', category: 'fusion', significance: 'diagnostic' },
-    ],
-    'accessory-carpal': [
-      { feature: 'Presence', category: 'presence', significance: 'diagnostic' },
-      { feature: 'Size', category: 'morphology', significance: 'moderate' },
-    ],
-    mc3: [
-      { feature: 'Principal Weight-Bearing', category: 'function', significance: 'diagnostic' },
-      { feature: 'Fusion with MC4', category: 'fusion', significance: 'diagnostic' },
-      { feature: 'Splint Bones (MC2/4)', category: 'development', significance: 'diagnostic' },
-      { feature: 'Distal Articular Surface', category: 'morphology', significance: 'major' },
-    ],
-    mc4: [
-      { feature: 'Weight-Bearing Role', category: 'function', significance: 'diagnostic' },
-      { feature: 'Fusion with MC3', category: 'fusion', significance: 'diagnostic' },
-    ],
-    'proximal-phalanx': [
-      { feature: 'Length/Width Ratio', category: 'morphology', significance: 'major' },
-      { feature: 'Articular Surface Shape', category: 'morphology', significance: 'moderate' },
-    ],
-    'distal-phalanx': [
-      { feature: 'Coffin Bone Shape', category: 'morphology', significance: 'diagnostic' },
-      { feature: 'Solar Surface', category: 'morphology', significance: 'major' },
-      { feature: 'Ungual Crest', category: 'morphology', significance: 'moderate' },
-    ],
-  }
-
-  const defaultFeatures = [
-    { feature: 'Overall Morphology', category: 'morphology', significance: 'major' },
-    { feature: 'Size', category: 'development', significance: 'moderate' },
-    { feature: 'Articular Surfaces', category: 'morphology', significance: 'major' },
-    { feature: 'Muscle Attachments', category: 'morphology', significance: 'moderate' },
-  ]
-
-  const featureList = featureMap[structureId] || defaultFeatures
-
-  const result: Record<string, ComparisonFeatureEntry> = {}
-  for (const f of featureList) {
-    result[f.feature] = {
-      category: f.category,
-      significance: f.significance,
-      data: createDefaultSpeciesData(),
-    }
-  }
-  return result
-}
-
-function getMuscleComparisonFeatures(): Record<string, ComparisonFeatureEntry> {
-  const featureList = [
-    { feature: 'Origin Pattern', category: 'morphology', significance: 'major' },
-    { feature: 'Insertion Pattern', category: 'morphology', significance: 'major' },
-    { feature: 'Fiber Architecture', category: 'morphology', significance: 'moderate' },
-    { feature: 'Innervation', category: 'function', significance: 'moderate' },
-    { feature: 'Action', category: 'function', significance: 'major' },
-    { feature: 'Presence/Development', category: 'development', significance: 'diagnostic' },
-  ] as const
-
-  const result: Record<string, ComparisonFeatureEntry> = {}
-  for (const f of featureList) {
-    result[f.feature] = {
-      category: f.category,
-      significance: f.significance,
-      data: createDefaultSpeciesData(),
-    }
-  }
-  return result
-}
-
-function generateComparisonSummary(features: Record<string, ComparisonFeatureEntry>): string {
-  const featureNames = Object.keys(features).slice(0, 3)
-  return `The structure shows significant interspecies variation reflecting locomotor adaptations. Key differences include ${featureNames.join(', ')}. These variations are diagnostically important for species identification in veterinary anatomy examinations.`
-}
-
-function getDistinguishingLandmarks(structureId: string): string[] {
-  const landmarks: Record<string, string[]> = {
-    scapula: ['Acromion presence/absence', 'Scapular spine orientation', 'Glenoid cavity shape'],
-    humerus: ['Greater tubercle prominence', 'Intertubercular groove depth', 'Deltoid tuberosity position'],
-    radius: ['Styloid process development', 'Proximal articular shape'],
-    ulna: ['Olecranon size', 'Anconeal process', 'Degree of fusion to radius'],
-    mc3: ['Fusion with MC4', 'Splint bone development', 'Distal trochlea shape'],
-    'distal-phalanx': ['Coffin bone symmetry', 'Solar margin shape', 'Ungual process'],
-  }
-  return landmarks[structureId] || ['Overall size and proportions', 'Articular surface morphology']
-}
-
-function generatePracticalGuide(structureId: string): string {
-  return `To identify the species of an unknown ${structureId}: 1) Assess ${getDistinguishingLandmarks(structureId)[0].toLowerCase()}. 2) Evaluate ${getDistinguishingLandmarks(structureId)[1]?.toLowerCase() || 'overall proportions'}. 3) Confirm with ${getDistinguishingLandmarks(structureId)[2]?.toLowerCase() || 'articular relationships'}. Key: Equine = reduced ulna/no acromion; Ruminants = fused MC III+IV; Carnivores = complete ulna/separate metacarpals; Camelids = padded foot/specialized metacarpals.`
-}
-
-function generateFunctionalSignificance(structureId: string): string {
-  return `Structural differences in the ${structureId} reflect species-specific locomotor demands: cursorial adaptation in equines (reduced digits, fused radius/ulna), weight-bearing specialization in ruminants (fused metacarpals), manipulative ability in carnivores (mobile antebrachium), and desert adaptation in camelids (padded feet).`
-}
 
 export function ComparisonTab({ structureId, structureType }: ComparisonTabProps) {
   const { comparison, toggleComparisonSpecies, setComparisonView, setSynchronizedViews } = useAppStore()
   const [viewMode, setViewMode] = useState<'table' | 'cards' | 'summary'>('table')
   const [expandedFeatures, setExpandedFeatures] = useState<string[]>([])
 
-  const comparisonData = React.useMemo(() => generateMockComparison(structureId, structureType), [structureId, structureType])
+  const comparisonData = React.useMemo(
+    () => anatomicalDatabase.getComparison(structureId, structureType),
+    [structureId, structureType],
+  )
   const selectedSpecies = (comparison.selectedSpecies.length > 0 ? comparison.selectedSpecies : ['equine', 'bovine', 'canine']) as SpeciesCategory[]
 
   const toggleSpecies = (speciesId: SpeciesCategory) => {
@@ -234,13 +57,27 @@ export function ComparisonTab({ structureId, structureType }: ComparisonTabProps
 
   const isSpeciesSelected = (speciesId: SpeciesCategory) => selectedSpecies.includes(speciesId)
 
+  if (!comparisonData) {
+    return (
+      <div className="empty-state">
+        <div className="empty-state-icon">📊</div>
+        <h3 className="empty-state-title">No Comparison Data</h3>
+        <p className="empty-state-text">
+          {structureId
+            ? `There is no species comparison available for “${structureId}” yet. Select a bone or muscle from the sidebar or the 3D viewer first.`
+            : 'Select a bone or muscle from the sidebar or the 3D viewer to compare it across species.'}
+        </p>
+      </div>
+    )
+  }
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
       {/* Header Controls */}
       <div className="info-card" style={{ padding: 'var(--space-3)' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 'var(--space-3)' }}>
           <h3 style={{ margin: 0, fontSize: 'var(--font-size-lg)' }}>
-            Compare {structureType === 'bone' ? 'Bone' : 'Muscle'}: {structureId}
+            Compare {structureType === 'bone' ? 'Bone' : 'Muscle'}: {comparisonData.structureName}
           </h3>
           <div style={{ display: 'flex', gap: 'var(--space-1)' }}>
             <button className={`btn btn-sm ${viewMode === 'table' ? 'btn-primary' : 'btn-secondary'}`} onClick={() => setViewMode('table')}>
@@ -465,6 +302,27 @@ function ComparisonSummary({ comparison }: { comparison: SpeciesComparison }) {
         <h3 className="panel-section-title" style={{ marginBottom: 'var(--space-3)' }}>Functional Significance</h3>
         <p className="info-card-content" style={{ whiteSpace: 'pre-wrap' }}>{comparison.functionalSignificance}</p>
       </div>
+
+      {(comparison.sourceReferences?.length > 0 || comparison.pages) && (
+        <div className="info-card">
+          <h3 className="panel-section-title" style={{ marginBottom: 'var(--space-3)' }}>Source References</h3>
+          {comparison.sourceReferences?.length > 0 ? (
+            <ul className="info-card-list">
+              {comparison.sourceReferences.map((ref) => (
+                <li key={ref.id}>
+                  {ref.authors?.length > 0 ? `${ref.authors.join(', ')} (${ref.year}). ` : ''}{ref.title}
+                  {ref.pages ? `, pp. ${ref.pages}` : ''}
+                  {ref.edition ? ` (${ref.edition})` : ''}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="info-card-content" style={{ margin: 0 }}>
+              Assiut University Thoracic Limb textbook, pp. {comparison.pages}
+            </p>
+          )}
+        </div>
+      )}
     </div>
   )
 }

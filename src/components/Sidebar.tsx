@@ -1,6 +1,7 @@
 import React from 'react'
 import { ChevronRight, Layers, RotateCcw, HelpCircle } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
+import { anatomicalDatabase } from '../data/database'
 import { SpeciesInfo, SpeciesCategory, SpeciesGroup } from '../types/anatomy'
 import { AnimalCard } from './AnimalCard'
 import { StructureList } from './StructureList'
@@ -242,7 +243,23 @@ export function Sidebar() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
               <button
                 className="btn btn-secondary"
-                onClick={() => useAppStore.getState().openPanel('comparison')}
+                onClick={() => {
+                  const state = useAppStore.getState()
+                  // Seed the comparison with the currently selected structure
+                  // (if any) so the Compare tab has real data to render.
+                  const { selectedStructure } = state.viewer
+                  if (selectedStructure) {
+                    const structureType = state.currentBone
+                      ? 'bone'
+                      : state.currentMuscle
+                        ? 'muscle'
+                        : anatomicalDatabase.getBone(selectedStructure, state.viewer.selectedSpecies ?? 'equine')
+                          ? 'bone'
+                          : 'muscle'
+                    state.setComparisonStructure(selectedStructure, structureType)
+                  }
+                  state.openPanel('comparison')
+                }}
               >
                 <Layers size={16} /> Compare Species
               </button>

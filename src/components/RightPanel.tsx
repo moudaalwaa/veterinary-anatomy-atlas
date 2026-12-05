@@ -5,6 +5,7 @@ import { LandmarksTab } from './LandmarksTab'
 import { ComparisonTab } from './ComparisonTab'
 import { IdentificationTab } from './IdentificationTab'
 import { QuizTab } from './QuizTab'
+import { SystemItemDetail } from './SystemItemDetail'
 
 const PANEL_TABS = [
   { id: 'info', label: 'Information', icon: <Bone size={16} /> },
@@ -22,6 +23,7 @@ export function RightPanel() {
     viewer,
     currentBone,
     currentMuscle,
+    currentSystemItem,
     openPanel,
     comparison,
   } = useAppStore()
@@ -49,7 +51,9 @@ export function RightPanel() {
       </div>
 
       <div className="panel-content">
-        {activeTab === 'info' && <InfoTab structure={currentBone || currentMuscle} type={currentBone ? 'bone' : 'muscle'} />}
+        {activeTab === 'info' && (currentSystemItem
+          ? <SystemItemDetail item={currentSystemItem} />
+          : <InfoTab structure={currentBone || currentMuscle} type={currentBone ? 'bone' : 'muscle'} />)}
         {activeTab === 'landmarks' && <LandmarksTab structure={currentBone} />}
         {activeTab === 'comparison' && <ComparisonTab structureId={comparison.structureId} structureType={comparison.structureType} />}
         {activeTab === 'identification' && <IdentificationTab structure={currentBone} />}

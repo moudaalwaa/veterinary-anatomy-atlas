@@ -1,103 +1,19 @@
 import React from 'react'
 import { Bone, Dumbbell, ChevronRight, Eye, EyeOff, Layers, Maximize2, Minimize2 } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
-import { SpeciesCategory, AnatomicalRegion } from '../types/anatomy'
+import { anatomicalDatabase } from '../data/database'
+import { SpeciesCategory, AnatomicalRegion, BoneData, MuscleData } from '../types/anatomy'
 
-const REGIONS: { id: AnatomicalRegion; label: string; icon: React.ReactNode; bones: string[]; muscles: string[] }[] = [
-  {
-    id: 'shoulder',
-    label: 'Shoulder Region',
-    icon: <Bone size={16} />,
-    bones: ['scapula'],
-    muscles: ['supraspinatus', 'infraspinatus', 'subscapularis', 'deltoideus', 'teres-major', 'teres-minor'],
-  },
-  {
-    id: 'brachium',
-    label: 'Brachium (Arm)',
-    icon: <Bone size={16} />,
-    bones: ['humerus'],
-    muscles: ['biceps-brachii', 'brachialis', 'triceps-brachii', 'coracobrachialis', 'tensor-fasciae-antebrachii'],
-  },
-  {
-    id: 'antebrachium',
-    label: 'Antebrachium (Forearm)',
-    icon: <Bone size={16} />,
-    bones: ['radius', 'ulna'],
-    muscles: [
-      'extensor-carpi-radialis', 'common-digital-extensor', 'lateral-digital-extensor', 'ulnaris-lateralis',
-      'flexor-carpi-radialis', 'superficial-digital-flexor', 'deep-digital-flexor',
-    ],
-  },
-  {
-    id: 'carpus',
-    label: 'Carpus (Wrist)',
-    icon: <Bone size={16} />,
-    bones: ['radial-carpal', 'intermediate-carpal', 'ulnar-carpal', 'accessory-carpal', 'carpal-1', 'carpal-2', 'carpal-3', 'carpal-4'],
-    muscles: [],
-  },
-  {
-    id: 'metacarpus',
-    label: 'Metacarpus',
-    icon: <Bone size={16} />,
-    bones: ['mc3', 'mc4', 'mc2', 'mc5', 'mc1'],
-    muscles: [],
-  },
-  {
-    id: 'digits',
-    label: 'Digits & Phalanges',
-    icon: <Bone size={16} />,
-    bones: ['proximal-phalanx', 'middle-phalanx', 'distal-phalanx', 'proximal-sesamoid', 'distal-sesamoid'],
-    muscles: [],
-  },
+const REGIONS: { id: AnatomicalRegion; label: string; icon: React.ReactNode }[] = [
+  { id: 'shoulder', label: 'Shoulder Region', icon: <Bone size={16} /> },
+  { id: 'brachium', label: 'Brachium (Arm)', icon: <Bone size={16} /> },
+  { id: 'antebrachium', label: 'Antebrachium (Forearm)', icon: <Bone size={16} /> },
+  { id: 'carpus', label: 'Carpus (Wrist)', icon: <Bone size={16} /> },
+  { id: 'metacarpus', label: 'Metacarpus', icon: <Bone size={16} /> },
+  { id: 'digits', label: 'Digits & Phalanges', icon: <Bone size={16} /> },
 ]
 
-const BONE_LABELS: Record<string, string> = {
-  scapula: 'Scapula',
-  humerus: 'Humerus',
-  radius: 'Radius',
-  ulna: 'Ulna',
-  'radial-carpal': 'Radial Carpal',
-  'intermediate-carpal': 'Intermediate Carpal',
-  'ulnar-carpal': 'Ulnar Carpal',
-  'accessory-carpal': 'Accessory Carpal',
-  'carpal-1': 'First Carpal',
-  'carpal-2': 'Second Carpal',
-  'carpal-3': 'Third Carpal',
-  'carpal-4': 'Fourth Carpal',
-  mc3: 'Third Metacarpal (Cannon)',
-  mc4: 'Fourth Metacarpal',
-  mc2: 'Second Metacarpal (Splint)',
-  mc5: 'Fifth Metacarpal (Splint)',
-  mc1: 'First Metacarpal (Dewclaw)',
-  'proximal-phalanx': 'Proximal Phalanx',
-  'middle-phalanx': 'Middle Phalanx',
-  'distal-phalanx': 'Distal Phalanx (Coffin Bone)',
-  'proximal-sesamoid': 'Proximal Sesamoid',
-  'distal-sesamoid': 'Distal Sesamoid (Navicular)',
-}
-
-const MUSCLE_LABELS: Record<string, string> = {
-  'supraspinatus': 'Supraspinatus',
-  'infraspinatus': 'Infraspinatus',
-  'subscapularis': 'Subscapularis',
-  'deltoideus': 'Deltoideus',
-  'teres-major': 'Teres Major',
-  'teres-minor': 'Teres Minor',
-  'biceps-brachii': 'Biceps Brachii',
-  'brachialis': 'Brachialis',
-  'triceps-brachii': 'Triceps Brachii',
-  'coracobrachialis': 'Coracobrachialis',
-  'tensor-fasciae-antebrachii': 'Tensor Fasciae Antebrachii',
-  'extensor-carpi-radialis': 'Extensor Carpi Radialis',
-  'common-digital-extensor': 'Common Digital Extensor',
-  'lateral-digital-extensor': 'Lateral Digital Extensor',
-  'ulnaris-lateralis': 'Ulnaris Lateralis',
-  'flexor-carpi-radialis': 'Flexor Carpi Radialis',
-  'superficial-digital-flexor': 'Superficial Digital Flexor',
-  'deep-digital-flexor': 'Deep Digital Flexor',
-}
-
-export function StructureList({ species: _species }: { species: SpeciesCategory }) {
+export function StructureList({ species }: { species: SpeciesCategory }) {
   const {
     viewer,
     setSelectedRegion,
@@ -110,6 +26,21 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
 
   const [expandedRegions, setExpandedRegions] = React.useState<string[]>(['shoulder', 'brachium'])
   const [showMuscles, setShowMuscles] = React.useState(false)
+
+  // Structure lists come from the database, not hardcoded ids — so every
+  // bone/muscle in the data (all 30 muscles, species-specific bones) shows
+  // up, with the real common names.
+  const effectiveSpecies = species ?? 'equine'
+  const regionData = React.useMemo(() => {
+    const data = new Map<AnatomicalRegion, { bones: BoneData[]; muscles: MuscleData[] }>()
+    for (const region of REGIONS) {
+      data.set(region.id, {
+        bones: anatomicalDatabase.getBonesByRegion(effectiveSpecies, region.id),
+        muscles: anatomicalDatabase.getMusclesByRegion(effectiveSpecies, region.id),
+      })
+    }
+    return data
+  }, [effectiveSpecies])
 
   const toggleRegion = (regionId: string) => {
     setExpandedRegions(prev =>
@@ -198,7 +129,9 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
         {REGIONS.map((region) => {
           const isExpanded = expandedRegions.includes(region.id)
           const isSelected = viewer.selectedRegion === region.id
-          const hasStructures = region.bones.length > 0 || (showMuscles && region.muscles.length > 0)
+          const bones = regionData.get(region.id)?.bones ?? []
+          const muscles = regionData.get(region.id)?.muscles ?? []
+          const hasStructures = bones.length > 0 || (showMuscles && muscles.length > 0)
 
           return (
             <div key={region.id} className={`region-item ${isSelected ? 'selected' : ''}`}>
@@ -239,7 +172,7 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
                     background: 'var(--color-bg-tertiary)',
                     color: 'var(--color-text-muted)',
                   }}>
-                    {region.bones.length + (showMuscles ? region.muscles.length : 0)}
+                    {bones.length + (showMuscles ? muscles.length : 0)}
                   </span>
                 )}
               </button>
@@ -247,7 +180,7 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
               {isExpanded && hasStructures && (
                 <div style={{ marginTop: 'var(--space-2)', marginLeft: 'var(--space-6)' }}>
                   {/* Bones */}
-                  {region.bones.length > 0 && (
+                  {bones.length > 0 && (
                     <div style={{ marginBottom: 'var(--space-3)' }}>
                       <div style={{
                         display: 'flex',
@@ -263,20 +196,20 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
                         <Bone size={12} /> Bones
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-1)' }}>
-                        {region.bones.map((boneId) => (
+                        {bones.map((bone) => (
                           <StructureItem
-                            key={boneId}
-                            id={boneId}
-                            label={BONE_LABELS[boneId] || boneId}
+                            key={bone.id}
+                            id={bone.id}
+                            label={bone.commonName}
                             type="bone"
-                            selected={viewer.selectedStructure === boneId}
-                            visible={isStructureVisible(boneId)}
-                            onClick={() => handleStructureClick(boneId, 'bone')}
+                            selected={viewer.selectedStructure === bone.id}
+                            visible={isStructureVisible(bone.id)}
+                            onClick={() => handleStructureClick(bone.id, 'bone')}
                             onToggleVisibility={() => {
-                              if (isStructureVisible(boneId)) {
-                                useAppStore.getState().toggleTransparentStructure(boneId)
+                              if (isStructureVisible(bone.id)) {
+                                useAppStore.getState().toggleTransparentStructure(bone.id)
                               } else {
-                                useAppStore.getState().setIsolatedStructure(boneId)
+                                useAppStore.getState().setIsolatedStructure(bone.id)
                               }
                             }}
                           />
@@ -286,7 +219,7 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
                   )}
 
                   {/* Muscles */}
-                  {showMuscles && region.muscles.length > 0 && (
+                  {showMuscles && muscles.length > 0 && (
                     <div>
                       <div style={{
                         display: 'flex',
@@ -302,20 +235,20 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
                         <Dumbbell size={12} /> Muscles
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-1)' }}>
-                        {region.muscles.map((muscleId) => (
+                        {muscles.map((muscle) => (
                           <StructureItem
-                            key={muscleId}
-                            id={muscleId}
-                            label={MUSCLE_LABELS[muscleId] || muscleId}
+                            key={muscle.id}
+                            id={muscle.id}
+                            label={muscle.commonName}
                             type="muscle"
-                            selected={viewer.selectedStructure === muscleId}
-                            visible={isStructureVisible(muscleId)}
-                            onClick={() => handleStructureClick(muscleId, 'muscle')}
+                            selected={viewer.selectedStructure === muscle.id}
+                            visible={isStructureVisible(muscle.id)}
+                            onClick={() => handleStructureClick(muscle.id, 'muscle')}
                             onToggleVisibility={() => {
-                              if (isStructureVisible(muscleId)) {
-                                useAppStore.getState().toggleTransparentStructure(muscleId)
+                              if (isStructureVisible(muscle.id)) {
+                                useAppStore.getState().toggleTransparentStructure(muscle.id)
                               } else {
-                                useAppStore.getState().setIsolatedStructure(muscleId)
+                                useAppStore.getState().setIsolatedStructure(muscle.id)
                               }
                             }}
                           />
@@ -324,13 +257,13 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
                     </div>
                   )}
 
-                  {region.muscles.length > 0 && !showMuscles && (
+                  {muscles.length > 0 && !showMuscles && (
                     <button
                       className="btn btn-ghost btn-sm"
                       style={{ width: '100%', justifyContent: 'flex-start', marginTop: 'var(--space-2)' }}
                       onClick={() => setShowMuscles(true)}
                     >
-                      <ChevronRight size={14} /> Show {region.muscles.length} muscles
+                      <ChevronRight size={14} /> Show {muscles.length} muscles
                     </button>
                   )}
                 </div>

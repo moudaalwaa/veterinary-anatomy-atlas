@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { HelpCircle, Trophy, RotateCcw, ChevronLeft, ChevronRight, CheckCircle, XCircle, BookOpen, Target, Zap, Filter, Settings } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
+import { anatomicalDatabase } from '../data/database'
 import { QuizQuestion, QuizType, DifficultyLevel, SpeciesCategory, QuizSession, AnswerExplanation } from '../types/anatomy'
 
 const QUIZ_TYPES: { id: QuizType; label: string; icon: React.ReactNode; description: string }[] = [
@@ -41,21 +42,11 @@ export function QuizTab() {
   const [showFeedback, setShowFeedback] = useState(false)
   const [showResults, setShowResults] = useState(false)
 
-  // Generate mock questions
+  // Questions come from the anatomical database: the 16 textbook questions
+  // plus the auto-generated muscle questions (action + innervation),
+  // filtered by type / difficulty / species.
   const generateQuestions = (type: QuizType, diff: DifficultyLevel, species: SpeciesCategory[], count: number): QuizQuestion[] => {
-    const questions: QuizQuestion[] = []
-    const questionTemplates = getQuestionTemplates(type)
-
-    for (let i = 0; i < count; i++) {
-      const template = questionTemplates[i % questionTemplates.length]
-      questions.push({
-        ...template,
-        id: `quiz-${type}-${diff}-${i}`,
-        difficulty: diff,
-        species: species.length === 1 ? species[0] : 'multiple',
-      })
-    }
-    return questions
+    return anatomicalDatabase.getQuizQuestions(type, diff, species, count)
   }
 
   const questions = quizSession?.questions || []
@@ -421,72 +412,4 @@ function QuizResults({ session, onRestart }: { session: QuizSession; onRestart: 
       </div>
     </div>
   )
-}
-
-function getQuestionTemplates(type: QuizType) {
-  const templates: Record<QuizType, QuizQuestion[]> = {
-    bone_identification: [
-      { id: '', type: 'bone_identification', difficulty: 'beginner', species: 'multiple', question: 'Which bone is highlighted in the image?', imageAsset: '', modelView: 'lateral', highlightedStructure: 'scapula', options: [
-        { id: 'a', text: 'Scapula', isCorrect: true },
-        { id: 'b', text: 'Humerus', isCorrect: false },
-        { id: 'c', text: 'Radius', isCorrect: false },
-        { id: 'd', text: 'Ulna', isCorrect: false },
-      ], correctAnswer: 'a', explanation: { correct: 'The scapula is the flat, triangular bone of the shoulder girdle.', anatomicalBasis: 'Flat triangular shape with prominent spine', keyLandmark: 'Scapular spine', comparisonWithAlternatives: 'Humerus is long bone of arm; radius/ulna are forearm bones', atlasLink: '' }, relatedStructures: [], tags: [] },
-      { id: '', type: 'bone_identification', difficulty: 'beginner', species: 'multiple', question: 'Identify this long bone of the brachium.', imageAsset: '', modelView: 'cranial', highlightedStructure: 'humerus', options: [
-        { id: 'a', text: 'Radius', isCorrect: false },
-        { id: 'b', text: 'Humerus', isCorrect: true },
-        { id: 'c', text: 'Ulna', isCorrect: false },
-        { id: 'd', text: 'Metacarpal', isCorrect: false },
-      ], correctAnswer: 'b', explanation: { correct: 'The humerus is the single long bone of the brachium (arm).', anatomicalBasis: 'Proximal head, greater/lesser tubercles, distal condyles', keyLandmark: 'Greater tubercle', comparisonWithAlternatives: 'Radius/ulna are in antebrachium', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    muscle_identification: [
-      { id: '', type: 'muscle_identification', difficulty: 'beginner', species: 'multiple', question: 'Which muscle originates from the supraspinous fossa?', imageAsset: '', modelView: 'lateral', highlightedStructure: 'supraspinatus', options: [
-        { id: 'a', text: 'Infraspinatus', isCorrect: false },
-        { id: 'b', text: 'Supraspinatus', isCorrect: true },
-        { id: 'c', text: 'Subscapularis', isCorrect: false },
-        { id: 'd', text: 'Deltoideus', isCorrect: false },
-      ], correctAnswer: 'b', explanation: { correct: 'Supraspinatus originates from the supraspinous fossa of the scapula.', anatomicalBasis: 'Origin: supraspinous fossa; Insertion: greater tubercle of humerus', keyLandmark: 'Supraspinous fossa', comparisonWithAlternatives: 'Infraspinatus from infraspinous fossa; Subscapularis from subscapular fossa', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    landmark_identification: [
-      { id: '', type: 'landmark_identification', difficulty: 'beginner', species: 'multiple', question: 'What is the name of the prominent ridge on the lateral surface of the scapula?', imageAsset: '', modelView: 'lateral', highlightedStructure: 'scapular-spine', options: [
-        { id: 'a', text: 'Scapular spine', isCorrect: true },
-        { id: 'b', text: 'Acromion', isCorrect: false },
-        { id: 'c', text: 'Glenoid cavity', isCorrect: false },
-        { id: 'd', text: 'Neck of scapula', isCorrect: false },
-      ], correctAnswer: 'a', explanation: { correct: 'The scapular spine divides the lateral surface into supraspinous and infraspinous fossae.', anatomicalBasis: 'Runs transversely across lateral surface', keyLandmark: 'Scapular spine', comparisonWithAlternatives: 'Acromion is distal end of spine; glenoid cavity is articular surface', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    left_right_determination: [
-      { id: '', type: 'left_right_determination', difficulty: 'intermediate', species: 'multiple', question: 'This scapula is viewed from its lateral surface. The glenoid cavity faces caudoventrally. Is this a left or right scapula?', imageAsset: '', modelView: 'lateral', highlightedStructure: 'scapula', options: [
-        { id: 'a', text: 'Left', isCorrect: true },
-        { id: 'b', text: 'Right', isCorrect: false },
-      ], correctAnswer: 'a', explanation: { correct: 'On the lateral view, the glenoid cavity faces caudoventrally on the left scapula.', anatomicalBasis: 'Glenoid cavity orientation determines laterality', keyLandmark: 'Glenoid cavity orientation', comparisonWithAlternatives: 'Right scapula glenoid faces caudoventrally but on opposite side', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    species_identification: [
-      { id: '', type: 'species_identification', difficulty: 'intermediate', species: 'multiple', question: 'This metacarpal arrangement shows fused third and fourth metacarpals with two accessory dewclaws. Which species?', imageAsset: '', modelView: 'dorsal', highlightedStructure: 'mc3', options: [
-        { id: 'a', text: 'Horse', isCorrect: false },
-        { id: 'b', text: 'Cattle', isCorrect: true },
-        { id: 'c', text: 'Dog', isCorrect: false },
-        { id: 'd', text: 'Pig', isCorrect: false },
-      ], correctAnswer: 'b', explanation: { correct: 'Cattle have fused MC III+IV (cannon bone) with accessory digits II and V as dewclaws.', anatomicalBasis: 'Fused principal metacarpals; two accessory digits', keyLandmark: 'Fused MC III+IV', comparisonWithAlternatives: 'Horse has single MC III with splint bones; Dog has 5 separate MCs; Pig has 4 separate MCs', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    comparative_anatomy: [
-      { id: '', type: 'comparative_anatomy', difficulty: 'advanced', species: 'multiple', question: 'Which species has a complete, independent ulna that allows pronation/supination?', imageAsset: '', modelView: 'cranial', highlightedStructure: 'ulna', options: [
-        { id: 'a', text: 'Horse', isCorrect: false },
-        { id: 'b', text: 'Cattle', isCorrect: false },
-        { id: 'c', text: 'Dog', isCorrect: true },
-        { id: 'd', text: 'Camel', isCorrect: false },
-      ], correctAnswer: 'c', explanation: { correct: 'Dogs have a complete ulna separate from the radius, allowing full pronation/supination.', anatomicalBasis: 'Separate radius and ulna; proximal and distal radioulnar joints', keyLandmark: 'Independent ulna with radial notch', comparisonWithAlternatives: 'Horse/camel: ulna fused to radius; Ruminants: ulna complete but limited rotation', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    anatomical_orientation: [
-      { id: '', type: 'anatomical_orientation', difficulty: 'beginner', species: 'multiple', question: 'On the humerus, the radial groove is located on which surface?', imageAsset: '', modelView: 'caudal', highlightedStructure: 'radial-groove', options: [
-        { id: 'a', text: 'Cranial', isCorrect: false },
-        { id: 'b', text: 'Caudal', isCorrect: true },
-        { id: 'c', text: 'Medial', isCorrect: false },
-        { id: 'd', text: 'Lateral', isCorrect: false },
-      ], correctAnswer: 'b', explanation: { correct: 'The radial groove (spiral groove) runs diagonally across the caudal surface of the humeral shaft.', anatomicalBasis: 'Courses caudolaterally on humeral shaft', keyLandmark: 'Radial groove', comparisonWithAlternatives: 'Deltoid tuberosity is lateral; intertubercular groove is proximal cranial', atlasLink: '' }, relatedStructures: [], tags: [] },
-    ],
-    mixed: [],
-  }
-
-  return templates[type] || templates.mixed
 }

@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
-import { OrbitControls, Html, ContactShadows, Environment } from '@react-three/drei'
+import { OrbitControls, Html, ContactShadows } from '@react-three/drei'
 import * as THREE from 'three'
 import { useAppStore } from '../store/appStore'
 import { AnatomicalView, LayerType, SpeciesCategory } from '../types/anatomy'
@@ -30,6 +30,21 @@ const REGION_VIEWS: Record<string, AnatomicalView[]> = {
   metacarpus: ['dorsal', 'palmar', 'medial', 'lateral', 'proximal', 'distal', 'threeQuarter'],
   digits: ['dorsal', 'palmar', 'medial', 'lateral', 'proximal', 'distal', 'threeQuarter'],
   default: ['cranial', 'caudal', 'medial', 'lateral', 'dorsal', 'palmar', 'proximal', 'distal', 'threeQuarter'],
+}
+
+// Maps the joint-sphere ids used in the 3D view to the ids of the
+// corresponding system items in systems.ts (Assiut textbook content).
+// radioulnar-proximal / radioulnar-distal have no systems.ts entry, so
+// they are not rendered as joint spheres.
+const JOINT_SYSTEM_MAP: Record<string, string> = {
+  'shoulder-joint': 'shoulder-joint',
+  'elbow-joint': 'elbow-joint',
+  radiocarpal: 'carpal-joint',
+  intercarpal: 'carpal-joint',
+  carpometacarpal: 'carpal-joint',
+  fetlock: 'fetlock-joint',
+  pastern: 'pastern-joint',
+  coffin: 'coffin-joint',
 }
 
 // Anatomical structure mesh component
@@ -140,7 +155,7 @@ function ThoracicLimbModel({
   species,
   region,
   selectedStructure,
-  highlightedStructure,
+  highlightedStructure = null,
   isolatedStructure,
   transparentStructures,
   activeLayers,
@@ -149,7 +164,7 @@ function ThoracicLimbModel({
   species: SpeciesCategory | null
   region: string | null
   selectedStructure: string | null
-  highlightedStructure: string | null
+  highlightedStructure?: string | null
   isolatedStructure: string | null
   transparentStructures: string[]
   activeLayers: LayerType[]
@@ -223,7 +238,15 @@ function ThoracicLimbModel({
               transparent={transparentStructures.includes(joint.id)}
               isolated={!!isolatedStructure && isolatedStructure !== joint.id}
               label={labelsVisible ? joint.label : undefined}
-              onClick={() => useAppStore.getState().setSelectedLandmark(joint.id)}
+              onClick={() => {
+                // Open the textbook joint detail (systems.ts) for this joint.
+                const systemId = JOINT_SYSTEM_MAP[joint.id]
+                if (systemId) {
+                  useAppStore.getState().selectSystemItem(systemId)
+                } else {
+                  useAppStore.getState().setSelectedLandmark(joint.id)
+                }
+              }}
             />
           ))}
         </group>
@@ -274,10 +297,10 @@ function getBoneStructures(species: SpeciesCategory, region: string) {
       break
     case 'metacarpus':
       const mcPositions = [
-        { id: 'mc3', pos: [0, -2.5, 0], scale: [0.5 * speciesScale, 3 * speciesScale, 0.5 * speciesScale], label: 'MC III' },
-        { id: 'mc4', pos: [0.6 * speciesScale, -2.5, 0], scale: [0.4 * speciesScale, 2.8 * speciesScale, 0.4 * speciesScale], label: 'MC IV' },
-        { id: 'mc2', pos: [-0.8 * speciesScale, -2.2, 0], scale: [0.2 * speciesScale, 1.5 * speciesScale, 0.2 * speciesScale], label: 'MC II' },
-        { id: 'mc5', pos: [1.0 * speciesScale, -2.2, 0], scale: [0.2 * speciesScale, 1.5 * speciesScale, 0.2 * speciesScale], label: 'MC V' },
+        { id: 'metacarpal-3', pos: [0, -2.5, 0], scale: [0.5 * speciesScale, 3 * speciesScale, 0.5 * speciesScale], label: 'MC III' },
+        { id: 'metacarpal-4', pos: [0.6 * speciesScale, -2.5, 0], scale: [0.4 * speciesScale, 2.8 * speciesScale, 0.4 * speciesScale], label: 'MC IV' },
+        { id: 'metacarpal-2', pos: [-0.8 * speciesScale, -2.2, 0], scale: [0.2 * speciesScale, 1.5 * speciesScale, 0.2 * speciesScale], label: 'MC II' },
+        { id: 'metacarpal-5', pos: [1.0 * speciesScale, -2.2, 0], scale: [0.2 * speciesScale, 1.5 * speciesScale, 0.2 * speciesScale], label: 'MC V' },
       ]
       mcPositions.forEach(m => {
         structures.push({ ...m, position: m.pos, rotation: [Math.PI / 2, 0, 0], color: '#f5f0e8' })
@@ -285,11 +308,11 @@ function getBoneStructures(species: SpeciesCategory, region: string) {
       break
     case 'digits':
       const phalanxPositions = [
-        { id: 'proximal-phalanx', pos: [0, -3.8, 0], scale: [0.4 * speciesScale, 1.2 * speciesScale, 0.4 * speciesScale], label: 'Proximal Phalanx' },
-        { id: 'middle-phalanx', pos: [0, -4.7, 0], scale: [0.35 * speciesScale, 0.9 * speciesScale, 0.35 * speciesScale], label: 'Middle Phalanx' },
-        { id: 'distal-phalanx', pos: [0, -5.3, 0], scale: [0.4 * speciesScale, 0.7 * speciesScale, 0.3 * speciesScale], label: 'Distal Phalanx' },
-        { id: 'proximal-sesamoid', pos: [0.3 * speciesScale, -3.5, -0.2 * speciesScale], scale: [0.15 * speciesScale, 0.15 * speciesScale, 0.15 * speciesScale], label: 'Prox. Sesamoid' },
-        { id: 'distal-sesamoid', pos: [0, -5.5, 0], scale: [0.12 * speciesScale, 0.12 * speciesScale, 0.12 * speciesScale], label: 'Dist. Sesamoid' },
+        { id: 'proximal-phalanx-3', pos: [0, -3.8, 0], scale: [0.4 * speciesScale, 1.2 * speciesScale, 0.4 * speciesScale], label: 'Proximal Phalanx' },
+        { id: 'middle-phalanx-3', pos: [0, -4.7, 0], scale: [0.35 * speciesScale, 0.9 * speciesScale, 0.35 * speciesScale], label: 'Middle Phalanx' },
+        { id: 'distal-phalanx-3', pos: [0, -5.3, 0], scale: [0.4 * speciesScale, 0.7 * speciesScale, 0.3 * speciesScale], label: 'Distal Phalanx' },
+        { id: 'proximal-sesamoids', pos: [0.3 * speciesScale, -3.5, -0.2 * speciesScale], scale: [0.15 * speciesScale, 0.15 * speciesScale, 0.15 * speciesScale], label: 'Prox. Sesamoid' },
+        { id: 'distal-sesamoids', pos: [0, -5.5, 0], scale: [0.12 * speciesScale, 0.12 * speciesScale, 0.12 * speciesScale], label: 'Dist. Sesamoid' },
       ]
       phalanxPositions.forEach(p => {
         structures.push({ ...p, position: p.pos, rotation: [Math.PI / 2, 0, 0], color: '#f5f0e8' })
@@ -349,10 +372,9 @@ function getJointStructures(_species: SpeciesCategory, region: string) {
       )
       break
     case 'antebrachium':
-      structures.push(
-        { id: 'radioulnar-proximal', position: [0, 0.5, 0], label: 'Prox. Radioulnar' },
-        { id: 'radioulnar-distal', position: [0, -1.5, 0], label: 'Dist. Radioulnar' },
-      )
+      // No joint spheres here: the proximal/distal radioulnar articulations
+      // have no systems.ts entry (the elbow-joint entry covers the
+      // radioulnar articulations in the textbook).
       break
     case 'carpus':
       structures.push(
@@ -394,7 +416,13 @@ function getSpeciesScale(species: SpeciesCategory): number {
 // Camera Controller for smooth view transitions
 function CameraController({ currentView, region }: { currentView: AnatomicalView; region: string | null }) {
   const { camera } = useThree()
-  const targetView = region ? REGION_VIEWS[region]?.[0] || currentView : currentView
+  // Use the requested view when the region supports it; otherwise fall back
+  // to the region's first view (previously the region's first view always
+  // won, so view presets did nothing while a region was selected).
+  const regionViews = region ? REGION_VIEWS[region] : undefined
+  const targetView = regionViews
+    ? (regionViews.includes(currentView) ? currentView : regionViews[0] || currentView)
+    : currentView
   const viewConfig = ANATOMICAL_VIEWS[targetView]
 
   useFrame(() => {
@@ -469,7 +497,6 @@ export function ViewerArea() {
         <color attach="background" args={[0x0d0d1a]} />
         <fog attach="fog" args={[0x0d0d1a, 10, 50]} />
 
-        <Environment preset="studio" />
         <ambientLight intensity={0.8} />
         <directionalLight
           position={[10, 15, 10]}
@@ -494,7 +521,6 @@ export function ViewerArea() {
           species={viewer.selectedSpecies}
           region={viewer.selectedRegion}
           selectedStructure={viewer.selectedStructure}
-          highlightedStructure={null}
           isolatedStructure={viewer.isolatedStructure}
           transparentStructures={viewer.transparentStructures}
           activeLayers={activeLayers}

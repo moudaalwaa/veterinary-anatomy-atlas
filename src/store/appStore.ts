@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { anatomicalDatabase } from '../data/database'
+import type { AnatomicalSystemItem } from '../data/systems'
 import type {
   SpeciesCategory,
   AnatomicalRegion,
@@ -69,10 +70,14 @@ interface AppStore extends AppState {
   // Structure data
   setCurrentBone: (bone: BoneData | null) => void
   setCurrentMuscle: (muscle: MuscleData | null) => void
+  setCurrentSystemItem: (item: AnatomicalSystemItem | null) => void
   // Select a structure (sidebar list or 3D mesh click): set the id AND resolve
   // the full bone/muscle record so the Info / Landmarks / Left-Right panels
   // have data to render, then open the info panel.
   selectStructure: (structureId: string, structureType: 'bone' | 'muscle') => void
+  // Select a system item (joint / nerve / artery / hoof) from the 3D view
+  // or search: resolve it from systems.ts and open the info panel.
+  selectSystemItem: (systemItemId: string) => void
 }
 
 const defaultViewerState: ViewerState = {
@@ -118,6 +123,7 @@ export const useAppStore = create<AppStore>()(
       ui: defaultUIState,
       currentBone: null,
       currentMuscle: null,
+      currentSystemItem: null,
 
       // Viewer actions
       setSelectedSpecies: (species) =>
@@ -147,6 +153,7 @@ export const useAppStore = create<AppStore>()(
               viewer: { ...state.viewer, selectedStructure: structureId },
               currentBone: anatomicalDatabase.getBone(structureId, species) ?? null,
               currentMuscle: null,
+              currentSystemItem: null,
               ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
             }
           }
@@ -154,9 +161,21 @@ export const useAppStore = create<AppStore>()(
             viewer: { ...state.viewer, selectedStructure: structureId },
             currentBone: null,
             currentMuscle: anatomicalDatabase.getMuscle(structureId, species) ?? null,
+            currentSystemItem: null,
             ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
           }
         }),
+
+      // Select a system item (joint / nerve / artery / hoof): resolve it
+      // from systems.ts and open the info panel on its detail view.
+      selectSystemItem: (systemItemId) =>
+        set((state) => ({
+          viewer: { ...state.viewer, selectedStructure: systemItemId },
+          currentBone: null,
+          currentMuscle: null,
+          currentSystemItem: anatomicalDatabase.getSystemItem(systemItemId) ?? null,
+          ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
+        })),
 
       setSelectedLandmark: (landmarkId) =>
         set((state) => ({
@@ -352,6 +371,9 @@ export const useAppStore = create<AppStore>()(
 
       setCurrentMuscle: (muscle) =>
         set({ currentMuscle: muscle }),
+
+      setCurrentSystemItem: (item) =>
+        set({ currentSystemItem: item }),
     }),
     {
       name: 'veterinary-anatomy-atlas',
