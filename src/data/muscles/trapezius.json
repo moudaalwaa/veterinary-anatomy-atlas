@@ -1,0 +1,1442 @@
+{
+  "equine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "bovine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "buffalo": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "ovine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "caprine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "camelid": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "canine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "porcine": {
+    "id": "trapezius",
+    "scientificName": "Musculus trapezius",
+    "commonName": "Trapezius",
+    "synonyms": [
+      "Trapezius cervicis & thoracis"
+    ],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Nuchal Ligament",
+        "landmarkId": "funicular-nuchal",
+        "landmarkName": "Funicular part of nuchal ligament",
+        "description": "Cervical part arises from funicular part of nuchal ligament",
+        "type": "origin"
+      },
+      {
+        "boneId": "scapula",
+        "boneName": "Supraspinous Ligament",
+        "landmarkId": "supraspinous-lig",
+        "landmarkName": "Supraspinous ligament",
+        "description": "Thoracic part arises from supraspinous ligament",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "scapular-spine",
+        "landmarkName": "Spine of the scapula & Tuber spinae",
+        "description": "Cervical part inserts on spine of scapula; thoracic part inserts on tuber of the spine of the scapula",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Cervical part draws the scapula craniodorsally",
+      "Thoracic part draws the scapula caudodorsally",
+      "Whole muscle elevates the shoulder"
+    ],
+    "innervation": "Dorsal branch of Accessory nerve (CN XI)",
+    "bloodSupply": "Subscapular, intercostal & deep cervical arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "antagonists": [
+        "Pectoral muscles"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 44–45"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)",
+        "Innervation: Dorsal branch of Accessory nerve (CN XI)",
+        "Primary action: Cervical part draws the scapula craniodorsally"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Dorsal Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Rhomboideus",
+        "Serratus ventralis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Funicular part of nuchal ligament → Spine of the scapula & Tuber spinae",
+        "Nerve supply: Dorsal branch of Accessory nerve (CN XI) (Assiut Textbook pp. 44–45)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/trapezius.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "trapezius_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/trapezius_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "44–45"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+}

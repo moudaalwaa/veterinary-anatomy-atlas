@@ -1,0 +1,1378 @@
+{
+  "equine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "equine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "bovine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "bovine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "buffalo": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "buffalo",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "ovine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "ovine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "caprine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "caprine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "camelid": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "camelid",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "canine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "canine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "porcine": {
+    "id": "tensor-fasciae-antebrachii",
+    "scientificName": "Musculus tensor fasciae antebrachii",
+    "commonName": "Tensor Fasciae Antebrachii",
+    "synonyms": [
+      "Scapuloulnaris"
+    ],
+    "species": "porcine",
+    "region": "brachium",
+    "group": "Muscles of the Arm — Caudal Extensor",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula & tendon of latissimus dorsi",
+        "description": "Thin sheet lying chiefly on the medial surface of the long head of triceps brachii",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "ulna",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity & deep antebrachial fascia",
+        "description": "Olecranon tuberosity and deep fascia of forearm",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the elbow joint",
+      "Tenses the antebrachial fascia"
+    ],
+    "innervation": "Radial nerve (muscular branch)",
+    "bloodSupply": "Subscapular, thoracodorsal & deep brachial arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "antagonists": [
+        "Biceps brachii",
+        "Brachialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 54, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch)",
+        "Primary action: Extends the elbow joint"
+      ],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Triceps brachii",
+        "Anconeus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal border of scapula & tendon of latissimus dorsi → Olecranon tuberosity & deep antebrachial fascia",
+        "Nerve supply: Radial nerve (muscular branch) (Assiut Textbook pp. 54, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/tensor-fasciae-antebrachii.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "tensor-fasciae-antebrachii_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/tensor-fasciae-antebrachii_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+}

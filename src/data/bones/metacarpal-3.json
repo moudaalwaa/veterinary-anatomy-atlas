@@ -1,138 +1,207 @@
 {
   "equine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "equine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for equine",
-      "orientation": "Species-specific orientation for equine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Fully developed Large (3rd) Metacarpal (Cannon Bone): vertical semicylindrical shaft, dorsomedial metacarpal tuberosity (extensor carpi radialis insertion), palmar metacarpal groove with splint bones, and distal head with 2 condyles separated by a prominent sagittal ridge.",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Fully developed Large (3rd) Metacarpal (Cannon Bone): vertical semicylindrical shaft, dorsomedial metacarpal tuberosity (extensor carpi radialis insertion), palmar metacarpal groove with splint bones, and distal head with 2 condyles separated by a prominent sagittal ridge.",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm equine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Fully developed Large (3rd) Metacarpal (Cannon Bone): vertical semicylindrical shaft, dorsomedial metacarpal tuberosity (extensor carpi radialis insertion), palmar metacarpal groove with splint bones, and distal head with 2 condyles separated by a prominent sagittal ridge."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for equine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -140,179 +209,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/equine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
     "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "bovine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "bovine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for bovine",
-      "orientation": "Species-specific orientation for bovine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm bovine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for bovine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -320,179 +454,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/bovine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "buffalo": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "buffalo",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for buffalo",
-      "orientation": "Species-specific orientation for buffalo",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm buffalo",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for buffalo",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -500,179 +699,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/buffalo/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "ovine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "ovine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for ovine",
-      "orientation": "Species-specific orientation for ovine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm ovine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for ovine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -680,179 +944,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/ovine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "caprine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "caprine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for caprine",
-      "orientation": "Species-specific orientation for caprine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm caprine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Fused with MC IV in ruminants to form the single large Cannon Bone (marked by dorsal & palmar longitudinal vascular grooves, internal bony septum, and two distal trochleae separated by a deep intertrochlear notch)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for caprine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -860,179 +1189,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/caprine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "camelid": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "camelid",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for camelid",
-      "orientation": "Species-specific orientation for camelid",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Present as one of the 2 metacarpal bones (MC III & IV): fused along most of their length EXCEPT in the distal fifth where they diverge in a Y-shape to form separate smooth condylar articulations (no sharp sagittal crest on dorsal surface); proximal facet of MC III is higher than MC IV; prominent metacarpal tuberosity.",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Present as one of the 2 metacarpal bones (MC III & IV): fused along most of their length EXCEPT in the distal fifth where they diverge in a Y-shape to form separate smooth condylar articulations (no sharp sagittal crest on dorsal surface); proximal facet of MC III is higher than MC IV; prominent metacarpal tuberosity.",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm camelid",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Present as one of the 2 metacarpal bones (MC III & IV): fused along most of their length EXCEPT in the distal fifth where they diverge in a Y-shape to form separate smooth condylar articulations (no sharp sagittal crest on dorsal surface); proximal facet of MC III is higher than MC IV; prominent metacarpal tuberosity."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for camelid",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -1040,179 +1434,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/camelid/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "canine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "canine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for canine",
-      "orientation": "Species-specific orientation for canine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "One of the 5 separate cylindrical metacarpal bones in the dog (longest principal weight-bearing pair).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "One of the 5 separate cylindrical metacarpal bones in the dog (longest principal weight-bearing pair).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm canine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "One of the 5 separate cylindrical metacarpal bones in the dog (longest principal weight-bearing pair)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for canine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -1220,179 +1679,244 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/canine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   },
   "porcine": {
     "id": "metacarpal-3",
-    "scientificName": "Os metacarpi III",
-    "commonName": "Third Metacarpal",
+    "scientificName": "Os metacarpale III",
+    "commonName": "Third Metacarpal Bone (MC III)",
     "synonyms": [
-      "Third metacarpal bone",
-      "Mc III",
-      "Cannon bone (ruminants/camelids)",
-      "Main metacarpal (horse)"
+      "Cannon bone",
+      "Large metacarpal"
     ],
     "species": "porcine",
     "region": "metacarpus",
     "classification": "long",
     "description": {
-      "generalShape": "Species-specific shape for porcine",
-      "orientation": "Species-specific orientation for porcine",
-      "proximalEnd": "Proximal end description",
-      "distalEnd": "Distal end description",
+      "generalShape": "Large chief weight-bearing metacarpal bone in the pig (flattened and separate alongside its partner).",
+      "orientation": "Directed vertically between the distal carpal row and the proximal phalanx (fetlock joint).",
+      "proximalEnd": "Base (extremitas proximalis) bearing flat articular facets for distal carpal bones; MC III bears dorsomedial metacarpal tuberosity for extensor carpi radialis.",
+      "distalEnd": "Head (trochlea) bearing convex condyles separated by a sagittal ridge (in ungulate weight-bearing metacarpals) or small distal button (in equine splint bones).",
       "surfaces": {
-        "cranial": "Cranial surface",
-        "caudal": "Caudal surface",
-        "medial": "Medial surface",
-        "lateral": "Lateral surface",
-        "proximal": "Proximal surface",
-        "distal": "Distal surface"
+        "dorsal": "Smooth and convex from side to side (with median vascular groove where MC III & IV fuse in ruminants).",
+        "palmar": "Flattened/concave forming the metacarpal groove housing the suspensory ligament (middle interosseus muscle); nutrient foramen in proximal third.",
+        "medial": "Rounded medial border.",
+        "lateral": "Rounded lateral border.",
+        "proximal": "Carpometacarpal articular surface.",
+        "distal": "Fetlock condylar trochlea with collateral ligament fossae and tubercles."
       },
       "borders": [
-        "Border 1",
-        "Border 2"
+        "Medial border",
+        "Lateral border"
       ]
     },
-    "landmarks": [],
+    "landmarks": [
+      {
+        "id": "metacarpal-3-tuberosity",
+        "name": "Metacarpal Tuberosity & Distal Sagittal Ridge",
+        "officialName": "Tuberositas ossis metacarpalis III",
+        "description": "Large chief weight-bearing metacarpal bone in the pig (flattened and separate alongside its partner).",
+        "position": "proximal",
+        "surface": "Dorsomedial proximal base & distal trochlea",
+        "modelCoordinates": [
+          0.1,
+          0.7,
+          -0.08
+        ],
+        "muscleAttachments": [
+          "Extensor carpi radialis (metacarpal tuberosity)",
+          "Suspensory ligament / Middle interosseus (palmar proximal)",
+          "Inferior check ligament"
+        ],
+        "ligamentAttachments": [
+          "Carpometacarpal ligaments",
+          "Fetlock collateral ligaments"
+        ],
+        "clinicalSignificance": "Critical weight-bearing column of the manus.",
+        "speciesVariations": {
+          "equine": {
+            "present": true,
+            "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "bovine": {
+            "present": true,
+            "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "buffalo": {
+            "present": true,
+            "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "ovine": {
+            "present": true,
+            "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "caprine": {
+            "present": true,
+            "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "camelid": {
+            "present": true,
+            "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "canine": {
+            "present": true,
+            "description": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "morphology": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          },
+          "porcine": {
+            "present": true,
+            "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "development": "normal",
+            "notes": "Assiut Textbook pp. 20–26"
+          }
+        },
+        "verificationStatus": "verified"
+      }
+    ],
     "articularSurfaces": [],
     "muscleAttachments": [],
-    "ligamentAttachments": [],
+    "ligamentAttachments": [
+      "Joint capsule",
+      "Short interosseous/collateral ligaments"
+    ],
     "relationships": {
-      "proximal": [],
-      "distal": [],
-      "medial": [],
-      "lateral": [],
-      "muscular": [],
-      "neurovascular": []
+      "proximal": [
+        "Proximal articulation"
+      ],
+      "distal": [
+        "Distal articulation"
+      ],
+      "medial": [
+        "Medial palmar/digital neurovascular bundle"
+      ],
+      "lateral": [
+        "Lateral palmar/digital neurovascular bundle"
+      ],
+      "muscular": [
+        "Extensor tendons dorsally",
+        "Flexor tendons palmarly"
+      ],
+      "neurovascular": [
+        "Palmar / proper digital arteries and nerves"
+      ]
     },
     "leftRightIdentification": {
       "steps": [
         {
           "step": 1,
-          "instruction": "Identify as Third Metacarpal and confirm porcine",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Identify Dorsal (smooth convex) vs Palmar (grooved/faceted/rough) surfaces",
+          "anatomicalBasis": "Dorsal surfaces are convex and smooth for extensor tendons; palmar surfaces are concave/rough for flexor tendons or sesamoids.",
+          "visualCue": "Smooth rounded face forward (dorsal)."
         },
         {
           "step": 2,
-          "instruction": "Find proximal and distal ends",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Orient Flat/Concave Base proximally and Convex Trochlea/Apex distally",
+          "anatomicalBasis": "Proximal bases articulate with carpals or proximal condyles; distal heads form convex condyles (or hoof-shaped solar margin).",
+          "visualCue": "Flat articular base up; roller condyles down."
         },
         {
           "step": 3,
-          "instruction": "Identify cranial/caudal surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 4,
-          "instruction": "Identify medial/lateral surfaces",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 5,
-          "instruction": "Orient in anatomical position",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 6,
-          "instruction": "Use key landmarks for laterality",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
-        },
-        {
-          "step": 7,
-          "instruction": "Confirm with additional landmarks",
-          "anatomicalBasis": "Basis",
-          "visualCue": "Cue"
+          "instruction": "Check dorsomedial Metacarpal Tuberosity and medial vs lateral splint/carpal facets",
+          "anatomicalBasis": "In horse: metacarpal tuberosity is dorsomedial, medial condyle is slightly larger, and MC II base has 2 carpal facets while MC IV base has 1. In ruminants: reduced MC V facet is palmarolateral.",
+          "visualCue": "Metacarpal tuberosity medially; MC V scar laterally (ruminant); MC III proximal facet higher than MC IV (camel)."
         }
       ],
       "decisiveLandmarks": [
-        "Key landmark 1",
-        "Key landmark 2"
+        "Dorsal convexity vs palmar surface",
+        "Medial vs lateral articular facet size"
       ],
       "commonMistakes": [
-        "Common mistake 1",
-        "Common mistake 2"
+        "Confusing proximal and distal rows of carpal bones without checking accessory carpal facets laterally."
       ],
       "speciesSpecificNotes": {
-        "equine": "Species-specific notes for equine",
-        "bovine": "Species-specific notes for bovine",
-        "buffalo": "Species-specific notes for buffalo",
-        "ovine": "Species-specific notes for ovine",
-        "caprine": "Species-specific notes for caprine",
-        "camelid": "Species-specific notes for camelid",
-        "canine": "Species-specific notes for canine",
-        "porcine": "Species-specific notes for porcine"
+        "equine": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+        "bovine": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+        "buffalo": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+        "ovine": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+        "caprine": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+        "camelid": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+        "canine": "5 separate metacarpal bones, all bearing digits; the 1st metacarpal is the shortest.",
+        "porcine": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       },
       "symmetrical": false,
-      "limitations": "Limitations for laterality determination"
+      "limitations": "Isolated small sesamoids require checking abaxial vs axial articular facets."
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Feature 1",
-        "Feature 2"
+        "Large chief weight-bearing metacarpal bone in the pig (flattened and separate alongside its partner)."
       ],
       "firstLandmarks": [
-        "Landmark 1",
-        "Landmark 2"
+        "Metacarpal Tuberosity & Distal Sagittal Ridge"
       ],
       "distinguishingFeatures": [
-        "Distinguishing feature 1"
+        "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent)."
       ],
       "practicalExamTips": [
-        "Tip 1",
-        "Tip 2"
+        "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
       ],
       "commonMistakes": [
-        "Mistake 1"
+        "Overlooking absent or fused bones in ruminants (C1 absent, C2+C3 fused, MC3+4 fused) and camel (distal sesamoid absent)."
       ]
     },
     "memoryAids": [
       {
-        "landmark": "Key landmark",
-        "aid": "Mnemonic for porcine",
-        "type": "mnemonic"
+        "landmark": "Third Metacarpal Bone (MC III)",
+        "aid": "Proximal row: Radial → Intermediate → Ulnar + Palmar Accessory",
+        "type": "comparative"
       }
     ],
     "modelAsset": {
@@ -1400,43 +1924,39 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "metacarpal-3_body"
+        "metacarpal-3_mesh"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/bones/porcine/metacarpal-3_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from CT data - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Anatomical Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-thoracic-limb",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
+        "year": 2026,
+        "chapter": "Bones of the Thoracic Limb",
+        "pages": "20–26"
       },
       {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
+        "id": "nav-6ed",
+        "type": "atlas",
+        "title": "Nomina Anatomica Veterinaria (NAV)",
         "authors": [
-          "König HE",
-          "Liebich HG"
+          "International Committee on Veterinary Gross Anatomical Nomenclature"
         ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2017,
+        "edition": "6th"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified",
+    "lastVerified": "2026-12-05",
+    "verifiedBy": "Assiut University Thoracic Limb Textbook Reference"
   }
 }

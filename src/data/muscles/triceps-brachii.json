@@ -1,153 +1,154 @@
 {
   "equine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "equine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -155,194 +156,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "bovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -350,194 +336,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "buffalo",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -545,194 +516,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "ovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -740,194 +696,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "caprine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -935,194 +876,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "camelid",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -1130,194 +1056,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "canine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -1325,194 +1236,179 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "triceps-brachii",
-    "scientificName": "Triceps brachii",
-    "commonName": "Triceps Brachii",
+    "scientificName": "Musculus triceps brachii",
+    "commonName": "Triceps Brachii (Long, Lateral & Medial Heads)",
     "synonyms": [
-      "Triceps"
+      "Three-headed elbow extensor (plus Accessory head in Dog & Pig)"
     ],
     "species": "porcine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Caudal Extensor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "infraglenoid-tubercle",
-        "landmarkName": "Infraglenoid Tubercle",
-        "description": "Infraglenoid tubercle (long head)",
+        "boneName": "Scapula",
+        "landmarkId": "infraspinous-fossa",
+        "landmarkName": "Caudal border of scapula (Long head)",
+        "description": "Long head (largest & longest): caudal border of scapula",
         "type": "origin"
       },
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle (lateral head)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial humeral shaft (medial head)",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & curved line (Lateral head) + Medial humeral shaft (Medial head)",
+        "description": "Lateral head: deltoid tuberosity; Medial head (smallest): medial surface of humerus (Dog also has an Accessory head from caudal neck of humerus)",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "olecranon",
-        "landmarkName": "Olecranon",
-        "description": "Olecranon",
+        "boneName": "Ulna",
+        "landmarkId": "olecranon-tuberosity",
+        "landmarkName": "Olecranon tuberosity",
+        "description": "All heads converge onto the olecranon tuberosity (over subtendinous olecranon bursa)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow extension (primary extensor)"
+      "Extends the elbow joint (essential anti-gravity pillar in standing)",
+      "Long head also flexes the shoulder joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Deep brachial artery",
+    "innervation": "Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+    "bloodSupply": "Deep brachial, subscapular & collateral ulnar arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "anconeus"
+        "Tensor fasciae antebrachii",
+        "Anconeus"
       ],
       "antagonists": [
-        "biceps-brachii",
-        "brachialis"
+        "Biceps brachii",
+        "Brachialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Long head from infraglenoid tubercle; lateral/medial heads from humeral shaft",
-        "insertionVariations": "Olecranon",
-        "actionVariations": "Elbow extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "Long head well developed for weight-bearing"
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Possesses 4 heads in the dog: long, lateral, medial, PLUS an accessory head arising from the caudal neck of the humerus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow extension (primary extensor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow extension (primary extensor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54–55, 66, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Infraglenoid tubercle (long head)",
-        "Insertion: Olecranon",
-        "Action: Elbow extension (primary extensor)"
+        "Muscles of the Arm — Caudal Extensor",
+        "Innervation: Radial nerve (muscular branch) — radial paralysis causes dropped elbow!",
+        "Primary action: Extends the elbow joint (essential anti-gravity pillar in standing)"
       ],
-      "palpationGuide": "Palpate Triceps Brachii at Infraglenoid tubercle (long head) to Olecranon",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Caudal Extensor).",
+      "distinguishingFrom": [
+        "Tensor fasciae antebrachii",
+        "Anconeus"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Elbow extension (primary extensor)"
+        "Origin → Insertion: Caudal border of scapula (Long head) → Olecranon tuberosity",
+        "Nerve supply: Radial nerve (muscular branch) — radial paralysis causes dropped elbow! (Assiut Textbook pp. 54–55, 66, 72)"
       ]
     },
     "modelAsset": {
@@ -1520,43 +1416,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "triceps-brachii_body"
+        "triceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/triceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54–55, 66, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

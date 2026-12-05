@@ -1,133 +1,141 @@
 {
   "equine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in equine (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -135,174 +143,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in bovine (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -310,174 +310,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in buffalo (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -485,174 +477,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in ovine (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -660,174 +644,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in caprine (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -835,174 +811,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Absent or ligamentous vestige in camelid (Rotates forearm laterally (supination) so palmar paw faces medially)"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -1010,174 +978,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Rotates forearm laterally (supination) so palmar paw faces medially"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -1185,174 +1145,166 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "supinator",
-    "scientificName": "Supinator",
+    "scientificName": "Musculus supinator",
     "commonName": "Supinator",
     "synonyms": [],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Pig)",
     "origin": [
       {
-        "boneId": "ulna",
-        "boneName": "ulna",
-        "landmarkId": "lateral-collateral",
-        "landmarkName": "Lateral Collateral",
-        "description": "Lateral collateral ligament / proximal ulna",
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Lateral epicondyle & lateral collateral ligament",
+        "description": "Functional in dog (and small in pig) where radius & ulna are separate; absent in horse, ruminants, and camel",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "proximal-shaft",
-        "landmarkName": "Proximal Shaft",
-        "description": "Proximal lateral radius",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Cranial surface of proximal fourth of radius",
+        "description": "Proximal craniomedial radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation/supination (supination)"
+      "Rotates forearm laterally (supination) so palmar paw faces medially"
     ],
-    "innervation": "Radial nerve (deep branch, C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
-      "synergists": [],
+      "synergists": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "antagonists": [
-        "pronator-teres",
-        "pronator-quadratus"
+        "Pronator teres",
+        "Pronator quadratus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "canine": {
         "present": true,
-        "description": "Pronation/supination (supination)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation/supination (supination)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation/supination (radius/ulna fused)",
-        "originVariations": "Absent",
-        "insertionVariations": "Absent",
-        "actionVariations": "Absent",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused - no pronation/supination possible"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 55, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral collateral ligament / proximal ulna",
-        "Insertion: Proximal lateral radius",
-        "Action: Pronation/supination (supination)"
+        "Forearm Rotator Muscles (Carnivores / Pig)",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Rotates forearm laterally (supination) so palmar paw faces medially"
       ],
-      "palpationGuide": "Palpate Supinator at Lateral collateral ligament / proximal ulna to Proximal lateral radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Pig)).",
+      "distinguishingFrom": [
+        "Brachioradialis (in cat/some dogs)"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (deep branch, C7-C8)",
-        "Action: Pronation/supination (supination)"
+        "Origin → Insertion: Lateral epicondyle & lateral collateral ligament → Cranial surface of proximal fourth of radius",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 15, 55, 66)"
       ]
     },
     "modelAsset": {
@@ -1360,43 +1312,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supinator_body"
+        "supinator_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/supinator_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 55, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

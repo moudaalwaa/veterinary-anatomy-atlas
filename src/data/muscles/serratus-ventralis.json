@@ -1,0 +1,1362 @@
+{
+  "equine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "bovine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "buffalo": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "ovine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "caprine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "camelid": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "canine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "porcine": {
+    "id": "serratus-ventralis",
+    "scientificName": "Musculus serratus ventralis",
+    "commonName": "Serratus Ventralis (Cervicis & Thoracis)",
+    "synonyms": [
+      "Ventral serrate muscle",
+      "Fibrous thoracic sling"
+    ],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Cervical Vertebrae & Ribs",
+        "landmarkId": "ribs-cervical",
+        "landmarkName": "Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs",
+        "description": "Large fan-shaped muscle: Cervical part from C3/C4–C7 transverse processes; Thoracic part from lateral surfaces of ribs 1–8",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "subscapular-fossa",
+        "landmarkName": "Cranial & caudal facies serrata and scapular cartilage",
+        "description": "Cervical part: cranial facies serrata; Thoracic part: caudal facies serrata and scapular cartilage",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae",
+      "Shifts scapula cranially (cervical) or caudally (thoracic); inspiratory accessory when limb is fixed"
+    ],
+    "innervation": "Long thoracic nerve (thoracic part) & ventral cervical nerves",
+    "bloodSupply": "Vertebral, deep cervical & intercostal arteries",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Pectoral muscles"
+      ],
+      "antagonists": [
+        "Rhomboideus"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 48–49, 59, 64"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)",
+        "Innervation: Long thoracic nerve (thoracic part) & ventral cervical nerves",
+        "Primary action: Both sides together form an elastic fibromuscular sling that suspends the trunk between the two scapulae"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder Girdle — Ventral Division (Synsarcosis)).",
+      "distinguishingFrom": [
+        "Pectoral muscles"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Last 4–5 cervical transverse processes & lateral surfaces of first 8 ribs → Cranial & caudal facies serrata and scapular cartilage",
+        "Nerve supply: Long thoracic nerve (thoracic part) & ventral cervical nerves (Assiut Textbook pp. 48–49, 59, 64)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/serratus-ventralis.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "serratus-ventralis_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/serratus-ventralis_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "48–49, 59, 64"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+}

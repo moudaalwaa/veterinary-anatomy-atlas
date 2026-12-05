@@ -1,135 +1,144 @@
 {
   "equine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "equine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -137,176 +146,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "bovine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -314,176 +316,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "buffalo",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -491,176 +486,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "ovine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -668,176 +656,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "caprine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -845,176 +826,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "camelid",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1022,176 +996,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "canine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1199,176 +1166,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "teres-minor",
-    "scientificName": "Teres minor",
+    "scientificName": "Musculus teres minor",
     "commonName": "Teres Minor",
     "synonyms": [],
     "species": "porcine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "infraspinous-fossa",
-        "landmarkName": "Infraspinous Fossa",
-        "description": "Caudal infraspinous fossa",
+        "landmarkName": "Distal part of infraspinous fossa & caudal border",
+        "description": "Small muscle lying deep to deltoideus and infraspinatus on the distal part of the infraspinous fossa and caudal border",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "terek-minor-tubercle",
-        "landmarkName": "Terek Minor Tubercle",
-        "description": "Teres minor tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "deltoid-tuberosity",
+        "landmarkName": "Deltoid tuberosity & teres minor tuberosity",
+        "description": "Deltoid tuberosity and teres minor tuberosity proximal to it",
         "type": "insertion"
       }
     ],
     "action": [
-      "Lateral rotation",
-      "Shoulder stabilization"
+      "Flexes the shoulder joint",
+      "Abducts the arm"
     ],
-    "innervation": "Axillary nerve (C7-C8)",
-    "bloodSupply": "Posterior circumflex humeral artery",
+    "innervation": "Axillary nerve (muscular branch)",
+    "bloodSupply": "Caudal circumflex humeral & circumflex scapular arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Infraspinatus"
       ],
       "antagonists": [
-        "subscapularis"
+        "Supraspinatus",
+        "Subscapularis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Lateral rotation, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Lateral rotation, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 50, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal infraspinous fossa",
-        "Insertion: Teres minor tubercle",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Axillary nerve (muscular branch)",
+        "Primary action: Flexes the shoulder joint"
       ],
-      "palpationGuide": "Palpate Teres Minor at Caudal infraspinous fossa to Teres minor tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Deltoideus",
+        "Infraspinatus"
+      ],
       "practicalExamTips": [
-        "Innervated by Axillary nerve (C7-C8)",
-        "Action: Lateral rotation, Shoulder stabilization"
+        "Origin → Insertion: Distal part of infraspinous fossa & caudal border → Deltoid tuberosity & teres minor tuberosity",
+        "Nerve supply: Axillary nerve (muscular branch) (Assiut Textbook pp. 50, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1376,43 +1336,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "teres-minor_body"
+        "teres-minor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/teres-minor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "50, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

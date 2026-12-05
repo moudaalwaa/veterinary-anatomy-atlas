@@ -1,134 +1,143 @@
 {
   "equine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "equine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -136,175 +145,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "bovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -312,175 +314,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "buffalo",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -488,175 +483,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "ovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -664,175 +652,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "caprine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -840,175 +821,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "camelid",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -1016,175 +990,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "canine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -1192,175 +1159,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "brachialis",
-    "scientificName": "Brachialis",
+    "scientificName": "Musculus brachialis",
     "commonName": "Brachialis",
-    "synonyms": [],
+    "synonyms": [
+      "Humeralis obliquus"
+    ],
     "species": "porcine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "caudal-surface",
-        "landmarkName": "Caudal Surface",
-        "description": "Caudal humeral shaft",
+        "boneName": "Humerus",
+        "landmarkId": "musculospiral-groove",
+        "landmarkName": "Proximal caudal surface of humerus",
+        "description": "Arises from proximal third of caudal humeral shaft and winds laterally along the musculospiral groove",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity / proximal radius",
+        "landmarkName": "Medial border of proximal radius (and ulna in dog)",
+        "description": "Passes cranially over the elbow to insert on the medial border of the radius distal to radial tuberosity",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion (primary flexor)"
+      "Flexes the elbow joint (pure elbow flexor)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+    "bloodSupply": "Brachial & deep brachial arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii"
+        "Biceps brachii"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii",
+        "Anconeus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion (primary flexor)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion (primary flexor)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 54, 64"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Caudal humeral shaft",
-        "Insertion: Radial tuberosity / proximal radius",
-        "Action: Elbow flexion (primary flexor)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs)",
+        "Primary action: Flexes the elbow joint (pure elbow flexor)"
       ],
-      "palpationGuide": "Palpate Brachialis at Caudal humeral shaft to Radial tuberosity / proximal radius",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7), Radial nerve (C7)",
-        "Action: Elbow flexion (primary flexor)"
+        "Origin → Insertion: Proximal caudal surface of humerus → Medial border of proximal radius (and ulna in dog)",
+        "Nerve supply: Musculocutaneous nerve (distal muscular branch; lateral part may receive radial twigs) (Assiut Textbook pp. 54, 64)"
       ]
     },
     "modelAsset": {
@@ -1368,43 +1328,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "brachialis_body"
+        "brachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/brachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "54, 64"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

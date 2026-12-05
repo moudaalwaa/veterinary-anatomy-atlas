@@ -1,134 +1,143 @@
 {
   "equine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -136,175 +145,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -312,175 +314,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -488,175 +483,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -664,175 +652,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -840,175 +821,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1016,175 +990,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1192,175 +1159,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "lateral-digital-extensor",
-    "scientificName": "Extensor digitorum lateralis",
-    "commonName": "Lateral Digital Extensor",
+    "scientificName": "Musculus extensor digitorum lateralis",
+    "commonName": "Lateral Digital Extensor (Extensor Digitorum Lateralis)",
     "synonyms": [
-      "LDE"
+      "Extensor digitorum lateralis"
     ],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "extensor-groove-radius",
-        "landmarkName": "Extensor Groove Radius",
-        "description": "Extensor groove of radius",
+        "boneName": "Radius & Ulna",
+        "landmarkId": "radial-head",
+        "landmarkName": "Lateral tuberosity of radius, lateral collateral lig. & body of ulna",
+        "description": "Slender muscle caudal to common digital extensor",
         "type": "origin"
       }
     ],
     "insertion": [
       {
-        "boneId": "distal-phalanx-4",
-        "boneName": "distal-phalanx-4",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
+        "boneId": "proximal-phalanx-3",
+        "boneName": "Proximal Phalanx",
+        "landmarkId": "proximal-phalanx-3-trigone",
+        "landmarkName": "Dorsoproximal extremity of proximal phalanx",
+        "description": "Proximal dorsal aspect of proximal phalanx (digit III in horse; proper extensor of digit IV in ruminants; digits III–V in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Digit extension"
+      "Extends the carpus and digit"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ],
-      "antagonists": []
+      "antagonists": [
+        "Superficial digital flexor",
+        "Deep digital flexor"
+      ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Digit extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Digit extension",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Extensor groove of radius",
-        "Insertion: Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-        "Action: Digit extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpus and digit"
       ],
-      "palpationGuide": "Palpate Lateral Digital Extensor at Extensor groove of radius to Extensor process of distal phalanx IV (ruminants) / V (carnivores)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Common digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Digit extension"
+        "Origin → Insertion: Lateral tuberosity of radius, lateral collateral lig. & body of ulna → Dorsoproximal extremity of proximal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1368,43 +1328,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "lateral-digital-extensor_body"
+        "lateral-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/lateral-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

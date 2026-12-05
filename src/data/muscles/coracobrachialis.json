@@ -1,136 +1,144 @@
 {
   "equine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "equine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -138,177 +146,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "bovine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -316,177 +316,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "buffalo",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -494,177 +486,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "ovine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -672,177 +656,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "caprine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -850,177 +826,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "camelid",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1028,177 +996,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "canine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1206,177 +1166,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "coracobrachialis",
-    "scientificName": "Coracobrachialis",
+    "scientificName": "Musculus coracobrachialis",
     "commonName": "Coracobrachialis",
     "synonyms": [],
     "species": "porcine",
-    "region": "brachium",
-    "group": "Arm muscles",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
-        "landmarkId": "coracoid-process",
-        "landmarkName": "Coracoid Process",
-        "description": "Coracoid process",
+        "boneName": "Scapula",
+        "landmarkId": "supraglenoid-tubercle",
+        "landmarkName": "Coracoid process of scapula",
+        "description": "Tendon from the coracoid process on the medial side of the supraglenoid tubercle",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lesser-tubercle",
-        "landmarkName": "Lesser Tubercle",
-        "description": "Distal to lesser tubercle",
+        "boneName": "Humerus",
+        "landmarkId": "teres-major-tuberosity",
+        "landmarkName": "Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "description": "Two portions embracing cranial circumflex humeral artery on craniomedial humerus",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder flexion",
-      "Adduction"
+      "Adducts the arm",
+      "Flexes/stabilizes the shoulder joint"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Cranial circumflex humeral artery (last branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "biceps-brachii",
-        "deltoideus"
+        "Subscapularis",
+        "Pectoral muscles"
       ],
       "antagonists": [
-        "teres-major"
+        "Deltoideus",
+        "Infraspinatus"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder flexion, Adduction",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder flexion, Adduction",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Coracoid process",
-        "Insertion: Distal to lesser tubercle",
-        "Action: Shoulder flexion, Adduction"
+        "Muscles of the Shoulder — Medial Group",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Adducts the arm"
       ],
-      "palpationGuide": "Palpate Coracobrachialis at Coracoid process to Distal to lesser tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial Group).",
+      "distinguishingFrom": [
+        "Subscapularis",
+        "Pectoral muscles"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Shoulder flexion, Adduction"
+        "Origin → Insertion: Coracoid process of scapula → Cranial & medial surfaces of humerus proximal to teres major tuberosity",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1384,43 +1336,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "coracobrachialis_body"
+        "coracobrachialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/coracobrachialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

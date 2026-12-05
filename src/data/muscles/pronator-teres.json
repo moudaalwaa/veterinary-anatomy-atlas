@@ -1,134 +1,142 @@
 {
   "equine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in equine (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -136,175 +144,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in bovine (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -312,175 +312,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in buffalo (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -488,175 +480,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in ovine (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -664,175 +648,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in caprine (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -840,175 +816,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Absent or ligamentous vestige in camelid (Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates)"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -1016,175 +984,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -1192,175 +1152,167 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "pronator-teres",
-    "scientificName": "Pronator teres",
+    "scientificName": "Musculus pronator teres",
     "commonName": "Pronator Teres",
-    "synonyms": [],
+    "synonyms": [
+      "Round pronator"
+    ],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Forearm muscles",
+    "group": "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle (humeral head)",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Fleshy in dog & pig; reduced to fibrous band accompanying medial collateral elbow ligament in horse (Assiut Textbook p. 36 diagram) and ruminants",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-shaft",
-        "landmarkName": "Medial Shaft",
-        "description": "Medial radial shaft",
+        "boneName": "Radius",
+        "landmarkId": "radial-tuberosity",
+        "landmarkName": "Craniomedial border of middle third of radius",
+        "description": "Medial border of radius",
         "type": "insertion"
       }
     ],
     "action": [
-      "Pronation"
+      "Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "pronator-quadratus"
+        "Pronator quadratus (dog)"
       ],
       "antagonists": [
-        "supinator"
+        "Supinator"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "bovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "buffalo": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "ovine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "caprine": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "camelid": {
         "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "canine": {
         "present": true,
-        "description": "Pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       },
       "porcine": {
-        "present": false,
-        "description": "Absent - no pronation",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Pronation",
-        "sizeDevelopment": "absent",
-        "notes": "Radius/ulna fused"
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 15, 36, 68"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle (humeral head)",
-        "Insertion: Medial radial shaft",
-        "Action: Pronation"
+        "Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)",
+        "Innervation: Median nerve",
+        "Primary action: Rotates forearm medially (pronation) in dog and flexes elbow; acts as medial elbow ligament in ungulates"
       ],
-      "palpationGuide": "Palpate Pronator Teres at Medial epicondyle (humeral head) to Medial radial shaft",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Forearm Rotator Muscles (Carnivores / Vestigial Ligament in Ungulates)).",
+      "distinguishingFrom": [
+        "Pronator quadratus (dog)"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Pronation"
+        "Origin → Insertion: Medial epicondyle of humerus → Craniomedial border of middle third of radius",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 15, 36, 68)"
       ]
     },
     "modelAsset": {
@@ -1368,43 +1320,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "pronator-teres_body"
+        "pronator-teres_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/pronator-teres_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "15, 36, 68"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

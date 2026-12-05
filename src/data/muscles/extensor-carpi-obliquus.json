@@ -1,0 +1,1346 @@
+{
+  "equine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "equine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "bovine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "bovine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "buffalo": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "buffalo",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "ovine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "ovine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "caprine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "caprine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "camelid": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "camelid",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "canine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "canine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "porcine": {
+    "id": "extensor-carpi-obliquus",
+    "scientificName": "Musculus extensor carpi obliquus",
+    "commonName": "Extensor Carpi Obliquus (Abductor Digiti I Longus)",
+    "synonyms": [
+      "Abductor digiti primi longus"
+    ],
+    "species": "porcine",
+    "region": "antebrachium",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
+    "origin": [
+      {
+        "boneId": "radius",
+        "boneName": "Radius",
+        "landmarkId": "distal-trochlea-radius",
+        "landmarkName": "Lateral border & cranial surface of distal half of radius",
+        "description": "Small flat triangular muscle crossing tendon of extensor carpi radialis obliquely distomedially",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "metacarpal-2",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Head of 2nd metacarpal bone (medial splint)",
+        "description": "Proximal head of MC II in horse (medial base of MC III+IV in ruminants; MC I in dog)",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Extends the carpal joint (abducts 1st digit in dog)"
+    ],
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Cranial interosseous artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Extensor carpi radialis"
+      ],
+      "antagonists": [
+        "Flexor carpi radialis"
+      ]
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "bovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "buffalo": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "ovine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "caprine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "camelid": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "canine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 56, 66"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal joint (abducts 1st digit in dog)"
+      ],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Extensor carpi radialis"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Lateral border & cranial surface of distal half of radius → Head of 2nd metacarpal bone (medial splint)",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/extensor-carpi-obliquus.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "extensor-carpi-obliquus_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/extensor-carpi-obliquus_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+}

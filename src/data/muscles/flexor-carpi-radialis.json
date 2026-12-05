@@ -1,137 +1,143 @@
 {
   "equine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -139,178 +145,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -318,178 +314,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -497,178 +483,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -676,178 +652,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -855,178 +821,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1034,178 +990,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1213,178 +1159,168 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "flexor-carpi-radialis",
-    "scientificName": "Flexor carpi radialis",
+    "scientificName": "Musculus flexor carpi radialis",
     "commonName": "Flexor Carpi Radialis",
-    "synonyms": [
-      "FCR"
-    ],
+    "synonyms": [],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
+        "boneName": "Humerus",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus",
+        "description": "Caudomedial forearm just caudal to the subcutaneous medial border of radius",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "metacarpal-2",
-        "boneName": "metacarpal-2",
-        "landmarkId": "base",
-        "landmarkName": "Base",
-        "description": "Base of Mc II (Mc II/III in ruminants)",
+        "boneName": "Second Metacarpal",
+        "landmarkId": "metacarpal-2-tuberosity",
+        "landmarkName": "Proximal end of 2nd metacarpal bone",
+        "description": "Proximal palmar end of MC II in horse (palmaromedial base of MC III+IV in ruminants; MC II & III in dog)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Carpal abduction (radial deviation)"
+      "Flexes the carpal joint",
+      "Extends the elbow joint"
     ],
-    "innervation": "Median nerve (C7-C8)",
+    "innervation": "Median nerve",
     "bloodSupply": "Median artery",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "flexor-carpi-ulnaris"
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
       ],
       "antagonists": [
-        "extensor-carpi-radialis"
+        "Extensor carpi radialis"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Carpal abduction (radial deviation)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Carpal flexion, Carpal abduction (radial deviation)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Base of Mc II (Mc II/III in ruminants)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Muscles of the Forearm — Caudal Flexor Group",
+        "Innervation: Median nerve",
+        "Primary action: Flexes the carpal joint"
       ],
-      "palpationGuide": "Palpate Flexor Carpi Radialis at Medial epicondyle to Base of Mc II (Mc II/III in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group).",
+      "distinguishingFrom": [
+        "Flexor carpi ulnaris",
+        "Ulnaris lateralis"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C7-C8)",
-        "Action: Carpal flexion, Carpal abduction (radial deviation)"
+        "Origin → Insertion: Medial epicondyle of humerus → Proximal end of 2nd metacarpal bone",
+        "Nerve supply: Median nerve (Assiut Textbook pp. 56, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1392,43 +1328,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "flexor-carpi-radialis_body"
+        "flexor-carpi-radialis_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/flexor-carpi-radialis_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

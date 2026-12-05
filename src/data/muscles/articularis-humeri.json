@@ -1,0 +1,1330 @@
+{
+  "equine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "equine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/equine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/equine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "bovine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "bovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in bovine (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/bovine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/bovine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "buffalo": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "buffalo",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in buffalo (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/buffalo/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/buffalo/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "ovine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "ovine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in ovine (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/ovine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/ovine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "caprine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "caprine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in caprine (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/caprine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/caprine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "camelid": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "camelid",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in camelid (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/camelid/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/camelid/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "canine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "canine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Absent or ligamentous vestige in canine (Tenses the capsule of the shoulder joint and prevents its pinching during flexion)"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/canine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/canine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  "porcine": {
+    "id": "articularis-humeri",
+    "scientificName": "Musculus articularis humeri",
+    "commonName": "Articularis Humeri (Capsularis)",
+    "synonyms": [
+      "Capsularis"
+    ],
+    "species": "porcine",
+    "region": "shoulder",
+    "group": "Muscles of the Shoulder — Medial/Flexor Group",
+    "origin": [
+      {
+        "boneId": "scapula",
+        "boneName": "Scapula",
+        "landmarkId": "glenoid-cavity",
+        "landmarkName": "Caudal rim of glenoid cavity",
+        "description": "Very small muscle on the caudal flexor surface of the shoulder joint capsule (present in horse, pig, cat; absent in ruminants and dog)",
+        "type": "origin"
+      }
+    ],
+    "insertion": [
+      {
+        "boneId": "humerus",
+        "boneName": "Humerus",
+        "landmarkId": "humeral-head",
+        "landmarkName": "Caudal neck of humerus",
+        "description": "Neck of the humerus just distal to the head",
+        "type": "insertion"
+      }
+    ],
+    "action": [
+      "Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+    ],
+    "innervation": "Axillary nerve",
+    "bloodSupply": "Caudal circumflex humeral artery",
+    "relationships": {
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
+      "medialTo": [],
+      "lateralTo": [],
+      "synergists": [
+        "Deltoideus"
+      ],
+      "antagonists": []
+    },
+    "speciesVariations": {
+      "equine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "bovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "buffalo": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "ovine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "caprine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "camelid": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "canine": {
+        "present": false,
+        "description": "Absent or vestigial fibrous band due to fused radius/ulna or joint specialization.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "absent",
+        "notes": "Assiut Textbook pp. 52"
+      },
+      "porcine": {
+        "present": true,
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
+        "sizeDevelopment": "normal",
+        "notes": "Assiut Textbook pp. 52"
+      }
+    },
+    "identification": {
+      "keyFeatures": [
+        "Muscles of the Shoulder — Medial/Flexor Group",
+        "Innervation: Axillary nerve",
+        "Primary action: Tenses the capsule of the shoulder joint and prevents its pinching during flexion"
+      ],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Medial/Flexor Group).",
+      "distinguishingFrom": [
+        "Deltoideus"
+      ],
+      "practicalExamTips": [
+        "Origin → Insertion: Caudal rim of glenoid cavity → Caudal neck of humerus",
+        "Nerve supply: Axillary nerve (Assiut Textbook pp. 52)"
+      ]
+    },
+    "modelAsset": {
+      "path": "/models/muscles/porcine/articularis-humeri.glb",
+      "format": "glb",
+      "hasSeparateMeshes": true,
+      "meshNames": [
+        "articularis-humeri_belly"
+      ],
+      "scale": 1,
+      "orientation": "anatomical",
+      "fallbackIllustration": "/illustrations/muscles/porcine/articularis-humeri_lateral.svg",
+      "license": "CC-BY-4.0",
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
+    },
+    "sourceReferences": [
+      {
+        "id": "assiut-muscles",
+        "type": "textbook",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
+        "authors": [
+          "Department of Anatomy & Histology, Assiut University"
+        ],
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+}

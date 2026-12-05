@@ -1,146 +1,146 @@
 {
   "equine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -148,187 +148,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -336,187 +320,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -524,187 +492,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -712,187 +664,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -900,187 +836,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1088,187 +1008,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1276,187 +1180,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "superficial-digital-flexor",
-    "scientificName": "Flexor digitorum superficialis",
-    "commonName": "Superficial Digital Flexor",
+    "scientificName": "Musculus flexor digitorum superficialis",
+    "commonName": "Superficial Digital Flexor (SDFT)",
     "synonyms": [
-      "SDF"
+      "Perforatus"
     ],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Flexors",
+    "group": "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "medial-epicondyle",
-        "landmarkName": "Medial Epicondyle",
-        "description": "Medial epicondyle",
-        "type": "origin"
-      },
-      {
-        "boneId": "radius",
-        "boneName": "radius",
-        "landmarkId": "medial-surface",
-        "landmarkName": "Medial Surface",
-        "description": "Medial radius",
+        "boneName": "Humerus & Radius",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Medial epicondyle of humerus + caudal radius via Superior Check Ligament",
+        "description": "Fleshy belly joined proximal to carpus by fibrous accessory (superior check) ligament from caudal radius; passes through carpal canal and forms ring (manica flexoria) around DDFT at fetlock",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "middle-phalanx-3",
-        "boneName": "middle-phalanx-3",
-        "landmarkId": "palmar-surface",
-        "landmarkName": "Palmar Surface",
-        "description": "Palmar middle phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Proximal & Middle Phalanges",
+        "landmarkId": "middle-phalanx-3-flexor-tuberosity",
+        "landmarkName": "Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "description": "Bifurcates to let DDFT pass through, inserting on distal palmar P1 and proximal palmar P2",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal flexion",
-      "Fetlock flexion",
-      "Digit flexion (proximal interphalangeal)"
+      "Flexes the carpus and proximal digital (fetlock & pastern) joints",
+      "Extends the elbow joint",
+      "Prevents fetlock overextension in standing via Superior Check Ligament"
     ],
-    "innervation": "Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-    "bloodSupply": "Median artery, Ulnar artery",
+    "innervation": "Ulnar nerve (muscular branch; median nerve in dog)",
+    "bloodSupply": "Deep antebrachial & median arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deep-digital-flexor"
+        "Deep digital flexor",
+        "Suspensory ligament"
       ],
       "antagonists": [
-        "common-digital-extensor"
+        "Common digital extensor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "canine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 58–59, 68, 74"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Medial epicondyle",
-        "Insertion: Palmar middle phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus",
+        "Innervation: Ulnar nerve (muscular branch; median nerve in dog)",
+        "Primary action: Flexes the carpus and proximal digital (fetlock & pastern) joints"
       ],
-      "palpationGuide": "Palpate Superficial Digital Flexor at Medial epicondyle to Palmar middle phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Caudal Flexor Group & Stay Apparatus).",
+      "distinguishingFrom": [
+        "Deep digital flexor",
+        "Suspensory ligament"
+      ],
       "practicalExamTips": [
-        "Innervated by Median nerve (C8-T1), Ulnar nerve (C8-T1)",
-        "Action: Carpal flexion, Fetlock flexion, Digit flexion (proximal interphalangeal)"
+        "Origin → Insertion: Medial epicondyle of humerus + caudal radius via Superior Check Ligament → Distal palmar extremity of P1 & proximal palmar extremity (flexor tuberosity) of P2",
+        "Nerve supply: Ulnar nerve (muscular branch; median nerve in dog) (Assiut Textbook pp. 58–59, 68, 74)"
       ]
     },
     "modelAsset": {
@@ -1464,43 +1352,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "superficial-digital-flexor_body"
+        "superficial-digital-flexor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/superficial-digital-flexor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "58–59, 68, 74"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

@@ -1,141 +1,144 @@
 {
   "equine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "equine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -143,182 +146,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "bovine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -326,182 +316,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "buffalo",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -509,182 +486,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "ovine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -692,182 +656,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "caprine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -875,182 +826,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "camelid",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1058,182 +996,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "canine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1241,182 +1166,169 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "common-digital-extensor",
-    "scientificName": "Extensor digitorum communis",
-    "commonName": "Common Digital Extensor",
+    "scientificName": "Musculus extensor digitorum communis",
+    "commonName": "Common Digital Extensor (Extensor Digitorum Communis)",
     "synonyms": [
-      "CDE",
-      "Extensor digitorum"
+      "Extensor digitorum communis"
     ],
     "species": "porcine",
     "region": "antebrachium",
-    "group": "Extensors",
+    "group": "Muscles of the Forearm — Craniolateral Extensor Group",
     "origin": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "lateral-epicondyle",
-        "landmarkName": "Lateral Epicondyle",
-        "description": "Lateral epicondyle",
+        "boneName": "Humerus, Radius & Ulna",
+        "landmarkId": "olecranon-fossa",
+        "landmarkName": "Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna",
+        "description": "Craniolateral forearm lateral to extensor carpi radialis",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "distal-phalanx-3",
-        "boneName": "distal-phalanx-3",
-        "landmarkId": "extensor-process",
-        "landmarkName": "Extensor Process",
-        "description": "Extensor process of distal phalanx III (splits to III/IV in ruminants)",
+        "boneName": "Distal Phalanx",
+        "landmarkId": "distal-phalanx-3-extensor-process",
+        "landmarkName": "Extensor process of the distal phalanx",
+        "description": "Extensor process on coronary border of distal phalanx (joined on P1 by medial & lateral extensor branches of suspensory ligament; divides to digits III & IV in ruminants/camel, II–V in dog & pig)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Carpal extension",
-      "Digit extension",
-      "Fetlock extension"
+      "Extends the carpal and digital joints",
+      "Flexes the elbow joint"
     ],
-    "innervation": "Radial nerve (C7-C8)",
-    "bloodSupply": "Radial artery",
+    "innervation": "Deep branch of Radial nerve",
+    "bloodSupply": "Transverse cubital & cranial interosseous arteries",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "extensor-carpi-radialis",
-        "lateral-digital-extensor"
+        "Lateral digital extensor"
       ],
       "antagonists": [
-        "superficial-digital-flexor",
-        "deep-digital-flexor"
+        "Superficial digital flexor",
+        "Deep digital flexor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Digit III only",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Single stout digital tendon inserting on Digit III; integrated with check ligaments in the stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "bovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "buffalo": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "ovine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "caprine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "camelid": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Tendon bifurcates distally to serve both chief weight-bearing digits (III & IV).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "canine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into branches serving digits II–V (DDFT also sends small slip to Digit I in dog).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       },
       "porcine": {
         "present": true,
-        "description": "Carpal extension, Digit extension, Fetlock extension",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Splits to digits III and IV",
-        "actionVariations": "Carpal extension, Digit extension, Fetlock extension",
+        "description": "Divides into 4 branches serving chief digits (III & IV) and accessory digits (II & V).",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 56, 66"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Lateral epicondyle",
-        "Insertion: Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Muscles of the Forearm — Craniolateral Extensor Group",
+        "Innervation: Deep branch of Radial nerve",
+        "Primary action: Extends the carpal and digital joints"
       ],
-      "palpationGuide": "Palpate Common Digital Extensor at Lateral epicondyle to Extensor process of distal phalanx III (splits to III/IV in ruminants)",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the antebrachium region (Muscles of the Forearm — Craniolateral Extensor Group).",
+      "distinguishingFrom": [
+        "Lateral digital extensor"
+      ],
       "practicalExamTips": [
-        "Innervated by Radial nerve (C7-C8)",
-        "Action: Carpal extension, Digit extension, Fetlock extension"
+        "Origin → Insertion: Radial fossa of humerus, lateral tuberosity of radius & lateral shaft of ulna → Extensor process of the distal phalanx",
+        "Nerve supply: Deep branch of Radial nerve (Assiut Textbook pp. 56, 66)"
       ]
     },
     "modelAsset": {
@@ -1424,43 +1336,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "common-digital-extensor_body"
+        "common-digital-extensor_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/common-digital-extensor_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "56, 66"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

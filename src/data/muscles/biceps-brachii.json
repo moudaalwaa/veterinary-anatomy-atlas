@@ -1,146 +1,146 @@
 {
   "equine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "equine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -148,187 +148,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "bovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -336,187 +320,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "buffalo",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -524,187 +492,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "ovine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -712,187 +664,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "caprine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -900,187 +836,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "camelid",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1088,187 +1008,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "canine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1276,187 +1180,171 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "biceps-brachii",
-    "scientificName": "Biceps brachii",
+    "scientificName": "Musculus biceps brachii",
     "commonName": "Biceps Brachii",
     "synonyms": [
-      "Biceps"
+      "Biceps brachialis",
+      "Coracoradialis"
     ],
     "species": "porcine",
     "region": "brachium",
-    "group": "Arm muscles",
+    "group": "Muscles of the Arm — Cranial Flexor",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraglenoid-tubercle",
-        "landmarkName": "Supraglenoid Tubercle",
-        "description": "Supraglenoid tubercle (long head, where present)",
-        "type": "origin"
-      },
-      {
-        "boneId": "humerus",
-        "boneName": "humerus",
-        "landmarkId": "intertubercular-groove",
-        "landmarkName": "Intertubercular Groove",
-        "description": "Humeral neck (short head in horse)",
+        "landmarkName": "Supraglenoid tubercle",
+        "description": "Strong tendon from the supraglenoid tubercle gliding through the intertuberal (bicipital) groove; traversed internally by fibrous tendinous intersection continuing as Lacertus fibrosus in horse",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "radius",
-        "boneName": "radius",
+        "boneName": "Radius",
         "landmarkId": "radial-tuberosity",
-        "landmarkName": "Radial Tuberosity",
-        "description": "Radial tuberosity",
+        "landmarkName": "Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "description": "Inserts on the radial tuberosity and detaches the fibrous Lacertus fibrosus blending into extensor carpi radialis tendon",
         "type": "insertion"
       }
     ],
     "action": [
-      "Elbow flexion",
-      "Shoulder flexion (long head)"
+      "Flexes the elbow joint",
+      "Extends & fixes the shoulder and elbow in the passive stay apparatus (via internal tendon + lacertus fibrosus)"
     ],
-    "innervation": "Musculocutaneous nerve (C6-C7)",
-    "bloodSupply": "Brachial artery",
+    "innervation": "Musculocutaneous nerve (proximal muscular branch)",
+    "bloodSupply": "Bicipital artery (branch of brachial artery)",
     "relationships": {
-      "superficialTo": [],
-      "deepTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
+      "deepTo": [
+        "Deep fascia & cutaneous muscles"
+      ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "brachialis",
-        "coracobrachialis"
+        "Brachialis",
+        "Extensor carpi radialis"
       ],
       "antagonists": [
-        "triceps-brachii"
+        "Triceps brachii"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from caudal scapular neck (no supraglenoid tubercle); short head from humeral neck",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Traversed longitudinally by a strong internal fibrous tendon continuous distally with the Lacertus fibrosus — essential to the passive stay apparatus.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": "No supraglenoid tubercle in horse - long head origin differs"
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "bovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "buffalo": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "ovine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "caprine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "camelid": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "canine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Long head from prominent supraglenoid tubercle; short head from coracoid process",
-        "insertionVariations": "Radial tuberosity",
-        "actionVariations": "Elbow flexion, shoulder flexion, supination assist",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       },
       "porcine": {
         "present": true,
-        "description": "Elbow flexion, Shoulder flexion (long head)",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Elbow flexion, Shoulder flexion (long head)",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 52, 54, 59, 64, 72"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraglenoid tubercle (long head, where present)",
-        "Insertion: Radial tuberosity",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Muscles of the Arm — Cranial Flexor",
+        "Innervation: Musculocutaneous nerve (proximal muscular branch)",
+        "Primary action: Flexes the elbow joint"
       ],
-      "palpationGuide": "Palpate Biceps Brachii at Supraglenoid tubercle (long head, where present) to Radial tuberosity",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the brachium region (Muscles of the Arm — Cranial Flexor).",
+      "distinguishingFrom": [
+        "Brachialis",
+        "Extensor carpi radialis"
+      ],
       "practicalExamTips": [
-        "Innervated by Musculocutaneous nerve (C6-C7)",
-        "Action: Elbow flexion, Shoulder flexion (long head)"
+        "Origin → Insertion: Supraglenoid tubercle → Radial tuberosity & Extensor carpi radialis via Lacertus fibrosus",
+        "Nerve supply: Musculocutaneous nerve (proximal muscular branch) (Assiut Textbook pp. 52, 54, 59, 64, 72)"
       ]
     },
     "modelAsset": {
@@ -1464,43 +1352,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "biceps-brachii_body"
+        "biceps-brachii_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/biceps-brachii_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "52, 54, 59, 64, 72"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }

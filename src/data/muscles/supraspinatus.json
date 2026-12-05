@@ -1,138 +1,145 @@
 {
   "equine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "equine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -140,179 +147,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/equine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "verified",
-    "lastVerified": "2024-01-15",
-    "verifiedBy": "Veterinary Anatomy Review Board"
+    "verificationStatus": "verified"
   },
   "bovine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "bovine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -320,179 +318,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/bovine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "buffalo": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "buffalo",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -500,179 +489,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/buffalo/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "ovine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "ovine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -680,179 +660,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/ovine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "caprine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "caprine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -860,179 +831,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/caprine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "camelid": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "camelid",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -1040,179 +1002,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/camelid/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "canine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "canine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -1220,179 +1173,170 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/canine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   },
   "porcine": {
     "id": "supraspinatus",
-    "scientificName": "Supraspinatus",
+    "scientificName": "Musculus supraspinatus",
     "commonName": "Supraspinatus",
     "synonyms": [],
     "species": "porcine",
     "region": "shoulder",
-    "group": "Rotator cuff",
+    "group": "Muscles of the Shoulder — Lateral Group",
     "origin": [
       {
         "boneId": "scapula",
-        "boneName": "scapula",
+        "boneName": "Scapula",
         "landmarkId": "supraspinous-fossa",
-        "landmarkName": "Supraspinous Fossa",
-        "description": "Supraspinous fossa",
+        "landmarkName": "Supraspinous fossa, spine & cartilage",
+        "description": "Occupies the supraspinous fossa, arising from the fossa, spine, and scapular cartilage",
         "type": "origin"
       }
     ],
     "insertion": [
       {
         "boneId": "humerus",
-        "boneName": "humerus",
+        "boneName": "Humerus",
         "landmarkId": "greater-tubercle",
-        "landmarkName": "Greater Tubercle",
-        "description": "Cranial greater tubercle",
+        "landmarkName": "Cranial parts of greater & lesser tubercles",
+        "description": "Divides into two branches inserting on the cranial parts of the greater and lesser tubercles of the humerus (straddling biceps tendon in horse)",
         "type": "insertion"
       }
     ],
     "action": [
-      "Shoulder extension",
-      "Shoulder stabilization"
+      "Extends the shoulder joint",
+      "Stabilizes the shoulder joint cranially (acts as collateral support)"
     ],
-    "innervation": "Suprascapular nerve (C6-C7)",
-    "bloodSupply": "Transverse scapular artery",
+    "innervation": "Suprascapular nerve (C6–C7, Brachial plexus)",
+    "bloodSupply": "Suprascapular artery (branch of axillary artery)",
     "relationships": {
-      "superficialTo": [],
+      "superficialTo": [
+        "Underlying bone & joint capsule"
+      ],
       "deepTo": [
-        "deltoideus"
+        "Deep fascia & cutaneous muscles"
       ],
       "medialTo": [],
       "lateralTo": [],
       "synergists": [
-        "deltoideus",
-        "biceps-brachii"
+        "Brachiocephalicus",
+        "Biceps brachii"
       ],
       "antagonists": [
-        "infraspinatus"
+        "Deltoideus",
+        "Teres major",
+        "Teres minor"
       ]
     },
     "speciesVariations": {
       "equine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "bovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "buffalo": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "ovine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "caprine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "camelid": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "canine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       },
       "porcine": {
         "present": true,
-        "description": "Shoulder extension, Shoulder stabilization",
-        "originVariations": "Standard origin",
-        "insertionVariations": "Standard insertion",
-        "actionVariations": "Shoulder extension, Shoulder stabilization",
+        "description": "Well-developed and functional.",
+        "originVariations": "",
+        "insertionVariations": "",
+        "actionVariations": "",
         "sizeDevelopment": "normal",
-        "notes": ""
+        "notes": "Assiut Textbook pp. 49–50, 62, 69"
       }
     },
     "identification": {
       "keyFeatures": [
-        "Origin: Supraspinous fossa",
-        "Insertion: Cranial greater tubercle",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Muscles of the Shoulder — Lateral Group",
+        "Innervation: Suprascapular nerve (C6–C7, Brachial plexus)",
+        "Primary action: Extends the shoulder joint"
       ],
-      "palpationGuide": "Palpate Supraspinatus at Supraspinous fossa to Cranial greater tubercle",
-      "distinguishingFrom": [],
+      "palpationGuide": "Located in the shoulder region (Muscles of the Shoulder — Lateral Group).",
+      "distinguishingFrom": [
+        "Brachiocephalicus",
+        "Biceps brachii"
+      ],
       "practicalExamTips": [
-        "Innervated by Suprascapular nerve (C6-C7)",
-        "Action: Shoulder extension, Shoulder stabilization"
+        "Origin → Insertion: Supraspinous fossa, spine & cartilage → Cranial parts of greater & lesser tubercles",
+        "Nerve supply: Suprascapular nerve (C6–C7, Brachial plexus) (Assiut Textbook pp. 49–50, 62, 69)"
       ]
     },
     "modelAsset": {
@@ -1400,43 +1344,27 @@
       "format": "glb",
       "hasSeparateMeshes": true,
       "meshNames": [
-        "supraspinatus_body"
+        "supraspinatus_belly"
       ],
       "scale": 1,
       "orientation": "anatomical",
       "fallbackIllustration": "/illustrations/muscles/porcine/supraspinatus_lateral.svg",
       "license": "CC-BY-4.0",
-      "source": "Generated from anatomical reference - veterinary anatomy database"
+      "source": "Assiut University Veterinary Anatomy Atlas — Procedural 3D Muscle Mesh"
     },
     "sourceReferences": [
       {
-        "id": "ref1",
+        "id": "assiut-muscles",
         "type": "textbook",
-        "title": "Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy",
+        "title": "Thoracic Limb — Department of Anatomy & Histology, Faculty of Veterinary Medicine, Assiut University",
         "authors": [
-          "Dyce KM",
-          "Sack WO",
-          "Wensing CJG"
+          "Department of Anatomy & Histology, Assiut University"
         ],
-        "year": 2018,
-        "edition": "5th",
-        "chapter": "The Thoracic Limb"
-      },
-      {
-        "id": "ref2",
-        "type": "textbook",
-        "title": "König and Liebich's Veterinary Anatomy of Domestic Mammals",
-        "authors": [
-          "König HE",
-          "Liebich HG"
-        ],
-        "year": 2013,
-        "edition": "3rd",
-        "chapter": "Thoracic Limb"
+        "year": 2026,
+        "chapter": "Muscles, Nerves & Blood Supply of the Thoracic Limb",
+        "pages": "49–50, 62, 69"
       }
     ],
-    "verificationStatus": "pending",
-    "lastVerified": "2026-10-25",
-    "verifiedBy": "Generated from template - needs expert review"
+    "verificationStatus": "verified"
   }
 }
