@@ -168,6 +168,36 @@ function buildStructureParts(structureId: string, type: 'bone' | 'muscle' | 'lan
         { geometry: scapulaSpineGeometry(), position: [0, 0.25, 0.16], rotation: [0, 0, -0.45] },
       ]
     }
+    if (structureId === 'ulna') {
+      // Olecranon process: the hook at the proximal end of the ulna that
+      // forms the point of the elbow (triceps insertion). Built in the
+      // ulna's local space (lathe axis = Y, proximal end = +Y).
+      return [
+        { geometry: longBoneGeometry() },
+        {
+          geometry: new THREE.BoxGeometry(0.22, 0.55, 0.18),
+          position: [0, 1.5, -0.24],
+          rotation: [0.45, 0, 0],
+        },
+      ]
+    }
+    if (structureId === 'humerus') {
+      // Greater tubercle (proximal lateral, supraspinatus/infraspinatus
+      // insertion) and deltoid tuberosity (mid-shaft lateral bump).
+      return [
+        { geometry: longBoneGeometry() },
+        {
+          geometry: new THREE.SphereGeometry(0.2, 12, 12),
+          position: [0.42, 1.15, 0.1],
+          scale: [1, 1.1, 1],
+        },
+        {
+          geometry: new THREE.SphereGeometry(0.16, 12, 12),
+          position: [0.34, 0.15, 0.18],
+          scale: [1, 1.6, 0.8],
+        },
+      ]
+    }
     if (
       structureId.startsWith('carpal-') ||
       structureId === 'radial-carpal' ||
@@ -187,6 +217,316 @@ function buildStructureParts(structureId: string, type: 'bone' | 'muscle' | 'lan
     return [{ geometry: flatMuscleGeometry() }]
   }
   return [{ geometry: muscleGeometry() }]
+}
+
+// --- Tube structures: tendons and blood vessels --------------------------
+// Both are cords running alongside the bones, built as TubeGeometry along
+// a Catmull-Rom curve through anatomically plausible points. Tendons are
+// pale cream cords from a muscle's distal end to its bone attachment;
+// arteries are red, veins blue, nerves yellow.
+
+interface TubeStructure {
+  id: string
+  label: string
+  points: [number, number, number][]
+  radius: number
+  color: string
+  // Clicking a tendon opens its parent muscle; clicking a vessel opens the
+  // matching textbook system item (arterial-tree / radial-nerve /
+  // median-ulnar-nerves / brachial-plexus) when one is set.
+  muscleId?: string
+  systemId?: string
+}
+
+function TubeMesh({
+  structure,
+  selected,
+  transparent,
+  isolated,
+  labelsVisible,
+  onClick,
+}: {
+  structure: TubeStructure
+  selected: boolean
+  transparent: boolean
+  isolated: boolean
+  labelsVisible: boolean
+  onClick: () => void
+}) {
+  const [hovered, setHovered] = useState(false)
+  const isActive = selected || hovered
+
+  const geometry = React.useMemo(() => {
+    const curve = new THREE.CatmullRomCurve3(
+      structure.points.map((p) => new THREE.Vector3(p[0], p[1], p[2])),
+    )
+    return new THREE.TubeGeometry(curve, 24, structure.radius, 8, false)
+  }, [structure])
+
+  const material = React.useMemo(() => {
+    const opacity = transparent || isolated ? 0.15 : 1
+    return new THREE.MeshStandardMaterial({
+      color: new THREE.Color(structure.color),
+      transparent: opacity < 1,
+      opacity,
+      metalness: 0.1,
+      roughness: 0.55,
+      emissive: isActive ? new THREE.Color(structure.color) : new THREE.Color(0),
+      emissiveIntensity: isActive ? 0.35 : 0,
+    })
+  }, [structure.color, transparent, isolated, isActive])
+
+  // Label sits at the middle of the cord.
+  const mid = structure.points[Math.floor(structure.points.length / 2)]
+
+  return (
+    <group
+      onClick={(e) => { e.stopPropagation(); onClick() }}
+      onPointerOver={(e) => { e.stopPropagation(); setHovered(true) }}
+      onPointerOut={(e) => { e.stopPropagation(); setHovered(false) }}
+    >
+      <mesh geometry={geometry} material={material} castShadow receiveShadow />
+      {labelsVisible && (
+        <Html
+          position={mid}
+          style={{
+            fontSize: '12px',
+            fontWeight: 500,
+            color: '#fff',
+            textShadow: '0 0 4px #000',
+            pointerEvents: 'none',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {structure.label}
+        </Html>
+      )}
+    </group>
+  )
+}
+
+// Tendons: cream cords from each muscle's distal end toward its attachment.
+// Points are in the region's world space; every coordinate is scaled by
+// speciesScale so the cords stay glued to their muscles across species.
+function getTendonStructures(species: SpeciesCategory, region: string): TubeStructure[] {
+  const s = getSpeciesScale(species)
+  const P = (pts: [number, number, number][]): [number, number, number][] =>
+    pts.map(([x, y, z]) => [x * s, y * s, z * s])
+  const structures: TubeStructure[] = []
+
+  switch (region) {
+    case 'shoulder':
+      structures.push(
+        { id: 'supraspinatus-tendon', label: 'Supraspinatus Tendon', points: P([[-0.5, 1.9, 0.5], [-0.35, 1.2, 0.35], [-0.15, 0.7, 0.2]]), radius: 0.06 * s, color: '#efe3c8', muscleId: 'supraspinatus' },
+        { id: 'infraspinatus-tendon', label: 'Infraspinatus Tendon', points: P([[0.5, 1.9, 0.5], [0.35, 1.2, 0.35], [0.15, 0.7, 0.2]]), radius: 0.06 * s, color: '#efe3c8', muscleId: 'infraspinatus' },
+        { id: 'subscapularis-tendon', label: 'Subscapularis Tendon', points: P([[0, 1.9, -0.5], [0, 1.2, -0.3], [0, 0.7, -0.15]]), radius: 0.06 * s, color: '#efe3c8', muscleId: 'subscapularis' },
+        { id: 'biceps-tendon-origin', label: 'Biceps Tendon', points: P([[0.2, 2.2, 0.3], [0.25, 1.4, 0.25], [0.2, 0.6, 0.15]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'biceps-brachii' },
+        { id: 'deltoideus-tendon', label: 'Deltoid Tendon', points: P([[0.8, 1.4, 0], [0.6, 1.0, 0.05], [0.45, 0.55, 0.1]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'deltoideus' },
+      )
+      break
+    case 'brachium':
+      structures.push(
+        { id: 'biceps-tendon', label: 'Biceps Tendon', points: P([[0.2, 0.5, 1.5], [0.22, -0.3, 1.1], [0.25, -1.1, 0.6]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'biceps-brachii' },
+        { id: 'triceps-tendon', label: 'Triceps Tendon', points: P([[-0.3, 0, -1.6], [-0.32, -0.6, -1.0], [-0.35, -1.15, -0.4]]), radius: 0.07 * s, color: '#efe3c8', muscleId: 'triceps-brachii' },
+        { id: 'brachialis-tendon', label: 'Brachialis Tendon', points: P([[0, 0, 1.4], [0.05, -0.5, 1.0], [0.1, -1.1, 0.6]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'brachialis' },
+      )
+      break
+    case 'antebrachium':
+      structures.push(
+        { id: 'extensor-carpi-radialis-tendon', label: 'Ext. Carpi Radialis Tendon', points: P([[0.4, -0.5, 1.3], [0.4, -0.9, 1.0], [0.4, -1.4, 0.7]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'extensor-carpi-radialis' },
+        { id: 'common-digital-extensor-tendon', label: 'Common Digital Ext. Tendon', points: P([[0, -0.5, 1.5], [0, -0.9, 1.1], [0, -1.4, 0.8]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'common-digital-extensor' },
+        { id: 'flexor-carpi-radialis-tendon', label: 'Flex. Carpi Radialis Tendon', points: P([[0.3, -0.5, -1.3], [0.3, -0.9, -1.0], [0.3, -1.4, -0.7]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'flexor-carpi-radialis' },
+        { id: 'superficial-digital-flexor-tendon', label: 'Sup. Digital Flexor Tendon', points: P([[-0.2, -0.5, -1.4], [-0.2, -0.9, -1.1], [-0.2, -1.4, -0.8]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'superficial-digital-flexor' },
+        { id: 'deep-digital-flexor-tendon', label: 'Deep Digital Flexor Tendon', points: P([[-0.4, -0.5, -1.2], [-0.4, -0.9, -0.9], [-0.4, -1.4, -0.6]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'deep-digital-flexor' },
+      )
+      break
+    case 'carpus':
+      structures.push(
+        { id: 'common-digital-extensor-tendon', label: 'Common Digital Ext. Tendon', points: P([[0, -1.3, 0.8], [0, -1.7, 0.6], [0, -2.0, 0.4]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'common-digital-extensor' },
+        { id: 'superficial-digital-flexor-tendon', label: 'Sup. Digital Flexor Tendon', points: P([[0.2, -1.3, -0.7], [0.2, -1.7, -0.5], [0.2, -2.0, -0.3]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'superficial-digital-flexor' },
+        { id: 'deep-digital-flexor-tendon', label: 'Deep Digital Flexor Tendon', points: P([[-0.2, -1.3, -0.8], [-0.2, -1.7, -0.6], [-0.2, -2.0, -0.4]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'deep-digital-flexor' },
+      )
+      break
+    case 'metacarpus':
+      structures.push(
+        { id: 'common-digital-extensor-tendon', label: 'Common Digital Ext. Tendon', points: P([[0, -2.1, 0.4], [0, -2.8, 0.3], [0, -3.3, 0.2]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'common-digital-extensor' },
+        { id: 'superficial-digital-flexor-tendon', label: 'Sup. Digital Flexor Tendon', points: P([[0.15, -2.1, -0.3], [0.15, -2.8, -0.25], [0.15, -3.3, -0.2]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'superficial-digital-flexor' },
+        { id: 'deep-digital-flexor-tendon', label: 'Deep Digital Flexor Tendon', points: P([[-0.1, -2.1, -0.35], [-0.1, -2.8, -0.3], [-0.1, -3.3, -0.25]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'deep-digital-flexor' },
+        { id: 'suspensory-ligament', label: 'Suspensory Ligament', points: P([[0, -2.2, -0.1], [0, -2.9, -0.05], [0, -3.4, 0]]), radius: 0.06 * s, color: '#e8d9b0' },
+      )
+      break
+    case 'digits':
+      structures.push(
+        { id: 'common-digital-extensor-tendon', label: 'Common Digital Ext. Tendon', points: P([[0, -3.5, 0.2], [0, -4.4, 0.15], [0, -5.2, 0.1]]), radius: 0.05 * s, color: '#efe3c8', muscleId: 'common-digital-extensor' },
+        { id: 'deep-digital-flexor-tendon', label: 'Deep Digital Flexor Tendon', points: P([[0, -3.5, -0.25], [0, -4.4, -0.2], [0, -5.3, -0.15]]), radius: 0.055 * s, color: '#efe3c8', muscleId: 'deep-digital-flexor' },
+      )
+      break
+  }
+
+  return structures
+}
+
+// Blood vessels and nerves: the main arterial trunk runs Axillary (shoulder)
+// → Brachial (arm) → Median (forearm) → Palmar/Digital (manus), with the
+// cephalic vein running superficially alongside and the radial/median
+// nerves beside it. Arteries red, veins blue, nerves yellow.
+function getVesselStructures(species: SpeciesCategory, region: string): TubeStructure[] {
+  const s = getSpeciesScale(species)
+  const P = (pts: [number, number, number][]): [number, number, number][] =>
+    pts.map(([x, y, z]) => [x * s, y * s, z * s])
+  const structures: TubeStructure[] = []
+  const ARTERY = '#d32f2f'
+  const VEIN = '#2e86c1'
+  const NERVE = '#f1c40f'
+
+  switch (region) {
+    case 'shoulder':
+      structures.push(
+        { id: 'axillary-artery', label: 'Axillary Artery', points: P([[0.15, 2.4, -0.3], [0.15, 1.5, -0.25], [0.15, 0.7, -0.2]]), radius: 0.075 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'axillary-vein', label: 'Axillary Vein', points: P([[-0.15, 2.4, -0.35], [-0.15, 1.5, -0.3], [-0.15, 0.7, -0.25]]), radius: 0.09 * s, color: VEIN },
+        { id: 'brachial-plexus', label: 'Brachial Plexus', points: P([[0.4, 2.3, 0.1], [0.45, 1.5, 0.15], [0.4, 0.8, 0.2]]), radius: 0.05 * s, color: NERVE, systemId: 'brachial-plexus' },
+      )
+      break
+    case 'brachium':
+      structures.push(
+        { id: 'brachial-artery', label: 'Brachial Artery', points: P([[0.15, 0.6, -0.2], [0.15, -0.3, -0.15], [0.15, -1.1, -0.1]]), radius: 0.07 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'brachial-vein', label: 'Brachial Vein', points: P([[-0.12, 0.6, -0.25], [-0.12, -0.3, -0.2], [-0.12, -1.1, -0.15]]), radius: 0.085 * s, color: VEIN },
+        { id: 'cephalic-vein', label: 'Cephalic Vein', points: P([[0.35, 0.7, 0.4], [0.4, -0.2, 0.45], [0.35, -1.0, 0.4]]), radius: 0.08 * s, color: VEIN },
+        { id: 'radial-nerve', label: 'Radial Nerve', points: P([[-0.25, 0.6, 0.25], [-0.3, -0.2, 0.3], [-0.28, -1.0, 0.3]]), radius: 0.05 * s, color: NERVE, systemId: 'radial-nerve' },
+        { id: 'median-nerve', label: 'Median Nerve', points: P([[0.05, 0.6, 0.0], [0.05, -0.3, 0.05], [0.05, -1.1, 0.1]]), radius: 0.05 * s, color: NERVE, systemId: 'median-ulnar-nerves' },
+      )
+      break
+    case 'antebrachium':
+      structures.push(
+        { id: 'median-artery', label: 'Median Artery', points: P([[0.1, -0.2, -0.1], [0.12, -0.9, -0.05], [0.1, -1.5, 0.0]]), radius: 0.065 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'cephalic-vein', label: 'Cephalic Vein', points: P([[0.35, -0.2, 0.4], [0.38, -0.9, 0.42], [0.35, -1.5, 0.4]]), radius: 0.08 * s, color: VEIN },
+        { id: 'median-nerve', label: 'Median Nerve', points: P([[0.0, -0.2, 0.05], [0.0, -0.9, 0.08], [0.0, -1.5, 0.1]]), radius: 0.05 * s, color: NERVE, systemId: 'median-ulnar-nerves' },
+      )
+      break
+    case 'carpus':
+      structures.push(
+        { id: 'median-artery', label: 'Median Artery', points: P([[0.1, -1.3, 0.0], [0.1, -1.7, 0.05], [0.1, -2.0, 0.05]]), radius: 0.06 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'cephalic-vein', label: 'Cephalic Vein', points: P([[0.35, -1.3, 0.4], [0.35, -1.7, 0.4], [0.35, -2.0, 0.4]]), radius: 0.075 * s, color: VEIN },
+        { id: 'median-nerve', label: 'Median Nerve', points: P([[0.0, -1.3, 0.1], [0.0, -1.7, 0.1], [0.0, -2.0, 0.1]]), radius: 0.045 * s, color: NERVE, systemId: 'median-ulnar-nerves' },
+      )
+      break
+    case 'metacarpus':
+      structures.push(
+        { id: 'medial-palmar-artery', label: 'Medial Palmar Artery', points: P([[0.12, -2.1, -0.2], [0.12, -2.8, -0.18], [0.12, -3.3, -0.15]]), radius: 0.06 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'medial-palmar-vein', label: 'Medial Palmar Vein', points: P([[-0.12, -2.1, -0.25], [-0.12, -2.8, -0.22], [-0.12, -3.3, -0.2]]), radius: 0.075 * s, color: VEIN },
+        { id: 'dorsal-metacarpal-artery', label: 'Dorsal Metacarpal Artery', points: P([[0, -2.1, 0.35], [0, -2.8, 0.35], [0, -3.3, 0.3]]), radius: 0.05 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'medial-palmar-nerve', label: 'Medial Palmar Nerve', points: P([[0.05, -2.1, -0.05], [0.05, -2.8, -0.02], [0.05, -3.3, 0.0]]), radius: 0.045 * s, color: NERVE, systemId: 'median-ulnar-nerves' },
+      )
+      break
+    case 'digits':
+      structures.push(
+        { id: 'palmar-digital-artery', label: 'Palmar Digital Artery', points: P([[0.1, -3.5, -0.18], [0.1, -4.4, -0.15], [0.1, -5.2, -0.1]]), radius: 0.055 * s, color: ARTERY, systemId: 'arterial-tree' },
+        { id: 'palmar-digital-vein', label: 'Palmar Digital Vein', points: P([[-0.1, -3.5, -0.22], [-0.1, -4.4, -0.2], [-0.1, -5.2, -0.15]]), radius: 0.07 * s, color: VEIN },
+        { id: 'palmar-digital-nerve', label: 'Palmar Digital Nerve', points: P([[0.0, -3.5, -0.05], [0.0, -4.4, 0.0], [0.0, -5.2, 0.05]]), radius: 0.045 * s, color: NERVE, systemId: 'median-ulnar-nerves' },
+      )
+      break
+  }
+
+  return structures
+}
+
+// --- Joint: a real articulation, not a dot ---------------------------------
+// Translucent joint capsule around the articulation, a bone-coloured
+// articular head inside it, and a ligament ring around the capsule.
+function JointMesh({
+  position,
+  scale,
+  selected,
+  transparent,
+  isolated,
+  label,
+  onClick,
+}: {
+  position: number[]
+  scale: number
+  selected: boolean
+  transparent: boolean
+  isolated: boolean
+  label?: string
+  onClick: () => void
+}) {
+  const [hovered, setHovered] = useState(false)
+  const isActive = selected || hovered
+  const opacity = transparent || isolated ? 0.15 : 1
+
+  const capsuleMaterial = React.useMemo(
+    () =>
+      new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#f39c12'),
+        transparent: true,
+        opacity: 0.35 * opacity,
+        roughness: 0.4,
+        metalness: 0.1,
+        depthWrite: false,
+        emissive: isActive ? new THREE.Color('#f39c12') : new THREE.Color(0),
+        emissiveIntensity: isActive ? 0.4 : 0,
+      }),
+    [opacity, isActive],
+  )
+  const headMaterial = React.useMemo(
+    () =>
+      new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#f5f0e8'),
+        transparent: opacity < 1,
+        opacity,
+        roughness: 0.6,
+        metalness: 0.1,
+        emissive: isActive ? new THREE.Color('#f5f0e8') : new THREE.Color(0),
+        emissiveIntensity: isActive ? 0.25 : 0,
+      }),
+    [opacity, isActive],
+  )
+  const ligamentMaterial = React.useMemo(
+    () =>
+      new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#e67e22'),
+        transparent: opacity < 1,
+        opacity,
+        roughness: 0.55,
+        metalness: 0.1,
+      }),
+    [opacity],
+  )
+  const capsuleGeometry = React.useMemo(() => new THREE.SphereGeometry(0.5, 24, 18), [])
+  const headGeometry = React.useMemo(() => new THREE.SphereGeometry(0.28, 18, 14), [])
+  const ringGeometry = React.useMemo(() => new THREE.TorusGeometry(0.48, 0.055, 8, 28), [])
+
+  return (
+    <group
+      position={position as [number, number, number]}
+      scale={[scale, scale, scale]}
+      onClick={(e) => { e.stopPropagation(); onClick() }}
+      onPointerOver={(e) => { e.stopPropagation(); setHovered(true) }}
+      onPointerOut={(e) => { e.stopPropagation(); setHovered(false) }}
+    >
+      {/* Translucent capsule, slightly flattened */}
+      <mesh geometry={capsuleGeometry} material={capsuleMaterial} scale={[1, 0.85, 1]} />
+      {/* Articular head inside the capsule */}
+      <mesh geometry={headGeometry} material={headMaterial} />
+      {/* Ligament ring around the capsule equator */}
+      <mesh geometry={ringGeometry} material={ligamentMaterial} rotation={[Math.PI / 2, 0, 0]} />
+      {label && (
+        <Html
+          position={[0, 0.9, 0]}
+          style={{
+            fontSize: '12px',
+            fontWeight: 500,
+            color: '#fff',
+            textShadow: '0 0 4px #000',
+            pointerEvents: 'none',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {label}
+        </Html>
+      )}
+    </group>
+  )
 }
 
 // Anatomical structure mesh component
@@ -325,6 +665,10 @@ function ThoracicLimbModel({
   // Define bone structures for the selected region (simplified - in production load from GLB)
   const boneStructures = getBoneStructures(species, region)
   const muscleStructures = getMuscleStructures(species, region)
+  // Memoize the tube lists so TubeMesh geometries are built once per
+  // species/region instead of on every parent render.
+  const tendonStructures = React.useMemo(() => getTendonStructures(species, region), [species, region])
+  const vesselStructures = React.useMemo(() => getVesselStructures(species, region), [species, region])
 
   return (
     <group name="thoracic-limb">
@@ -374,17 +718,60 @@ function ThoracicLimbModel({
         </group>
       )}
 
-      {/* Joints Layer */}
+      {/* Tendons Layer */}
+      {activeLayers.includes('tendons') && (
+        <group name="tendons">
+          {tendonStructures.map((tendon) => (
+            <TubeMesh
+              key={`${region}-${tendon.id}`}
+              structure={tendon}
+              selected={selectedStructure === tendon.id && !highlightedStructure}
+              transparent={transparentStructures.includes(tendon.id)}
+              isolated={!!isolatedStructure && isolatedStructure !== tendon.id}
+              labelsVisible={labelsVisible}
+              onClick={() => {
+                // A tendon opens its parent muscle's detail panel.
+                if (tendon.muscleId) {
+                  useAppStore.getState().selectStructure(tendon.muscleId, 'muscle')
+                }
+              }}
+            />
+          ))}
+        </group>
+      )}
+
+      {/* Nerves & Vessels Layer */}
+      {activeLayers.includes('neurovascular') && (
+        <group name="neurovascular">
+          {vesselStructures.map((vessel) => (
+            <TubeMesh
+              key={`${region}-${vessel.id}`}
+              structure={vessel}
+              selected={selectedStructure === vessel.id && !highlightedStructure}
+              transparent={transparentStructures.includes(vessel.id)}
+              isolated={!!isolatedStructure && isolatedStructure !== vessel.id}
+              labelsVisible={labelsVisible}
+              onClick={() => {
+                // Arteries/nerves open the matching textbook system item.
+                if (vessel.systemId) {
+                  useAppStore.getState().selectSystemItem(vessel.systemId)
+                }
+              }}
+            />
+          ))}
+        </group>
+      )}
+
+      {/* Joints Layer — real articulations: translucent capsule + articular
+          head + ligament ring, not marker dots. */}
       {activeLayers.includes('joints') && (
         <group name="joints">
           {getJointStructures(species, region).map((joint) => (
-            <StructureMesh
+            <JointMesh
               key={joint.id}
-              structureId={joint.id}
-              type="landmark"
               position={joint.position}
-              scale={[0.3, 0.3, 0.3]}
-              color="#f39c12"
+              scale={getSpeciesScale(species)}
+              selected={selectedStructure === joint.id && !highlightedStructure}
               transparent={transparentStructures.includes(joint.id)}
               isolated={!!isolatedStructure && isolatedStructure !== joint.id}
               label={labelsVisible ? joint.label : undefined}
