@@ -80,7 +80,7 @@
   /* Layout */
   --sidebar-width: 320px;
   --sidebar-width-collapsed: 72px;
-  --panel-width: 380px;
+  --panel-width: 360px;
   --header-height: 64px;
   --toolbar-height: 56px;
 
@@ -199,17 +199,21 @@ code {
 .app {
   display: grid;
   grid-template-rows: var(--header-height) 1fr;
-  grid-template-columns: var(--sidebar-width) 1fr var(--panel-width);
+  grid-template-columns: var(--sidebar-width) 1fr;
   height: 100vh;
   overflow: hidden;
 }
 
 .app.sidebar-collapsed {
-  grid-template-columns: var(--sidebar-width-collapsed) 1fr var(--panel-width);
+  grid-template-columns: var(--sidebar-width-collapsed) 1fr;
 }
 
 .app.panel-open {
   grid-template-columns: var(--sidebar-width) 1fr var(--panel-width);
+}
+
+.app.sidebar-collapsed.panel-open {
+  grid-template-columns: var(--sidebar-width-collapsed) 1fr var(--panel-width);
 }
 
 /* Header */
@@ -639,10 +643,6 @@ code {
   flex-direction: column;
   overflow: hidden;
   transition: transform var(--transition-normal);
-}
-
-.right-panel.hidden {
-  transform: translateX(100%);
 }
 
 .panel-tabs {
@@ -1373,6 +1373,21 @@ code {
     grid-template-rows: var(--header-height) 1fr auto;
   }
 
+  /* Below 1200px the panel is a bottom row, not a column, so the open
+     states keep two columns. These beat the base .app.sidebar-collapsed /
+     .app.panel-open rules (same specificity, later in the file). */
+  .app.panel-open {
+    grid-template-columns: var(--sidebar-width) 1fr;
+  }
+
+  .app.sidebar-collapsed {
+    grid-template-columns: var(--sidebar-width-collapsed) 1fr;
+  }
+
+  .app.sidebar-collapsed.panel-open {
+    grid-template-columns: var(--sidebar-width-collapsed) 1fr;
+  }
+
   .right-panel {
     grid-row: 3;
     grid-column: 1 / -1;
@@ -1380,16 +1395,19 @@ code {
     border-top: 1px solid var(--color-border-light);
     max-height: 40vh;
   }
-
-  .right-panel.hidden {
-    transform: translateY(100%);
-  }
 }
 
 @media (max-width: 768px) {
   .app {
     grid-template-columns: 1fr;
     grid-template-rows: var(--header-height) auto 1fr auto;
+  }
+
+  /* Single-column layout must win over the collapsed/panel-open rules. */
+  .app.sidebar-collapsed,
+  .app.panel-open,
+  .app.sidebar-collapsed.panel-open {
+    grid-template-columns: 1fr;
   }
 
   .sidebar {

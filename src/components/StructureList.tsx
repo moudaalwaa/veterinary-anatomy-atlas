@@ -101,7 +101,7 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
   const {
     viewer,
     setSelectedRegion,
-    setSelectedStructure,
+    selectStructure,
     toggleLayer,
     toggleLabels,
   } = useAppStore()
@@ -119,9 +119,10 @@ export function StructureList({ species: _species }: { species: SpeciesCategory 
     )
   }
 
-  const handleStructureClick = (structureId: string, _type: 'bone' | 'muscle') => {
-    setSelectedStructure(structureId)
-    useAppStore.getState().openPanel('info')
+  const handleStructureClick = (structureId: string, type: 'bone' | 'muscle') => {
+    // Resolves the full bone/muscle record and opens the info panel,
+    // so the Info / Landmarks / Left-Right tabs have data to render.
+    selectStructure(structureId, type)
   }
 
   const isStructureVisible = (structureId: string) => {

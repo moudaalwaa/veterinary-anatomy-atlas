@@ -180,7 +180,7 @@ function ThoracicLimbModel({
               transparent={transparentStructures.includes(bone.id)}
               isolated={!!isolatedStructure && isolatedStructure !== bone.id}
               label={labelsVisible ? bone.label : undefined}
-              onClick={() => useAppStore.getState().setSelectedStructure(bone.id)}
+              onClick={() => useAppStore.getState().selectStructure(bone.id, 'bone')}
             />
           ))}
         </group>
@@ -203,7 +203,7 @@ function ThoracicLimbModel({
               transparent={transparentStructures.includes(muscle.id)}
               isolated={!!isolatedStructure && isolatedStructure !== muscle.id}
               label={labelsVisible ? muscle.label : undefined}
-              onClick={() => useAppStore.getState().setSelectedStructure(muscle.id)}
+              onClick={() => useAppStore.getState().selectStructure(muscle.id, 'muscle')}
             />
           ))}
         </group>

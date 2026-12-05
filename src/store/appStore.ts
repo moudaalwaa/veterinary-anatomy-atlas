@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { anatomicalDatabase } from '../data/database'
 import type {
   SpeciesCategory,
   AnatomicalRegion,
@@ -68,6 +69,10 @@ interface AppStore extends AppState {
   // Structure data
   setCurrentBone: (bone: BoneData | null) => void
   setCurrentMuscle: (muscle: MuscleData | null) => void
+  // Select a structure (sidebar list or 3D mesh click): set the id AND resolve
+  // the full bone/muscle record so the Info / Landmarks / Left-Right panels
+  // have data to render, then open the info panel.
+  selectStructure: (structureId: string, structureType: 'bone' | 'muscle') => void
 }
 
 const defaultViewerState: ViewerState = {
@@ -129,6 +134,29 @@ export const useAppStore = create<AppStore>()(
         set((state) => ({
           viewer: { ...state.viewer, selectedStructure: structureId },
         })),
+
+      // Select a structure (sidebar list or 3D mesh click): set the id AND
+      // resolve the full bone/muscle record so the Info / Landmarks /
+      // Left-Right panels have data to render, then open the info panel.
+      // Defaults to equine when no species is selected yet.
+      selectStructure: (structureId, structureType) =>
+        set((state) => {
+          const species = state.viewer.selectedSpecies ?? 'equine'
+          if (structureType === 'bone') {
+            return {
+              viewer: { ...state.viewer, selectedStructure: structureId },
+              currentBone: anatomicalDatabase.getBone(structureId, species) ?? null,
+              currentMuscle: null,
+              ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
+            }
+          }
+          return {
+            viewer: { ...state.viewer, selectedStructure: structureId },
+            currentBone: null,
+            currentMuscle: anatomicalDatabase.getMuscle(structureId, species) ?? null,
+            ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
+          }
+        }),
 
       setSelectedLandmark: (landmarkId) =>
         set((state) => ({
