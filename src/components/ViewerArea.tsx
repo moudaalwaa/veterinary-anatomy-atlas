@@ -797,6 +797,25 @@ function RealModelScene({
     return getProceduralLongestDim(structureId, type) / longest
   }, [scene, structureId, type])
 
+  // Re-orient a long bone's scan so its longest axis points along Z, the
+  // axis the humerus/scapula scans already use and that renders correctly
+  // with the procedural rotation/scale. Scans arrive in whatever axis the
+  // source used: the radius/ulna scans are longest along Y, so the
+  // procedural [PI/2, 0, 0] rotation swings them onto the depth axis and
+  // the non-uniform procedural scale squashes them into a sliver. The
+  // scapula (a flat blade, not a long bone) is left alone.
+  const axisAlignRotation = React.useMemo((): [number, number, number] => {
+    if (type !== 'bone') return [0, 0, 0]
+    if (getProceduralLongestDim(structureId, type) !== 3.0) return [0, 0, 0]
+    const box = new THREE.Box3().setFromObject(scene)
+    const size = box.getSize(new THREE.Vector3())
+    const longest = Math.max(size.x, size.y, size.z)
+    if (!longest || longest <= 0) return [0, 0, 0]
+    if (size.y === longest) return [Math.PI / 2, 0, 0] // Y -> Z
+    if (size.x === longest) return [0, -Math.PI / 2, 0] // X -> Z
+    return [0, 0, 0] // already longest along Z
+  }, [scene, structureId, type])
+
   // Colour the scan like the procedural shape (bone / muscle colour, plus
   // the selection highlight and the transparent / isolated dimming). The
   // cached scene is rendered once per bone, so mutating its materials in
@@ -834,7 +853,7 @@ function RealModelScene({
         onHover?.(false)
       }}
     >
-      <group scale={normScale}>
+      <group scale={normScale} rotation={axisAlignRotation}>
         <primitive object={scene} />
       </group>
       {label && (
