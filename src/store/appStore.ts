@@ -86,7 +86,9 @@ const defaultViewerState: ViewerState = {
   selectedStructure: null,
   selectedLandmark: null,
   currentView: 'lateral',
-  activeLayers: ['bones'],
+  // All layers on by default: Mo wants to see the full real structure —
+  // bones, joints, tendons and blood vessels — as soon as the viewer opens.
+  activeLayers: ['bones', 'muscles', 'joints', 'tendons', 'neurovascular'],
   isolatedStructure: null,
   transparentStructures: [],
   labelsVisible: true,
@@ -249,10 +251,28 @@ export const useAppStore = create<AppStore>()(
           viewer: { ...state.viewer, cameraTarget: target },
         })),
 
+      // Reset ONLY the camera/view and selection state. Previously this
+      // restored the whole default viewer state, which wiped the selected
+      // species and region — so "Reset camera" / "Reset View" dropped the
+      // user back to the empty "Select a species" screen instead of just
+      // moving the camera. Species, region and layer toggles are kept.
       resetViewer: () =>
-        set({
-          viewer: defaultViewerState,
-        }),
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            currentView: 'lateral',
+            cameraPosition: [0, 0, 5],
+            cameraTarget: [0, 0, 0],
+            selectedStructure: null,
+            selectedLandmark: null,
+            isolatedStructure: null,
+            transparentStructures: [],
+          },
+          currentBone: null,
+          currentMuscle: null,
+          currentSystemItem: null,
+          ui: { ...state.ui, panelOpen: false, panelType: null },
+        })),
 
       // Comparison actions
       setComparisonStructure: (structureId, structureType) =>
