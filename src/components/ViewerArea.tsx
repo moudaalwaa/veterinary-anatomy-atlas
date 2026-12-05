@@ -47,6 +47,148 @@ const JOINT_SYSTEM_MAP: Record<string, string> = {
   coffin: 'coffin-joint',
 }
 
+// --- Procedural anatomical geometry -------------------------------------
+// The repo's .glb files are placeholder cubes, so each structure gets a
+// procedurally built shape that reads as the anatomy it represents instead
+// of a capsule. Every geometry is built at the same bounding box the old
+// capsule had (long bone 1 x 3 x 1, muscle 0.8 x 2.3 x 0.8), so the
+// existing position/scale tables still produce the same overall sizes.
+
+// Long bone: narrow shaft with flared ends (epiphyses / condyles).
+// Axis = Y, total length 3, max radius 0.5.
+function longBoneGeometry(): THREE.BufferGeometry {
+  const profile: Array<[number, number]> = [
+    [0.0, -1.5],
+    [0.4, -1.5],
+    [0.55, -1.32],
+    [0.5, -1.05],
+    [0.36, -0.7],
+    [0.3, -0.3],
+    [0.3, 0.3],
+    [0.36, 0.7],
+    [0.5, 1.05],
+    [0.56, 1.3],
+    [0.42, 1.5],
+    [0.0, 1.5],
+  ]
+  const points = profile.map(([r, y]) => new THREE.Vector2(r, y))
+  return new THREE.LatheGeometry(points, 24)
+}
+
+// Scapula: flat triangular blade, extruded. ~2.2 wide x 2.6 tall x 0.24 thick.
+function scapulaGeometry(): THREE.BufferGeometry {
+  const s = new THREE.Shape()
+  s.moveTo(-1.1, 1.15)
+  s.quadraticCurveTo(0, 1.45, 1.1, 1.05) // dorsal border
+  s.quadraticCurveTo(0.95, 0.1, 0.3, -1.15) // caudal border
+  s.quadraticCurveTo(0.12, -1.35, -0.12, -1.15) // glenoid angle
+  s.quadraticCurveTo(-0.85, -0.1, -1.1, 1.15) // cranial border
+  const geo = new THREE.ExtrudeGeometry(s, {
+    depth: 0.16,
+    bevelEnabled: true,
+    bevelThickness: 0.04,
+    bevelSize: 0.04,
+    bevelSegments: 2,
+    curveSegments: 16,
+  })
+  geo.center()
+  return geo
+}
+
+// Scapular spine: thin ridge running diagonally across the blade.
+function scapulaSpineGeometry(): THREE.BufferGeometry {
+  return new THREE.BoxGeometry(1.9, 0.14, 0.1)
+}
+
+// Fusiform muscle: thick belly tapering to thin tendons at both ends.
+// Total length 2.3, max radius 0.4.
+function muscleGeometry(): THREE.BufferGeometry {
+  const profile: Array<[number, number]> = [
+    [0.0, -1.15],
+    [0.07, -1.12],
+    [0.1, -0.9],
+    [0.24, -0.5],
+    [0.38, -0.1],
+    [0.4, 0.15],
+    [0.34, 0.5],
+    [0.2, 0.85],
+    [0.1, 1.05],
+    [0.06, 1.12],
+    [0.0, 1.15],
+  ]
+  const points = profile.map(([r, y]) => new THREE.Vector2(r, y))
+  return new THREE.LatheGeometry(points, 20)
+}
+
+// Flat muscle (e.g. subscapularis): a fan-shaped sheet.
+// ~1.8 wide x 2.25 tall x 0.2 thick.
+function flatMuscleGeometry(): THREE.BufferGeometry {
+  const s = new THREE.Shape()
+  s.moveTo(-0.9, 1.0)
+  s.quadraticCurveTo(0, 1.25, 0.9, 0.95)
+  s.quadraticCurveTo(0.7, 0.0, 0.25, -1.0)
+  s.quadraticCurveTo(0.0, -1.15, -0.25, -1.0)
+  s.quadraticCurveTo(-0.7, 0.0, -0.9, 1.0)
+  const geo = new THREE.ExtrudeGeometry(s, {
+    depth: 0.14,
+    bevelEnabled: true,
+    bevelThickness: 0.03,
+    bevelSize: 0.03,
+    bevelSegments: 1,
+    curveSegments: 12,
+  })
+  geo.center()
+  return geo
+}
+
+// Small irregular bone (carpals): faceted lump.
+function carpalGeometry(): THREE.BufferGeometry {
+  return new THREE.DodecahedronGeometry(0.5, 0)
+}
+
+interface GeometryPart {
+  geometry: THREE.BufferGeometry
+  position?: [number, number, number]
+  rotation?: [number, number, number]
+  scale?: [number, number, number]
+}
+
+// Pick the shape(s) for a structure: scapula gets blade + spine ridge,
+// long bones get the flared lathe, carpals get faceted lumps, sesamoids
+// stay small spheres, muscles get the fusiform belly (flat sheet for
+// subscapularis), joints stay spheres.
+function buildStructureParts(structureId: string, type: 'bone' | 'muscle' | 'landmark'): GeometryPart[] {
+  if (type === 'landmark') {
+    return [{ geometry: new THREE.SphereGeometry(0.3, 16, 16) }]
+  }
+  if (type === 'bone') {
+    if (structureId === 'scapula') {
+      return [
+        { geometry: scapulaGeometry() },
+        { geometry: scapulaSpineGeometry(), position: [0, 0.25, 0.16], rotation: [0, 0, -0.45] },
+      ]
+    }
+    if (
+      structureId.startsWith('carpal-') ||
+      structureId === 'radial-carpal' ||
+      structureId === 'intermediate-carpal' ||
+      structureId === 'ulnar-carpal' ||
+      structureId === 'accessory-carpal'
+    ) {
+      return [{ geometry: carpalGeometry() }]
+    }
+    if (structureId.includes('sesamoid')) {
+      return [{ geometry: new THREE.SphereGeometry(0.3, 16, 16) }]
+    }
+    return [{ geometry: longBoneGeometry() }]
+  }
+  // muscle
+  if (structureId === 'subscapularis') {
+    return [{ geometry: flatMuscleGeometry() }]
+  }
+  return [{ geometry: muscleGeometry() }]
+}
+
 // Anatomical structure mesh component
 interface StructureMeshProps {
   structureId: string
@@ -65,6 +207,7 @@ interface StructureMeshProps {
 }
 
 function StructureMesh({
+  structureId,
   type,
   position = [0, 0, 0],
   rotation = [0, 0, 0],
@@ -95,17 +238,13 @@ function StructureMesh({
     }
   })
 
-  // Generate geometry based on structure type (placeholder - in production use loaded GLB models)
-  const geometry = React.useMemo(() => {
-    switch (type) {
-      case 'bone':
-        return new THREE.CapsuleGeometry(0.5, 2, 8, 16)
-      case 'muscle':
-        return new THREE.CapsuleGeometry(0.4, 1.5, 6, 12)
-      default:
-        return new THREE.SphereGeometry(0.3, 16, 16)
-    }
-  }, [type])
+  // Procedural anatomical shapes (see buildStructureParts above) — the
+  // scapula is a flat triangular blade with a spine ridge, long bones have
+  // flared ends, muscles are fusiform bellies with tendon ends.
+  const parts = React.useMemo(
+    () => buildStructureParts(structureId, type),
+    [structureId, type],
+  )
 
   const material = React.useMemo(() => {
     const mat = new THREE.MeshStandardMaterial({
@@ -130,7 +269,18 @@ function StructureMesh({
       onPointerOver={(e) => { e.stopPropagation(); setHovered(true); onHover?.(true) }}
       onPointerOut={(e) => { e.stopPropagation(); setHovered(false); onHover?.(false) }}
     >
-      <mesh geometry={geometry} material={material} castShadow receiveShadow />
+      {parts.map((part, i) => (
+        <mesh
+          key={i}
+          geometry={part.geometry}
+          material={material}
+          position={part.position as [number, number, number] | undefined}
+          rotation={part.rotation as [number, number, number] | undefined}
+          scale={part.scale as [number, number, number] | undefined}
+          castShadow
+          receiveShadow
+        />
+      ))}
       {label && (
         <Html
           position={[0, 2.5, 0]}
@@ -265,7 +415,7 @@ function getBoneStructures(species: SpeciesCategory, region: string) {
   switch (region) {
     case 'shoulder':
       structures.push(
-        { id: 'scapula', position: [0, 1.5, 0], rotation: [0, Math.PI / 4, 0], scale: [1.5 * speciesScale, 1.2 * speciesScale, 0.3 * speciesScale], color: '#f5f0e8', label: 'Scapula' },
+        { id: 'scapula', position: [0, 1.5, 0], rotation: [0, Math.PI / 4, 0], scale: [1.3 * speciesScale, 1.2 * speciesScale, 1.2 * speciesScale], color: '#f5f0e8', label: 'Scapula' },
       )
       break
     case 'brachium':
@@ -332,7 +482,7 @@ function getMuscleStructures(species: SpeciesCategory, region: string) {
       structures.push(
         { id: 'supraspinatus', position: [-0.5 * speciesScale, 2, 0.5 * speciesScale], rotation: [0, -Math.PI / 6, 0], scale: [0.6 * speciesScale, 0.8 * speciesScale, 0.4 * speciesScale], color: '#c0392b', label: 'Supraspinatus' },
         { id: 'infraspinatus', position: [0.5 * speciesScale, 2, 0.5 * speciesScale], rotation: [0, Math.PI / 6, 0], scale: [0.7 * speciesScale, 1 * speciesScale, 0.4 * speciesScale], color: '#c0392b', label: 'Infraspinatus' },
-        { id: 'subscapularis', position: [0, 2, -0.5 * speciesScale], rotation: [0, 0, 0], scale: [1 * speciesScale, 0.8 * speciesScale, 0.3 * speciesScale], color: '#c0392b', label: 'Subscapularis' },
+        { id: 'subscapularis', position: [0, 2, -0.5 * speciesScale], rotation: [0, 0, 0], scale: [1 * speciesScale, 0.8 * speciesScale, 1 * speciesScale], color: '#c0392b', label: 'Subscapularis' },
         { id: 'deltoideus', position: [0.8 * speciesScale, 1.5, 0], rotation: [Math.PI / 4, 0, 0], scale: [0.5 * speciesScale, 1.2 * speciesScale, 0.4 * speciesScale], color: '#c0392b', label: 'Deltoideus' },
       )
       break
