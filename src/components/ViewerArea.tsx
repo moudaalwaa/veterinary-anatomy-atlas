@@ -7,6 +7,8 @@ import { AnatomicalView, LayerType, SpeciesCategory } from '../types/anatomy'
 import { ViewerControls } from './ViewerControls'
 import { LayerControls } from './LayerControls'
 import { LoadingOverlay } from './LoadingOverlay'
+import { getRealModelAsset } from '../data/realModels'
+import { useAnatomicalModel } from '../utils/modelLoader'
 
 // Predefined camera positions for anatomical views
 // Distances are set so the tallest structure (scapula, top ≈ y 3.2) fits:
@@ -664,6 +666,198 @@ function StructureMesh({
   )
 }
 
+// --- Real scanned models -------------------------------------------------
+// When a real scanned GLB exists for a (species, structure) pair (see
+// src/data/realModels.ts), RealModelMesh loads it and renders the scan in
+// the exact slot the procedural shape occupied. Otherwise — while it loads,
+// if the file is missing, or if it fails to parse — it renders the
+// procedural StructureMesh, so the viewer never goes blank and every
+// region works with or without real models.
+//
+// Real scans arrive in millimetres (a dog scapula is 123 mm long), so the
+// loaded scene is normalised: it is scaled so its longest dimension
+// matches the procedural geometry's longest dimension, then the same
+// position / rotation / scale the procedural mesh used are applied. That
+// way a real bone drops into the existing layout with no table changes.
+
+/** Longest dimension of the procedural geometry for a structure, in local
+ *  geometry units (before the mesh scale). Matches buildStructureParts. */
+function getProceduralLongestDim(
+  structureId: string,
+  type: 'bone' | 'muscle' | 'landmark',
+): number {
+  if (type === 'landmark') return 0.6
+  if (type === 'bone') {
+    if (structureId === 'scapula') return 2.6
+    if (
+      structureId.startsWith('carpal-') ||
+      structureId === 'radial-carpal' ||
+      structureId === 'intermediate-carpal' ||
+      structureId === 'ulnar-carpal' ||
+      structureId === 'accessory-carpal'
+    ) {
+      return 1.0
+    }
+    if (structureId.includes('sesamoid')) return 0.6
+    return 3.0 // long bones: humerus, radius, ulna, metacarpals, phalanges
+  }
+  // muscle
+  if (structureId === 'subscapularis') return 2.25
+  return 2.3
+}
+
+interface RealModelMeshProps extends StructureMeshProps {
+  species: SpeciesCategory
+}
+
+function RealModelMesh(props: RealModelMeshProps) {
+  const { species, structureId, type } = props
+  const asset = React.useMemo(
+    () => getRealModelAsset(species, structureId),
+    [species, structureId],
+  )
+  // The hook is safe to call with a null asset (reports "No asset").
+  const { model, loading, error } = useAnatomicalModel(asset)
+  const [hovered, setHovered] = useState(false)
+
+  // No real model for this structure, still loading, or the file failed:
+  // render the procedural shape (the fallback). The scene never goes blank.
+  if (!asset || loading || error || !model) {
+    return <StructureMesh {...props} />
+  }
+
+  const isActive = props.selected || props.highlighted || hovered
+  const opacity =
+    props.transparent || (props.isolated && !props.selected && !props.highlighted)
+      ? 0.15
+      : 1
+  const baseColor =
+    props.color ||
+    (type === 'bone' ? '#f5f0e8' : type === 'muscle' ? '#c0392b' : '#27ae60')
+
+  return (
+    <RealModelScene
+      scene={model.scene}
+      structureId={structureId}
+      type={type}
+      position={props.position}
+      rotation={props.rotation}
+      scale={props.scale}
+      baseColor={baseColor}
+      opacity={opacity}
+      isActive={isActive}
+      label={props.label}
+      onClick={props.onClick}
+      onHover={(h) => {
+        setHovered(h)
+        props.onHover?.(h)
+      }}
+    />
+  )
+}
+
+// The loaded-scan renderer, split out so the hooks above stay unconditional
+// (RealModelMesh returns early for the procedural fallback).
+function RealModelScene({
+  scene,
+  structureId,
+  type,
+  position = [0, 0, 0],
+  rotation = [0, 0, 0],
+  scale = [1, 1, 1],
+  baseColor,
+  opacity,
+  isActive,
+  label,
+  onClick,
+  onHover,
+}: {
+  scene: THREE.Group
+  structureId: string
+  type: 'bone' | 'muscle' | 'landmark'
+  position: number[]
+  rotation?: number[]
+  scale: number[]
+  baseColor: string
+  opacity: number
+  isActive: boolean
+  label?: string
+  onClick: () => void
+  onHover?: (hovered: boolean) => void
+}) {
+  // Normalise the scan to the procedural slot: scale it so its longest
+  // dimension matches the procedural geometry's longest dimension. The
+  // loader already centred the scene at the origin, so scaling the wrapper
+  // group scales it about its own centre.
+  const normScale = React.useMemo(() => {
+    const box = new THREE.Box3().setFromObject(scene)
+    const size = box.getSize(new THREE.Vector3())
+    const longest = Math.max(size.x, size.y, size.z)
+    if (!longest || longest <= 0) return 1
+    return getProceduralLongestDim(structureId, type) / longest
+  }, [scene, structureId, type])
+
+  // Colour the scan like the procedural shape (bone / muscle colour, plus
+  // the selection highlight and the transparent / isolated dimming). The
+  // cached scene is rendered once per bone, so mutating its materials in
+  // place is safe and idempotent.
+  React.useEffect(() => {
+    scene.traverse((child) => {
+      if (child instanceof THREE.Mesh) {
+        const mat = child.material as THREE.MeshStandardMaterial
+        if (mat && 'color' in mat) {
+          mat.color = new THREE.Color(baseColor)
+          mat.transparent = opacity < 1
+          mat.opacity = opacity
+          mat.emissive = new THREE.Color(isActive ? baseColor : 0)
+          mat.emissiveIntensity = isActive ? 0.3 : 0
+        }
+      }
+    })
+  }, [scene, baseColor, opacity, isActive])
+
+  return (
+    <group
+      position={position as [number, number, number]}
+      rotation={rotation as [number, number, number]}
+      scale={scale as [number, number, number]}
+      onClick={(e) => {
+        e.stopPropagation()
+        onClick()
+      }}
+      onPointerOver={(e) => {
+        e.stopPropagation()
+        onHover?.(true)
+      }}
+      onPointerOut={(e) => {
+        e.stopPropagation()
+        onHover?.(false)
+      }}
+    >
+      <group scale={normScale}>
+        <primitive object={scene} />
+      </group>
+      {label && (
+        <Html
+          position={[0, 2.5, 0]}
+          style={{
+            fontSize: '11px',
+            fontWeight: 600,
+            color: '#fff',
+            background: 'rgba(0,0,0,0.6)',
+            padding: '1px 6px',
+            borderRadius: '4px',
+            pointerEvents: 'none',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {label}
+        </Html>
+      )}
+    </group>
+  )
+}
+
 // Thoracic Limb Model Component
 function ThoracicLimbModel({
   species,
@@ -696,12 +890,15 @@ function ThoracicLimbModel({
 
   return (
     <group name="thoracic-limb">
-      {/* Bones Layer */}
+      {/* Bones Layer — real scanned GLB when one exists for this
+          species/bone (see src/data/realModels.ts), otherwise the
+          procedural shape. RealModelMesh falls back automatically. */}
       {activeLayers.includes('bones') && (
         <group name="bones">
           {boneStructures.map((bone) => (
-            <StructureMesh
+            <RealModelMesh
               key={bone.id}
+              species={species}
               structureId={bone.id}
               type="bone"
               position={bone.position}
@@ -723,8 +920,9 @@ function ThoracicLimbModel({
       {activeLayers.includes('muscles') && (
         <group name="muscles">
           {muscleStructures.map((muscle) => (
-            <StructureMesh
+            <RealModelMesh
               key={muscle.id}
+              species={species}
               structureId={muscle.id}
               type="muscle"
               position={muscle.position}
