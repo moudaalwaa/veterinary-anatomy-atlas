@@ -412,6 +412,23 @@ export interface SourceReference {
 // APPLICATION STATE
 // ============================================
 
+/** One camera move request. The in-canvas CameraController consumes it by
+ *  nonce and performs a single eased tween — it never lerps every frame,
+ *  so it never fights the user's orbiting (anatomy-app behaviour). */
+export interface CameraCommand {
+  kind: 'view' | 'focus' | 'home';
+  view?: AnatomicalView;
+  structureId?: string;
+  nonce: number;
+}
+
+export interface Quiz3DState {
+  mode: 'find' | 'identify' | null;
+  targetId: string | null;
+  targetLabel: string | null;
+  lastAnswer: { correct: boolean; clickedId: string; nonce: number } | null;
+}
+
 export interface ViewerState {
   selectedSpecies: SpeciesCategory | null;
   selectedRegion: AnatomicalRegion | null;
@@ -421,9 +438,18 @@ export interface ViewerState {
   activeLayers: LayerType[];
   isolatedStructure: string | null;
   transparentStructures: string[];
+  hiddenStructures: string[];
   labelsVisible: boolean;
   cameraPosition: [number, number, number];
   cameraTarget: [number, number, number];
+  cameraCommand: CameraCommand | null;
+  dissectTool: 'select' | 'hide' | 'fade';
+  xrayMode: boolean;
+  showAttachments: boolean;
+  explodeFactor: number;
+  quiz3D: Quiz3DState;
+  activeTour: string | null;
+  tourStep: number;
 }
 
 export interface ComparisonState {
