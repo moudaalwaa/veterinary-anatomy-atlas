@@ -11,7 +11,7 @@
     "region": "digits",
     "classification": "short",
     "description": {
-      "generalShape": "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
+      "generalShape": "Absent in the horse — the horse has only one digit (the 3rd). Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular glenoid cavities separated by a low median ridge plus palmar flexor tuberosity for SDFT & straight sesamoidean ligament.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow groove articulating with distal phalanx and distal sesamoid (coffin joint).",
@@ -51,9 +51,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -86,15 +86,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -294,9 +294,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -329,15 +329,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -537,9 +537,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -572,15 +572,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -780,9 +780,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -815,15 +815,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -1023,9 +1023,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -1058,15 +1058,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -1226,7 +1226,7 @@
     "region": "digits",
     "classification": "short",
     "description": {
-      "generalShape": "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.)",
+      "generalShape": "Absent in the camel — the camel has only digits III and IV. Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular glenoid cavities separated by a low median ridge plus palmar flexor tuberosity for SDFT & straight sesamoidean ligament.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow groove articulating with distal phalanx and distal sesamoid (coffin joint).",
@@ -1266,9 +1266,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -1301,15 +1301,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -1469,7 +1469,7 @@
     "region": "digits",
     "classification": "short",
     "description": {
-      "generalShape": "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)",
+      "generalShape": "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular glenoid cavities separated by a low median ridge plus palmar flexor tuberosity for SDFT & straight sesamoidean ligament.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow groove articulating with distal phalanx and distal sesamoid (coffin joint).",
@@ -1509,9 +1509,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -1544,15 +1544,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
@@ -1638,13 +1638,13 @@
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)"
+        "Short quadrate bone having 4 surfaces (proximal, distal, dorsal, palmar). Wider than high in ungulates; palmar proximal border bears the smooth flexor tuberosity (scutum medium). (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)"
       ],
       "firstLandmarks": [
         "Flexor Tuberosity (Proximal Palmar)"
       ],
       "distinguishingFeatures": [
-        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones."
+        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so)."
       ],
       "practicalExamTips": [
         "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
@@ -1752,9 +1752,9 @@
         "clinicalSignificance": "Site of \"high/low ringbone\" periarticular osteophytes in equine pastern/coffin osteoarthritis.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
@@ -1787,15 +1787,15 @@
             "notes": "Assiut Textbook pp. 28–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Short quadrate phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Short quadrate phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34"

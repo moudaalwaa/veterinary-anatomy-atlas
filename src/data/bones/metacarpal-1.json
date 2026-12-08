@@ -46,44 +46,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -95,9 +95,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -284,44 +284,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -333,9 +333,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -522,44 +522,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -571,9 +571,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -760,44 +760,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -809,9 +809,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -998,44 +998,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -1047,9 +1047,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -1236,44 +1236,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -1285,9 +1285,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -1474,44 +1474,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -1523,9 +1523,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }
@@ -1712,44 +1712,44 @@
         "clinicalSignificance": "Critical weight-bearing column of the manus.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
-            "morphology": "3 metacarpal bones: large vertical semicylindrical 3rd metacarpal (cannon bone) carrying the 3rd digit, plus reduced 2nd (medial) and 4th (lateral) small metacarpals (splint bones) ending in distal buttons 2/3–3/4 down.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "bovine": {
-            "present": true,
+            "present": false,
             "description": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
-            "morphology": "3 metacarpal bones: 3rd and 4th metacarpals are fused into a large cannon bone (marked by dorsal longitudinal vascular groove and internal septum, splitting into two distal trochleae via intertrochlear incisure); 5th metacarpal is greatly reduced laterally.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "buffalo": {
-            "present": true,
+            "present": false,
             "description": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
-            "morphology": "Broad fused 3rd & 4th cannon bone (wider distally for swamp/soft-ground support) plus greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "ovine": {
-            "present": true,
+            "present": false,
             "description": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
-            "morphology": "Slender fused 3rd & 4th cannon bone; greatly reduced 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "caprine": {
-            "present": true,
+            "present": false,
             "description": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
-            "morphology": "Gracile fused 3rd & 4th cannon bone; tiny vestigial 5th metacarpal.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
-            "morphology": "2 metacarpal bones (3rd & 4th) fused EXCEPT in the distal fifth where they diverge to form separate articulations; proximal articular surface of 3rd is higher than 4th; metacarpal tuberosity is prominent.",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           },
@@ -1761,9 +1761,9 @@
             "notes": "Assiut Textbook pp. 20–26"
           },
           "porcine": {
-            "present": true,
+            "present": false,
             "description": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
-            "morphology": "4 separate metacarpal bones: large chief 3rd and 4th metacarpals, and small accessory 2nd and 5th metacarpals (1st absent).",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 20–26"
           }

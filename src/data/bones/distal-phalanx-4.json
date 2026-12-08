@@ -12,7 +12,7 @@
     "region": "digits",
     "classification": "short",
     "description": {
-      "generalShape": "Hoof-shaped short bone enclosed within the hoof, presenting 3 surfaces (articular, perforated parietal/dorsal with parietal sulci, and solar divided by the semilunar line into cutaneous & flexor surfaces with solar grooves/foramina leading to the semilunar canal) and 3 borders (coronary with extensor process, sharp notched solar border, and palmar border with prismatic palmar processes carrying the ungual cartilages). (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
+      "generalShape": "Absent in the horse — the horse has only one digit (the 3rd). Hoof-shaped short bone enclosed within the hoof, presenting 3 surfaces (articular, perforated parietal/dorsal with parietal sulci, and solar divided by the semilunar line into cutaneous & flexor surfaces with solar grooves/foramina leading to the semilunar canal) and 3 borders (coronary with extensor process, sharp notched solar border, and palmar border with prismatic palmar processes carrying the ungual cartilages). (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Articular surface facing proximally and palmarly with 2 glenoid cavities for middle phalanx plus flattened palmar facet for distal sesamoid (absent in camel/dog); coronary border bears prominent extensor process.",
       "distalEnd": "Thin, sharp, irregularly notched solar border contacting ground conformation inside hoof/claw.",
@@ -55,9 +55,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -98,7 +98,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -302,9 +302,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -345,7 +345,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -549,9 +549,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -592,7 +592,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -796,9 +796,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -839,7 +839,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -1043,9 +1043,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -1086,7 +1086,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -1290,9 +1290,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -1333,7 +1333,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -1494,7 +1494,7 @@
     "region": "digits",
     "classification": "short",
     "description": {
-      "generalShape": "Laterally compressed curved cone (claw bone) bearing a proximal ungual crest overhanging the ungual sulcus for the horny claw. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)",
+      "generalShape": "Laterally compressed curved cone (claw bone) bearing a proximal ungual crest overhanging the ungual sulcus for the horny claw. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Articular surface facing proximally and palmarly with 2 glenoid cavities for middle phalanx plus flattened palmar facet for distal sesamoid (absent in camel/dog); coronary border bears prominent extensor process.",
       "distalEnd": "Thin, sharp, irregularly notched solar border contacting ground conformation inside hoof/claw.",
@@ -1537,9 +1537,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -1580,7 +1580,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
@@ -1666,13 +1666,13 @@
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Laterally compressed curved cone (claw bone) bearing a proximal ungual crest overhanging the ungual sulcus for the horny claw. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)"
+        "Laterally compressed curved cone (claw bone) bearing a proximal ungual crest overhanging the ungual sulcus for the horny claw. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)"
       ],
       "firstLandmarks": [
         "Extensor Process & Semilunar Line"
       ],
       "distinguishingFeatures": [
-        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones."
+        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so)."
       ],
       "practicalExamTips": [
         "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
@@ -1784,9 +1784,9 @@
         "clinicalSignificance": "In laminitis (\"founder\"), laminar corium failure allows pull of the DDFT on the semilunar line to rotate the distal phalanx ventrally toward the sole.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Ungual/coffin phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"
           },
@@ -1827,7 +1827,7 @@
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Ungual/coffin phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 28–34, 75–85"

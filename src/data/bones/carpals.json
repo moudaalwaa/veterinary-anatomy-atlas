@@ -1012,9 +1012,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -2937,9 +2937,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -4862,9 +4862,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -6787,9 +6787,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -8712,9 +8712,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -10637,9 +10637,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -12562,9 +12562,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },
@@ -14487,9 +14487,9 @@
           "clinicalSignificance": "Part of composite three-sac carpal joint.",
           "speciesVariations": {
             "equine": {
-              "present": true,
-              "description": "Usually 7 carpal bones in 2 rows — Proximal: radial, intermediate, ulnar, accessory; Distal: 2nd, 3rd, 4th (1st inconstant/pea-shaped).",
-              "morphology": "7 carpals",
+              "present": false,
+              "description": "Usually absent — the 1st carpal is inconstant and pea-shaped when present. The horse usually has 7 carpal bones; distal row: 2nd, 3rd, 4th.",
+              "morphology": "Inconstant (pea-shaped when present)",
               "development": "normal",
               "notes": "Assiut Textbook pp. 17–26"
             },

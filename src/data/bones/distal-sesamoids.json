@@ -1236,7 +1236,7 @@
     "region": "digits",
     "classification": "sesamoid",
     "description": {
-      "generalShape": "ABSENT as an ossified bone in Camel (Camelid) (Assiut Textbook p. 32 explicitly notes: in Camel the distal sesamoid bone is absent; in Dog replaced by fibrocartilage).",
+      "generalShape": "ABSENT as an ossified bone in Camel (Camelid) (Assiut Textbook p. 32: in Camel the distal sesamoid bone is absent).",
       "orientation": "Palmar aspect of coffin (distal interphalangeal) joint, cushioned palmarly by the podotrochlear (navicular) bursa.",
       "proximalEnd": "Proximal border receiving collateral sesamoidean (navicular suspensory) ligaments.",
       "distalEnd": "Distal border giving attachment to the distal sesamoid impar ligament inserting on distal phalanx.",
@@ -1407,7 +1407,7 @@
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "ABSENT as an ossified bone in Camel (Camelid) (Assiut Textbook p. 32 explicitly notes: in Camel the distal sesamoid bone is absent; in Dog replaced by fibrocartilage)."
+        "ABSENT as an ossified bone in Camel (Camelid) (Assiut Textbook p. 32: in Camel the distal sesamoid bone is absent)."
       ],
       "firstLandmarks": [
         "Flexor Surface & Impar Border"
@@ -1481,7 +1481,7 @@
     "region": "digits",
     "classification": "sesamoid",
     "description": {
-      "generalShape": "ABSENT as an ossified bone in Dog (Canine) (Assiut Textbook p. 32 explicitly notes: in Camel the distal sesamoid bone is absent; in Dog replaced by fibrocartilage).",
+      "generalShape": "Absent as a separate ossified bone in the dog; carnivores have dorsal sesamoid bones in the proximal and middle phalangeal joints — the proximal ones usually cartilaginous and the distal ones always so (Assiut Textbook p. 32).",
       "orientation": "Palmar aspect of coffin (distal interphalangeal) joint, cushioned palmarly by the podotrochlear (navicular) bursa.",
       "proximalEnd": "Proximal border receiving collateral sesamoidean (navicular suspensory) ligaments.",
       "distalEnd": "Distal border giving attachment to the distal sesamoid impar ligament inserting on distal phalanx.",
@@ -1652,7 +1652,7 @@
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "ABSENT as an ossified bone in Dog (Canine) (Assiut Textbook p. 32 explicitly notes: in Camel the distal sesamoid bone is absent; in Dog replaced by fibrocartilage)."
+        "Absent as a separate ossified bone in the dog; carnivores have dorsal sesamoid bones in the proximal and middle phalangeal joints — the proximal ones usually cartilaginous and the distal ones always so (Assiut Textbook p. 32)."
       ],
       "firstLandmarks": [
         "Flexor Surface & Impar Border"

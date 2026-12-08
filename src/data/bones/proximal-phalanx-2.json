@@ -11,7 +11,7 @@
     "region": "digits",
     "classification": "long",
     "description": {
-      "generalShape": "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
+      "generalShape": "Absent in the horse — the horse has only one digit (the 3rd). Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular cavities separated by a sagittal groove (medial cavity slightly larger in horse) with palmar/abaxial tuberosities.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow sagittal groove (pastern joint) with collateral depressions and tubercles.",
@@ -52,9 +52,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -87,15 +87,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -296,9 +296,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -331,15 +331,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -540,9 +540,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -575,15 +575,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -784,9 +784,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -819,15 +819,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -1028,9 +1028,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -1063,15 +1063,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -1231,7 +1231,7 @@
     "region": "digits",
     "classification": "long",
     "description": {
-      "generalShape": "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.)",
+      "generalShape": "Absent in the camel — the camel has only digits III and IV. Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular cavities separated by a sagittal groove (medial cavity slightly larger in horse) with palmar/abaxial tuberosities.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow sagittal groove (pastern joint) with collateral depressions and tubercles.",
@@ -1272,9 +1272,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -1307,15 +1307,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -1475,7 +1475,7 @@
     "region": "digits",
     "classification": "long",
     "description": {
-      "generalShape": "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)",
+      "generalShape": "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)",
       "orientation": "Directed distally and dorsally along the digital axis.",
       "proximalEnd": "Base presenting 2 articular cavities separated by a sagittal groove (medial cavity slightly larger in horse) with palmar/abaxial tuberosities.",
       "distalEnd": "Head presenting 2 condyles separated by a shallow sagittal groove (pastern joint) with collateral depressions and tubercles.",
@@ -1516,9 +1516,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -1551,15 +1551,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
@@ -1645,13 +1645,13 @@
     },
     "identificationGuide": {
       "recognizableFeatures": [
-        "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.)"
+        "Long bone directed distally and dorsally, wider proximally than distally. Dorsal surface is convex and smooth; palmar surface bears a rough triangular area (trigone) for insertion of the middle (oblique) and cruciate sesamoidean ligaments; medial and lateral borders bear central tubercles. (5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).)"
       ],
       "firstLandmarks": [
         "Palmar Triangular Rough Area (Trigone)"
       ],
       "distinguishingFeatures": [
-        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones."
+        "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so)."
       ],
       "practicalExamTips": [
         "Compare count, fusion state, and articular facets against species formula (Assiut Textbook pp. 17–34)."
@@ -1760,9 +1760,9 @@
         "clinicalSignificance": "Anchors the distal stay apparatus across the fetlock joint.",
         "speciesVariations": {
           "equine": {
-            "present": true,
+            "present": false,
             "description": "Single functional digit (3rd digit) consisting of proximal, middle, and hoof-enclosed distal phalanx plus 2 pyramidal proximal sesamoids and 1 shuttle-shaped distal sesamoid (navicular bone).",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
@@ -1795,15 +1795,15 @@
             "notes": "Assiut Textbook pp. 26–34"
           },
           "camelid": {
-            "present": true,
+            "present": false,
             "description": "Two digits (3rd & 4th), each with 3 phalanges and 2 proximal sesamoids; DISTAL SESAMOID (NAVICULAR) BONE IS ABSENT.",
-            "morphology": "Waisted phalanx",
+            "morphology": "Absent",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
           },
           "canine": {
             "present": true,
-            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids (single on 1st) plus cartilaginous dorsal sesamoid bones.",
+            "description": "5 digits (3rd and 4th longest; 1st has only 2 phalanges — middle phalanx absent — and never reaches the ground); paired palmar proximal sesamoids in all digits except the first, plus dorsal sesamoid bones in the proximal and middle phalangeal joints (the proximal ones usually cartilaginous, the distal ones always so).",
             "morphology": "Waisted phalanx",
             "development": "normal",
             "notes": "Assiut Textbook pp. 26–34"
