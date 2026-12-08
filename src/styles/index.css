@@ -529,8 +529,11 @@ code {
 /* Viewer Controls */
 .viewer-controls {
   /* In-flow bar at the bottom of the viewer, always reachable (the old
-     absolute pill sat below the fold at 1920x1000). */
-  position: static;
+     absolute pill sat below the fold at 1920x1000). position: relative so
+     the tour / saved-views popovers anchor to THIS bar: with the bar
+     static they anchored to .viewer-area and rendered above the viewport,
+     clipped by its overflow: hidden. */
+  position: relative;
   transform: none;
   display: flex;
   align-items: center;
@@ -1749,6 +1752,10 @@ code {
   left: 0;
   min-width: 280px;
   max-width: 360px;
+  /* A long saved-views list must scroll inside the viewport, not push
+     the popover off the top of the screen. */
+  max-height: min(50vh, 420px);
+  overflow-y: auto;
   background: var(--color-bg-viewer-controls);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.15);
