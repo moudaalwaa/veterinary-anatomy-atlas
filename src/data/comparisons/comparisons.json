@@ -151,31 +151,31 @@
             "notes": ""
           },
           "bovine": {
-            "value": "Elongated / spine bent caudally",
+            "value": "Not described in the book; spine directed slightly caudally in middle third",
             "present": true,
             "development": "normal",
-            "morphology": "Elongated / spine bent caudally",
+            "morphology": "Not described in the book; spine directed slightly caudally in middle third",
             "notes": "Middle third directed slightly caudally"
           },
           "buffalo": {
-            "value": "Robust / spine bent caudally",
+            "value": "Not described in the book; spine directed slightly caudally in middle third",
             "present": true,
             "development": "normal",
-            "morphology": "Robust / spine bent caudally",
+            "morphology": "Not described in the book; spine directed slightly caudally in middle third",
             "notes": ""
           },
           "ovine": {
-            "value": "Slight / spine bent caudally",
+            "value": "Not described in the book; spine directed slightly caudally in middle third",
             "present": true,
             "development": "normal",
-            "morphology": "Slight / spine bent caudally",
+            "morphology": "Not described in the book; spine directed slightly caudally in middle third",
             "notes": ""
           },
           "caprine": {
-            "value": "Faint / STRAIGHT spine",
+            "value": "Not described in the book; spine straight (not bent caudally in middle third)",
             "present": true,
             "development": "normal",
-            "morphology": "Faint / STRAIGHT spine",
+            "morphology": "Not described in the book; spine straight (not bent caudally in middle third)",
             "notes": "Goat exception: spine is NOT directed caudally in middle third!"
           },
           "camelid": {
@@ -1470,10 +1470,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -3611,10 +3611,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -3752,10 +3752,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -3893,10 +3893,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4034,10 +4034,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4175,10 +4175,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4316,10 +4316,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4457,10 +4457,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4598,10 +4598,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4739,10 +4739,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -4880,10 +4880,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -5021,10 +5021,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -5162,10 +5162,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
@@ -5303,10 +5303,10 @@
             "notes": ""
           },
           "canine": {
-            "value": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "value": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "present": true,
             "development": "normal",
-            "morphology": "9 palmar proximal + dorsal sesamoids; no ossified distal",
+            "morphology": "Paired proximal sesamoids in digits II–V (not paired in digit I) + dorsal sesamoids in proximal & middle phalangeal joints; no ossified distal",
             "notes": ""
           },
           "porcine": {
