@@ -1571,3 +1571,210 @@ code {
     height: 60vh;
   }
 }
+/* --- Anatomy-app rebuild: action bar, dissect tools, tour + quiz overlays --- */
+
+/* Selected-structure action bar (top of the detail panel) */
+.structure-action-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border-light);
+  background: var(--color-bg-secondary);
+  flex-wrap: wrap;
+}
+
+.action-bar-name {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-right: var(--space-2);
+  max-width: 140px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.action-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-primary);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.action-bar-btn:hover {
+  color: var(--color-text-primary);
+  border-color: var(--color-accent-primary);
+}
+
+.action-bar-btn.active {
+  background: var(--color-accent-primary-light);
+  color: var(--color-accent-primary);
+  border-color: var(--color-accent-primary);
+}
+
+/* Dissect tools + explode slider inside the layer panel */
+.layer-control-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: var(--space-1) 0;
+}
+
+.dissect-tools {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.tool-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-on-dark);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tool-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tool-btn.active {
+  background: var(--color-accent-primary);
+  border-color: var(--color-accent-primary);
+  color: #fff;
+}
+
+.explode-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2);
+}
+
+.explode-slider {
+  flex: 1;
+  accent-color: var(--color-accent-primary);
+  cursor: pointer;
+}
+
+.explode-value {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-on-dark);
+  min-width: 32px;
+  text-align: right;
+}
+
+/* "Find it" quiz banner above the viewer */
+.quiz3d-banner {
+  position: absolute;
+  top: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--color-bg-viewer-controls);
+  backdrop-filter: blur(8px);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--color-text-on-dark);
+  font-size: var(--font-size-sm);
+  z-index: var(--z-sticky);
+  white-space: nowrap;
+}
+
+/* Guided tour bar at the bottom of the viewer */
+.tour-bar {
+  position: absolute;
+  bottom: 76px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(560px, calc(100% - 32px));
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-bg-viewer-controls);
+  backdrop-filter: blur(8px);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--color-text-on-dark);
+  font-size: var(--font-size-sm);
+  z-index: var(--z-sticky);
+}
+
+/* Popovers above the viewer controls (tours + saved views) */
+.viewer-popover {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  min-width: 280px;
+  max-width: 360px;
+  background: var(--color-bg-viewer-controls);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  z-index: var(--z-sticky);
+}
+
+.popover-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-on-dark);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.popover-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.popover-item span {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.popover-item-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.popover-item-row .popover-item {
+  flex: 1;
+}
+
+.popover-empty {
+  padding: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
