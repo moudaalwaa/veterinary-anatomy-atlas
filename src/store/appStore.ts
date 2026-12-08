@@ -211,6 +211,10 @@ export const useAppStore = create<AppStore>()(
               // region so bones appear immediately. A region already chosen
               // is kept, so switching species compares the same region.
               selectedRegion: region,
+              // Reframe to the new content: the camera used to stay on the
+              // whole-limb framing while only one region renders, so a
+              // picked species showed up ~200 px tall.
+              cameraCommand: { kind: 'home', nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
             },
             breadcrumbs: breadcrumbsFor(species, region),
           }
@@ -218,7 +222,13 @@ export const useAppStore = create<AppStore>()(
 
       setSelectedRegion: (region) =>
         set((state) => ({
-          viewer: { ...state.viewer, selectedRegion: region },
+          viewer: {
+            ...state.viewer,
+            selectedRegion: region,
+            // Same reframe as species select: each region has its own
+            // extent, and the old camera never moved when the region did.
+            cameraCommand: { kind: 'home', nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+          },
           breadcrumbs: breadcrumbsFor(state.viewer.selectedSpecies, region),
         })),
 
