@@ -487,6 +487,31 @@ code {
   position: relative;
   background: var(--viewer-bg);
   overflow: hidden;
+  /* Flex column so the quiz/tour strip sits above the canvas and the
+     control bar sits below it, in normal flow — nothing below the fold. */
+  display: flex;
+  flex-direction: column;
+}
+
+/* In-flow strip above the canvas for the quiz banner / tour bar. The old
+   absolute overlays never rendered live, and the overlay controls sat
+   below the fold. */
+.viewer-top-strip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px 0;
+  background: var(--viewer-bg);
+}
+
+/* The canvas takes whatever vertical space is left; LayerControls and the
+   empty state are positioned against this wrapper, not the whole area. */
+.viewer-canvas-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
 }
 
 .viewer-container {
@@ -503,18 +528,21 @@ code {
 
 /* Viewer Controls */
 .viewer-controls {
-  position: absolute;
-  bottom: var(--space-4);
-  left: 50%;
-  transform: translateX(-50%);
+  /* In-flow bar at the bottom of the viewer, always reachable (the old
+     absolute pill sat below the fold at 1920x1000). */
+  position: static;
+  transform: none;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-2);
   background: var(--color-bg-viewer-controls);
   backdrop-filter: blur(8px);
   padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius-xl);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
   z-index: var(--z-sticky);
 }
 
@@ -1682,10 +1710,7 @@ code {
 
 /* "Find it" quiz banner above the viewer */
 .quiz3d-banner {
-  position: absolute;
-  top: var(--space-4);
-  left: 50%;
-  transform: translateX(-50%);
+  /* In-flow pill inside .viewer-top-strip (absolute overlays never rendered). */
   display: flex;
   align-items: center;
   gap: var(--space-3);
@@ -1702,10 +1727,7 @@ code {
 
 /* Guided tour bar at the bottom of the viewer */
 .tour-bar {
-  position: absolute;
-  bottom: 76px;
-  left: 50%;
-  transform: translateX(-50%);
+  /* In-flow pill inside .viewer-top-strip (absolute overlays never rendered). */
   width: min(560px, calc(100% - 32px));
   display: flex;
   align-items: center;
