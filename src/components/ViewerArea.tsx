@@ -47,6 +47,52 @@ const HOME_VIEW = {
   fov: 40,
 }
 
+// Frame the content actually rendered in the viewer: the bounding box of
+// the meshes + label leader lines in the thoracic-limb group. A fixed
+// whole-limb framing is wrong here — ThoracicLimbModel renders only the
+// SELECTED REGION, so the old home view (tuned for the 8.7-unit whole
+// limb) left a single region ~200 px tall. Meshes alone would cut the
+// label pills off at the top (they sit ~2.5 units above their structure),
+// so the leader lines are included; Html labels are DOM and can't inflate
+// the box, and the ground disc / grid are outside the group. Keeps the
+// current viewing direction, so a lateral view stays lateral after Reset.
+function fitContent(
+  camera: THREE.Camera,
+  controls: OrbitControlsLike | null,
+  scene: THREE.Scene,
+  size: { width: number; height: number },
+): { position: THREE.Vector3; target: THREE.Vector3; fov: number } | null {
+  const group = scene.getObjectByName('thoracic-limb')
+  if (!group) return null
+  scene.updateMatrixWorld(true)
+  const box = new THREE.Box3()
+  group.traverse((obj) => {
+    if ((obj as THREE.Mesh).isMesh || (obj as THREE.Line).isLine) box.expandByObject(obj)
+  })
+  if (box.isEmpty()) return null
+  const centre = box.getCenter(new THREE.Vector3())
+  const dims = box.getSize(new THREE.Vector3())
+  const fov = 40
+  const aspect = size.width / Math.max(1, size.height)
+  // Fit the larger of height / width-for-aspect, with the content filling
+  // ~85% of the viewport (the rest is margin for the label pills, which
+  // sit just above the leader-line tops).
+  const fitH = dims.y / 2 / 0.85
+  // Width is the larger horizontal extent: a lateral view's on-screen
+  // width is the Z depth, a cranial view's is X.
+  const fitW = Math.max(dims.x, dims.z) / 2 / (0.85 * aspect)
+  const dist = THREE.MathUtils.clamp(
+    Math.max(fitH, fitW) / Math.tan(THREE.MathUtils.degToRad(fov / 2)),
+    3,
+    30,
+  )
+  const anchor = controls ? controls.target.clone() : centre
+  const dir = camera.position.clone().sub(anchor)
+  if (dir.lengthSq() < 0.01) dir.set(0, 0, 1)
+  dir.normalize()
+  return { position: centre.clone().add(dir.multiplyScalar(dist)), target: centre, fov }
+}
+
 // Maps the joint-sphere ids used in the 3D view to the ids of the
 // corresponding system items in systems.ts (Assiut textbook content).
 // radioulnar-proximal / radioulnar-distal have no systems.ts entry, so
@@ -421,7 +467,7 @@ function TubeMesh({
           />
           <Html
             position={labelPos}
-            occlude="blending"
+            zIndexRange={[100, 0]}
             style={{
               fontSize: '11px',
               fontWeight: 600,
@@ -660,7 +706,7 @@ function JointMesh({
           />
           <Html
             position={[0, 0.9, 0]}
-            occlude="blending"
+            zIndexRange={[100, 0]}
             style={{
               fontSize: '11px',
               fontWeight: 600,
@@ -799,7 +845,7 @@ function StructureMesh({
           />
           <Html
             position={[0, 2.5, 0]}
-            occlude="blending"
+            zIndexRange={[100, 0]}
             style={{
               fontSize: '11px',
               fontWeight: 600,
@@ -1061,7 +1107,7 @@ function RealModelScene({
           />
           <Html
             position={[0, 2.5, 0]}
-            occlude="blending"
+            zIndexRange={[100, 0]}
             style={{
               fontSize: '11px',
               fontWeight: 600,
@@ -1569,6 +1615,8 @@ type OrbitControlsLike = {
 function CameraController() {
   const camera = useThree((s) => s.camera)
   const controls = useThree((s) => s.controls) as unknown as OrbitControlsLike | null
+  const scene = useThree((s) => s.scene)
+  const size = useThree((s) => s.size)
   const cameraCommand = useAppStore((s) => s.viewer.cameraCommand)
   const tweenRef = useRef<{
     fromPos: THREE.Vector3
@@ -1629,8 +1677,16 @@ function CameraController() {
         return
       }
     }
-    // 'home' goes to the whole-limb view, not a region preset.
+    // 'home' fits the camera to the content actually rendered right now
+    // (the selected region only — the old fixed whole-limb framing left a
+    // single region ~200 px tall, and Reset just repeated it). Falls back
+    // to the fixed whole-limb view when nothing is rendered yet.
     if (cameraCommand.kind === 'home') {
+      const fit = fitContent(camera, controls, scene, size)
+      if (fit) {
+        startTween(fit.position, fit.target, fit.fov)
+        return
+      }
       startTween(
         new THREE.Vector3(...HOME_VIEW.position),
         new THREE.Vector3(...HOME_VIEW.target),
@@ -1647,7 +1703,7 @@ function CameraController() {
     if (cfg) {
       startTween(new THREE.Vector3(...cfg.position), new THREE.Vector3(...cfg.target), cfg.fov)
     }
-  }, [cameraCommand, camera, controls])
+  }, [cameraCommand, camera, controls, scene, size])
 
   useFrame(() => {
     // Self-healing camera: if a bad command ever leaves the camera with a
@@ -1839,7 +1895,7 @@ export function ViewerArea() {
       )}
       <div className="viewer-canvas-wrap">
       <Canvas
-        camera={{ position: [0, -1, 16], fov: 40 }}
+        camera={{ position: [0, 1.2, 9], fov: 40 }}
         gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true }}
         shadows={true}
         performance={{ min: 0.5, max: 2 }}
@@ -1908,7 +1964,7 @@ export function ViewerArea() {
           enableRotate={true}
           minDistance={2}
           maxDistance={30}
-          target={[0, -1, 0]}
+          target={[0, 1.2, 0]}
         />
       </Canvas>
 
