@@ -1,6 +1,6 @@
-import React, { useRef, useEffect, useState } from 'react'
+import React, { useRef, useEffect, useState, Suspense } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
-import { OrbitControls, Html, ContactShadows } from '@react-three/drei'
+import { OrbitControls, Html, ContactShadows, Environment, Line } from '@react-three/drei'
 import * as THREE from 'three'
 import { useAppStore } from '../store/appStore'
 import { AnatomicalView, LayerType, SpeciesCategory } from '../types/anatomy'
@@ -9,6 +9,7 @@ import { LayerControls } from './LayerControls'
 import { LoadingOverlay } from './LoadingOverlay'
 import { getRealModelAsset } from '../data/realModels'
 import { useAnatomicalModel } from '../utils/modelLoader'
+import { TOURS } from '../data/tours'
 
 // Predefined camera positions for anatomical views
 // Distances are set so the tallest structure (scapula, top ≈ y 3.2) fits:
@@ -50,6 +51,85 @@ const JOINT_SYSTEM_MAP: Record<string, string> = {
   fetlock: 'fetlock-joint',
   pastern: 'pastern-joint',
   coffin: 'coffin-joint',
+}
+
+// --- Error boundary: the Environment preset fetches an HDR from a CDN at
+// runtime. If that fetch fails (offline / blocked), the whole canvas must
+// not die — fall back to plain lights.
+class EnvErrorBoundary extends React.Component<
+  { children: React.ReactNode },
+  { failed: boolean }
+> {
+  constructor(props: { children: React.ReactNode }) {
+    super(props)
+    this.state = { failed: false }
+  }
+  static getDerivedStateFromError() {
+    return { failed: true }
+  }
+  componentDidCatch() {
+    // Environment failed to load — plain lighting stays in place.
+  }
+  render() {
+    return this.state.failed ? null : this.props.children
+  }
+}
+
+// World-space info for a structure id, from the same position tables the
+// meshes use. The camera fly-to and the 3D quiz both resolve through here.
+export function getStructureWorldInfo(
+  species: SpeciesCategory,
+  region: string,
+  structureId: string,
+): { position: [number, number, number]; size: number } | null {
+  for (const b of getBoneStructures(species, region)) {
+    if (b.id === structureId) {
+      const longest = b.id === 'scapula' ? 2.6 : b.id.includes('carpal') || b.id.includes('sesamoid') ? 1.0 : 3.0
+      const scale = Math.max(...(b.scale as number[]))
+      return { position: b.position as [number, number, number], size: longest * scale }
+    }
+  }
+  for (const m of getMuscleStructures(species, region)) {
+    if (m.id === structureId) {
+      const scale = Math.max(...(m.scale as number[]))
+      return { position: m.position as [number, number, number], size: 2.3 * scale }
+    }
+  }
+  for (const j of getJointStructures(species, region)) {
+    if (j.id === structureId) {
+      return { position: j.position as [number, number, number], size: 1.0 }
+    }
+  }
+  const mid = (pts: [number, number, number][]): [number, number, number] =>
+    pts[Math.floor(pts.length / 2)]
+  for (const t of getTendonStructures(species, region)) {
+    if (t.id === structureId) return { position: mid(t.points), size: 0.6 }
+  }
+  for (const v of getVesselStructures(species, region)) {
+    if (v.id === structureId) return { position: mid(v.points), size: 0.6 }
+  }
+  return null
+}
+
+// Structures a quiz can ask about in this region (bones + muscles only).
+export function getQuizStructures(
+  species: SpeciesCategory,
+  region: string,
+): { id: string; type: 'bone' | 'muscle'; label: string }[] {
+  return [
+    ...getBoneStructures(species, region).map((b) => ({ id: b.id, type: 'bone' as const, label: b.label })),
+    ...getMuscleStructures(species, region).map((m) => ({ id: m.id, type: 'muscle' as const, label: m.label })),
+  ]
+}
+
+// Explode view: push a structure radially away from the limb's central
+// column (the Y axis through x=0, z=0) by up to ~1.6 units at factor 1.
+function explodeOffset(position: [number, number, number], factor: number): [number, number, number] {
+  if (!factor) return [0, 0, 0]
+  const len = Math.hypot(position[0], position[2])
+  if (len < 0.01) return [0, 0, 0]
+  const k = (factor * 1.6) / len
+  return [position[0] * k, 0, position[2] * k]
 }
 
 // --- Procedural anatomical geometry -------------------------------------
@@ -277,7 +357,8 @@ function TubeMesh({
       transparent: opacity < 1,
       opacity,
       metalness: 0.1,
-      roughness: 0.55,
+      // Vessels / tendons are smooth and slightly glossy (anatomy-app look).
+      roughness: 0.35,
       emissive: isActive ? new THREE.Color(structure.color) : new THREE.Color(0),
       emissiveIntensity: isActive ? 0.35 : 0,
     })
@@ -304,21 +385,32 @@ function TubeMesh({
     >
       <mesh geometry={geometry} material={material} castShadow receiveShadow />
       {labelsVisible && (
-        <Html
-          position={labelPos}
-          style={{
-            fontSize: '11px',
-            fontWeight: 600,
-            color: '#fff',
-            background: 'rgba(0,0,0,0.6)',
-            padding: '1px 6px',
-            borderRadius: '4px',
-            pointerEvents: 'none',
-            whiteSpace: 'nowrap',
-          }}
-        >
-          {structure.label}
-        </Html>
+        <>
+          {/* Leader line from the cord to its label pill. */}
+          <Line
+            points={[mid, labelPos]}
+            color="#ffffff"
+            lineWidth={1}
+            transparent
+            opacity={0.55}
+          />
+          <Html
+            position={labelPos}
+            occlude="blending"
+            style={{
+              fontSize: '11px',
+              fontWeight: 600,
+              color: '#fff',
+              background: 'rgba(0,0,0,0.6)',
+              padding: '1px 6px',
+              borderRadius: '4px',
+              pointerEvents: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {structure.label}
+          </Html>
+        </>
       )}
     </group>
   )
@@ -533,21 +625,31 @@ function JointMesh({
       {/* Ligament ring around the capsule equator */}
       <mesh geometry={ringGeometry} material={ligamentMaterial} rotation={[Math.PI / 2, 0, 0]} />
       {label && (
-        <Html
-          position={[0, 0.9, 0]}
-          style={{
-            fontSize: '11px',
-            fontWeight: 600,
-            color: '#fff',
-            background: 'rgba(0,0,0,0.6)',
-            padding: '1px 6px',
-            borderRadius: '4px',
-            pointerEvents: 'none',
-            whiteSpace: 'nowrap',
-          }}
-        >
-          {label}
-        </Html>
+        <>
+          <Line
+            points={[[0, 0.5, 0], [0, 0.85, 0]]}
+            color="#ffffff"
+            lineWidth={1}
+            transparent
+            opacity={0.55}
+          />
+          <Html
+            position={[0, 0.9, 0]}
+            occlude="blending"
+            style={{
+              fontSize: '11px',
+              fontWeight: 600,
+              color: '#fff',
+              background: 'rgba(0,0,0,0.6)',
+              padding: '1px 6px',
+              borderRadius: '4px',
+              pointerEvents: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {label}
+          </Html>
+        </>
       )}
     </group>
   )
@@ -595,10 +697,11 @@ function StructureMesh({
 
   useFrame((state) => {
     if (meshRef.current) {
-      // Subtle animation for selected structure
-      if (selected) {
-        meshRef.current.scale.setScalar(1 + Math.sin(state.clock.getElapsedTime() * 3) * 0.02)
-      }
+      // Subtle pulse for the selected structure — scales AROUND the base
+      // scale. (Previously setScalar(1) replaced the non-uniform base
+      // scale, so a selected long bone collapsed to a short fat spool.)
+      const k = selected ? 1 + Math.sin(state.clock.getElapsedTime() * 3) * 0.02 : 1
+      meshRef.current.scale.set(scale[0] * k, scale[1] * k, scale[2] * k)
     }
   })
 
@@ -610,18 +713,31 @@ function StructureMesh({
     [structureId, type],
   )
 
+  // Per-type materials (anatomy-app look): bone is smooth matte, muscle
+  // is a soft physical material with a sheen, landmarks stay flat green.
   const material = React.useMemo(() => {
-    const mat = new THREE.MeshStandardMaterial({
+    const common = {
       color: new THREE.Color(baseColor),
       transparent: opacity < 1,
       opacity,
       metalness: 0.1,
-      roughness: 0.7,
       emissive: isActive ? new THREE.Color(baseColor) : new THREE.Color(0),
       emissiveIntensity: isActive ? 0.3 : 0,
+    }
+    if (type === 'muscle') {
+      return new THREE.MeshPhysicalMaterial({
+        ...common,
+        roughness: 0.75,
+        sheen: 1,
+        sheenRoughness: 0.6,
+        sheenColor: new THREE.Color('#ff8a80'),
+      })
+    }
+    return new THREE.MeshStandardMaterial({
+      ...common,
+      roughness: type === 'bone' ? 0.55 : 0.5,
     })
-    return mat
-  }, [baseColor, opacity, isActive])
+  }, [baseColor, opacity, isActive, type])
 
   return (
     <group
@@ -646,21 +762,31 @@ function StructureMesh({
         />
       ))}
       {label && (
-        <Html
-          position={[0, 2.5, 0]}
-          style={{
-            fontSize: '11px',
-            fontWeight: 600,
-            color: '#fff',
-            background: 'rgba(0,0,0,0.6)',
-            padding: '1px 6px',
-            borderRadius: '4px',
-            pointerEvents: 'none',
-            whiteSpace: 'nowrap',
-          }}
-        >
-          {label}
-        </Html>
+        <>
+          <Line
+            points={[[0, 1.5, 0], [0, 2.45, 0]]}
+            color="#ffffff"
+            lineWidth={1}
+            transparent
+            opacity={0.55}
+          />
+          <Html
+            position={[0, 2.5, 0]}
+            occlude="blending"
+            style={{
+              fontSize: '11px',
+              fontWeight: 600,
+              color: '#fff',
+              background: 'rgba(0,0,0,0.6)',
+              padding: '1px 6px',
+              borderRadius: '4px',
+              pointerEvents: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {label}
+          </Html>
+        </>
       )}
     </group>
   )
@@ -840,6 +966,7 @@ function RealModelScene({
           mat.color = new THREE.Color(baseColor)
           mat.transparent = opacity < 1
           mat.opacity = opacity
+          mat.roughness = type === 'bone' ? 0.55 : type === 'muscle' ? 0.75 : 0.5
           mat.emissive = new THREE.Color(isActive ? baseColor : 0)
           mat.emissiveIntensity = isActive ? 0.3 : 0
         }
@@ -869,22 +996,86 @@ function RealModelScene({
         <primitive object={scene} />
       </group>
       {label && (
-        <Html
-          position={[0, 2.5, 0]}
-          style={{
-            fontSize: '11px',
-            fontWeight: 600,
-            color: '#fff',
-            background: 'rgba(0,0,0,0.6)',
-            padding: '1px 6px',
-            borderRadius: '4px',
-            pointerEvents: 'none',
-            whiteSpace: 'nowrap',
-          }}
-        >
-          {label}
-        </Html>
+        <>
+          <Line
+            points={[[0, 1.5, 0], [0, 2.45, 0]]}
+            color="#ffffff"
+            lineWidth={1}
+            transparent
+            opacity={0.55}
+          />
+          <Html
+            position={[0, 2.5, 0]}
+            occlude="blending"
+            style={{
+              fontSize: '11px',
+              fontWeight: 600,
+              color: '#fff',
+              background: 'rgba(0,0,0,0.6)',
+              padding: '1px 6px',
+              borderRadius: '4px',
+              pointerEvents: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {label}
+          </Html>
+        </>
       )}
+    </group>
+  )
+}
+
+// Muscle origin / insertion markers. The muscle JSONs carry origin and
+// insertion as text (no 3D coordinates), so the markers sit at the two
+// ends of each fusiform belly in world space: amber = origin (proximal
+// end), teal = insertion (distal end).
+function AttachmentMarkers({
+  muscles,
+  explodeFactor,
+  hiddenStructures,
+}: {
+  muscles: { id: string; position: number[]; rotation: number[]; scale: number[] }[]
+  explodeFactor: number
+  hiddenStructures: string[]
+}) {
+  const originGeo = React.useMemo(() => new THREE.SphereGeometry(0.09, 12, 12), [])
+  const insertionGeo = React.useMemo(() => new THREE.SphereGeometry(0.09, 12, 12), [])
+  const originMat = React.useMemo(
+    () => new THREE.MeshStandardMaterial({ color: '#f39c12', emissive: '#f39c12', emissiveIntensity: 0.4, roughness: 0.4 }),
+    [],
+  )
+  const insertionMat = React.useMemo(
+    () => new THREE.MeshStandardMaterial({ color: '#1abc9c', emissive: '#1abc9c', emissiveIntensity: 0.4, roughness: 0.4 }),
+    [],
+  )
+
+  const markers = React.useMemo(() => {
+    const out: { position: [number, number, number]; kind: 'origin' | 'insertion' }[] = []
+    for (const m of muscles) {
+      if (hiddenStructures.includes(m.id)) continue
+      const pos = new THREE.Vector3(m.position[0], m.position[1], m.position[2])
+      const e = new THREE.Euler(m.rotation[0], m.rotation[1], m.rotation[2])
+      const off = explodeOffset(m.position as [number, number, number], explodeFactor)
+      const offV = new THREE.Vector3(off[0], off[1], off[2])
+      for (const [kind, y] of [['origin', 1.15], ['insertion', -1.15]] as const) {
+        const v = new THREE.Vector3(0, y * m.scale[1], 0).applyEuler(e).add(pos).add(offV)
+        out.push({ position: [v.x, v.y, v.z], kind })
+      }
+    }
+    return out
+  }, [muscles, explodeFactor, hiddenStructures])
+
+  return (
+    <group name="attachments">
+      {markers.map((mk, i) => (
+        <mesh
+          key={i}
+          geometry={mk.kind === 'origin' ? originGeo : insertionGeo}
+          material={mk.kind === 'origin' ? originMat : insertionMat}
+          position={mk.position}
+        />
+      ))}
     </group>
   )
 }
@@ -897,8 +1088,14 @@ function ThoracicLimbModel({
   highlightedStructure = null,
   isolatedStructure,
   transparentStructures,
+  hiddenStructures,
   activeLayers,
   labelsVisible,
+  xrayMode,
+  explodeFactor,
+  dissectTool,
+  quiz3D,
+  showAttachments,
 }: {
   species: SpeciesCategory | null
   region: string | null
@@ -906,8 +1103,14 @@ function ThoracicLimbModel({
   highlightedStructure?: string | null
   isolatedStructure: string | null
   transparentStructures: string[]
+  hiddenStructures: string[]
   activeLayers: LayerType[]
   labelsVisible: boolean
+  xrayMode: boolean
+  explodeFactor: number
+  dissectTool: 'select' | 'hide' | 'fade'
+  quiz3D: { mode: 'find' | 'identify' | null; targetId: string | null }
+  showAttachments: boolean
 }) {
   if (!species || !region) return null
 
@@ -919,6 +1122,54 @@ function ThoracicLimbModel({
   const tendonStructures = React.useMemo(() => getTendonStructures(species, region), [species, region])
   const vesselStructures = React.useMemo(() => getVesselStructures(species, region), [species, region])
 
+  // X-ray mode: everything except the selected structure fades to 0.15
+  // (reuses the isolation dimming path). Without a selection it is a no-op.
+  const dimmed = (id: string) =>
+    (!!isolatedStructure && isolatedStructure !== id) ||
+    (!!xrayMode && !!selectedStructure && selectedStructure !== id)
+
+  // One click path for every structure in the scene. In "Find it" quiz
+  // mode a click is an answer, not a selection. In dissect mode a click
+  // hides / fades instead of selecting. Otherwise it selects as before.
+  const handleStructureClick = (id: string, type: 'bone' | 'muscle') => {
+    const store = useAppStore.getState()
+    if (quiz3D.mode === 'find') {
+      store.answerQuiz3D(id)
+      return
+    }
+    if (dissectTool === 'hide') {
+      store.toggleHiddenStructure(id)
+      return
+    }
+    if (dissectTool === 'fade') {
+      store.toggleTransparentStructure(id)
+      return
+    }
+    store.selectStructure(id, type)
+  }
+
+  const handleTubeClick = (id: string, fallback: () => void) => {
+    const store = useAppStore.getState()
+    if (quiz3D.mode === 'find') {
+      store.answerQuiz3D(id)
+      return
+    }
+    if (dissectTool === 'hide') {
+      store.toggleHiddenStructure(id)
+      return
+    }
+    if (dissectTool === 'fade') {
+      store.toggleTransparentStructure(id)
+      return
+    }
+    fallback()
+  }
+
+  const addExplode = (pos: number[]): [number, number, number] => {
+    const off = explodeOffset(pos as [number, number, number], explodeFactor)
+    return [pos[0] + off[0], pos[1] + off[1], pos[2] + off[2]]
+  }
+
   return (
     <group name="thoracic-limb">
       {/* Bones Layer — real scanned GLB when one exists for this
@@ -926,22 +1177,22 @@ function ThoracicLimbModel({
           procedural shape. RealModelMesh falls back automatically. */}
       {activeLayers.includes('bones') && (
         <group name="bones">
-          {boneStructures.map((bone) => (
+          {boneStructures.filter((b) => !hiddenStructures.includes(b.id)).map((bone) => (
             <RealModelMesh
               key={bone.id}
               species={species}
               structureId={bone.id}
               type="bone"
-              position={bone.position}
+              position={addExplode(bone.position)}
               rotation={bone.rotation}
               scale={bone.scale}
               color={bone.color}
               selected={selectedStructure === bone.id && !highlightedStructure}
               highlighted={highlightedStructure === bone.id}
               transparent={transparentStructures.includes(bone.id)}
-              isolated={!!isolatedStructure && isolatedStructure !== bone.id}
+              isolated={dimmed(bone.id)}
               label={labelsVisible ? bone.label : undefined}
-              onClick={() => useAppStore.getState().selectStructure(bone.id, 'bone')}
+              onClick={() => handleStructureClick(bone.id, 'bone')}
             />
           ))}
         </group>
@@ -950,46 +1201,56 @@ function ThoracicLimbModel({
       {/* Muscles Layer */}
       {activeLayers.includes('muscles') && (
         <group name="muscles">
-          {muscleStructures.map((muscle) => (
+          {muscleStructures.filter((m) => !hiddenStructures.includes(m.id)).map((muscle) => (
             <RealModelMesh
               key={muscle.id}
               species={species}
               structureId={muscle.id}
               type="muscle"
-              position={muscle.position}
+              position={addExplode(muscle.position)}
               rotation={muscle.rotation}
               scale={muscle.scale}
               color={muscle.color}
               selected={selectedStructure === muscle.id && !highlightedStructure}
               highlighted={highlightedStructure === muscle.id}
               transparent={transparentStructures.includes(muscle.id)}
-              isolated={!!isolatedStructure && isolatedStructure !== muscle.id}
+              isolated={dimmed(muscle.id)}
               label={labelsVisible ? muscle.label : undefined}
-              onClick={() => useAppStore.getState().selectStructure(muscle.id, 'muscle')}
+              onClick={() => handleStructureClick(muscle.id, 'muscle')}
             />
           ))}
+          {showAttachments && (
+            <AttachmentMarkers
+              muscles={muscleStructures}
+              explodeFactor={explodeFactor}
+              hiddenStructures={hiddenStructures}
+            />
+          )}
         </group>
       )}
 
       {/* Tendons Layer */}
       {activeLayers.includes('tendons') && (
         <group name="tendons">
-          {tendonStructures.map((tendon, i) => (
-            <TubeMesh
-              key={`${region}-${tendon.id}`}
-              structure={tendon}
-              index={i}
-              selected={selectedStructure === tendon.id && !highlightedStructure}
-              transparent={transparentStructures.includes(tendon.id)}
-              isolated={!!isolatedStructure && isolatedStructure !== tendon.id}
-              labelsVisible={labelsVisible}
-              onClick={() => {
-                // A tendon opens its parent muscle's detail panel.
-                if (tendon.muscleId) {
-                  useAppStore.getState().selectStructure(tendon.muscleId, 'muscle')
+          {tendonStructures.filter((t) => !hiddenStructures.includes(t.id)).map((tendon, i) => (
+            <group key={`${region}-${tendon.id}`} position={addExplode(tendon.points[Math.floor(tendon.points.length / 2)])}>
+              <TubeMesh
+                structure={tendon}
+                index={i}
+                selected={selectedStructure === tendon.id && !highlightedStructure}
+                transparent={transparentStructures.includes(tendon.id)}
+                isolated={dimmed(tendon.id)}
+                labelsVisible={labelsVisible}
+                onClick={() =>
+                  handleTubeClick(tendon.id, () => {
+                    // A tendon opens its parent muscle's detail panel.
+                    if (tendon.muscleId) {
+                      useAppStore.getState().selectStructure(tendon.muscleId, 'muscle')
+                    }
+                  })
                 }
-              }}
-            />
+              />
+            </group>
           ))}
         </group>
       )}
@@ -997,24 +1258,27 @@ function ThoracicLimbModel({
       {/* Nerves & Vessels Layer */}
       {activeLayers.includes('neurovascular') && (
         <group name="neurovascular">
-          {vesselStructures.map((vessel, i) => (
-            <TubeMesh
-              key={`${region}-${vessel.id}`}
-              structure={vessel}
-              // +10 so vessel labels use different stagger bands than the
-              // tendon labels (the two lists have separate indices).
-              index={i + 10}
-              selected={selectedStructure === vessel.id && !highlightedStructure}
-              transparent={transparentStructures.includes(vessel.id)}
-              isolated={!!isolatedStructure && isolatedStructure !== vessel.id}
-              labelsVisible={labelsVisible}
-              onClick={() => {
-                // Arteries/nerves open the matching textbook system item.
-                if (vessel.systemId) {
-                  useAppStore.getState().selectSystemItem(vessel.systemId)
+          {vesselStructures.filter((v) => !hiddenStructures.includes(v.id)).map((vessel, i) => (
+            <group key={`${region}-${vessel.id}`} position={addExplode(vessel.points[Math.floor(vessel.points.length / 2)])}>
+              <TubeMesh
+                structure={vessel}
+                // +10 so vessel labels use different stagger bands than the
+                // tendon labels (the two lists have separate indices).
+                index={i + 10}
+                selected={selectedStructure === vessel.id && !highlightedStructure}
+                transparent={transparentStructures.includes(vessel.id)}
+                isolated={dimmed(vessel.id)}
+                labelsVisible={labelsVisible}
+                onClick={() =>
+                  handleTubeClick(vessel.id, () => {
+                    // Arteries/nerves open the matching textbook system item.
+                    if (vessel.systemId) {
+                      useAppStore.getState().selectSystemItem(vessel.systemId)
+                    }
+                  })
                 }
-              }}
-            />
+              />
+            </group>
           ))}
         </group>
       )}
@@ -1023,24 +1287,26 @@ function ThoracicLimbModel({
           head + ligament ring, not marker dots. */}
       {activeLayers.includes('joints') && (
         <group name="joints">
-          {getJointStructures(species, region).map((joint) => (
+          {getJointStructures(species, region).filter((j) => !hiddenStructures.includes(j.id)).map((joint) => (
             <JointMesh
               key={joint.id}
-              position={joint.position}
+              position={addExplode(joint.position)}
               scale={getSpeciesScale(species)}
               selected={selectedStructure === joint.id && !highlightedStructure}
               transparent={transparentStructures.includes(joint.id)}
-              isolated={!!isolatedStructure && isolatedStructure !== joint.id}
+              isolated={dimmed(joint.id)}
               label={labelsVisible ? joint.label : undefined}
-              onClick={() => {
-                // Open the textbook joint detail (systems.ts) for this joint.
-                const systemId = JOINT_SYSTEM_MAP[joint.id]
-                if (systemId) {
-                  useAppStore.getState().selectSystemItem(systemId)
-                } else {
-                  useAppStore.getState().setSelectedLandmark(joint.id)
-                }
-              }}
+              onClick={() =>
+                handleTubeClick(joint.id, () => {
+                  // Open the textbook joint detail (systems.ts) for this joint.
+                  const systemId = JOINT_SYSTEM_MAP[joint.id]
+                  if (systemId) {
+                    useAppStore.getState().selectSystemItem(systemId)
+                  } else {
+                    useAppStore.getState().setSelectedLandmark(joint.id)
+                  }
+                })
+              }
             />
           ))}
         </group>
@@ -1207,31 +1473,141 @@ function getSpeciesScale(species: SpeciesCategory): number {
   return scales[species] || 1
 }
 
-// Camera Controller for smooth view transitions
-function CameraController({ currentView, region }: { currentView: AnatomicalView; region: string | null }) {
-  const { camera } = useThree()
-  // Use the requested view when the region supports it; otherwise fall back
-  // to the region's first view (previously the region's first view always
-  // won, so view presets did nothing while a region was selected).
-  const regionViews = region ? REGION_VIEWS[region] : undefined
-  const targetView = regionViews
-    ? (regionViews.includes(currentView) ? currentView : regionViews[0] || currentView)
-    : currentView
-  const viewConfig = ANATOMICAL_VIEWS[targetView]
+// Camera Controller — anatomy-app behaviour: every camera move is ONE
+// eased tween (view preset, fly-to a structure, or home). Between moves
+// the camera is fully free: OrbitControls owns it and this controller does
+// not touch it, so orbiting is never fought. Any user drag cancels a
+// running tween.
+type OrbitControlsLike = {
+  target: THREE.Vector3
+  update: () => void
+  addEventListener: (type: string, cb: () => void) => void
+  removeEventListener: (type: string, cb: () => void) => void
+}
+
+function CameraController() {
+  const camera = useThree((s) => s.camera)
+  const controls = useThree((s) => s.controls) as unknown as OrbitControlsLike | null
+  const cameraCommand = useAppStore((s) => s.viewer.cameraCommand)
+  const tweenRef = useRef<{
+    fromPos: THREE.Vector3
+    toPos: THREE.Vector3
+    fromTarget: THREE.Vector3
+    toTarget: THREE.Vector3
+    fromFov: number
+    toFov: number
+    start: number
+    dur: number
+  } | null>(null)
+  const lastNonceRef = useRef(0)
+
+  // A user drag cancels any running tween.
+  useEffect(() => {
+    if (!controls) return
+    const cancel = () => {
+      tweenRef.current = null
+    }
+    controls.addEventListener('start', cancel)
+    return () => controls.removeEventListener('start', cancel)
+  }, [controls])
+
+  // Start a tween when a new camera command arrives.
+  useEffect(() => {
+    if (!cameraCommand || cameraCommand.nonce === lastNonceRef.current) return
+    lastNonceRef.current = cameraCommand.nonce
+    const state = useAppStore.getState().viewer
+    const startTween = (toPos: THREE.Vector3, toTarget: THREE.Vector3, toFov: number) => {
+      tweenRef.current = {
+        fromPos: camera.position.clone(),
+        toPos,
+        fromTarget: controls ? controls.target.clone() : new THREE.Vector3(0, 0.3, 0),
+        toTarget,
+        fromFov: 'fov' in camera ? (camera as THREE.PerspectiveCamera).fov : 35,
+        toFov,
+        start: performance.now(),
+        dur: 900,
+      }
+    }
+    if (
+      cameraCommand.kind === 'focus' &&
+      cameraCommand.structureId &&
+      state.selectedSpecies &&
+      state.selectedRegion
+    ) {
+      const info = getStructureWorldInfo(state.selectedSpecies, state.selectedRegion, cameraCommand.structureId)
+      if (info) {
+        const target = new THREE.Vector3(info.position[0], info.position[1], info.position[2])
+        const anchor = controls ? controls.target.clone() : target
+        const dir = camera.position.clone().sub(anchor)
+        if (dir.lengthSq() < 0.01) dir.set(1, 0.25, 0.6)
+        dir.normalize()
+        const dist = THREE.MathUtils.clamp(info.size * 1.7, 2.4, 7)
+        startTween(target.clone().add(dir.multiplyScalar(dist)), target, 32)
+        return
+      }
+    }
+    // View preset / home: use the requested view when the region supports
+    // it, else the region's first view.
+    const regionViews = state.selectedRegion ? REGION_VIEWS[state.selectedRegion] : undefined
+    const want = cameraCommand.kind === 'view' && cameraCommand.view ? cameraCommand.view : 'lateral'
+    const targetView = regionViews ? (regionViews.includes(want) ? want : regionViews[0] || want) : want
+    const cfg = ANATOMICAL_VIEWS[targetView]
+    if (cfg) {
+      startTween(new THREE.Vector3(...cfg.position), new THREE.Vector3(...cfg.target), cfg.fov)
+    }
+  }, [cameraCommand, camera, controls])
 
   useFrame(() => {
-    if (!viewConfig) return
-
-    // Smooth camera transition
-    camera.position.lerp(new THREE.Vector3(...viewConfig.position), 0.05)
-    camera.lookAt(new THREE.Vector3(...viewConfig.target))
-
-    // Only set fov for PerspectiveCamera (OrthographicCamera doesn't have fov)
-    if ('fov' in camera) {
-      camera.fov = THREE.MathUtils.lerp(camera.fov, viewConfig.fov, 0.05)
-      camera.updateProjectionMatrix()
+    const tween = tweenRef.current
+    if (!tween) return
+    const t = Math.min(1, (performance.now() - tween.start) / tween.dur)
+    const e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
+    camera.position.lerpVectors(tween.fromPos, tween.toPos, e)
+    if (controls) {
+      controls.target.lerpVectors(tween.fromTarget, tween.toTarget, e)
+      controls.update()
+    } else {
+      camera.lookAt(tween.toTarget)
     }
+    if ('fov' in camera) {
+      const persp = camera as THREE.PerspectiveCamera
+      persp.fov = THREE.MathUtils.lerp(tween.fromFov, tween.toFov, e)
+      persp.updateProjectionMatrix()
+    }
+    if (t >= 1) tweenRef.current = null
   })
+
+  return null
+}
+
+// Applies guided-tour steps: each step sets species, region and view, then
+// flies to its structure and opens the detail panel.
+function TourApplier() {
+  const activeTour = useAppStore((s) => s.viewer.activeTour)
+  const tourStep = useAppStore((s) => s.viewer.tourStep)
+
+  useEffect(() => {
+    if (!activeTour) return
+    const tour = TOURS.find((t) => t.id === activeTour)
+    if (!tour) return
+    const step = tour.steps[tourStep]
+    if (!step) {
+      useAppStore.getState().exitTour()
+      return
+    }
+    const store = useAppStore.getState()
+    store.setSelectedSpecies(step.species)
+    store.setSelectedRegion(step.region)
+    store.setCurrentView(step.view)
+    if (step.structureId) {
+      if (step.structureType === 'joint') {
+        const systemId = JOINT_SYSTEM_MAP[step.structureId] ?? step.structureId
+        store.selectSystemItem(systemId)
+      } else {
+        store.selectStructure(step.structureId, step.structureType ?? 'bone')
+      }
+    }
+  }, [activeTour, tourStep])
 
   return null
 }
@@ -1240,9 +1616,15 @@ export function ViewerArea() {
   const {
     viewer,
     setCurrentView,
+    nextTourStep,
+    prevTourStep,
+    exitTour,
+    clearQuiz3D,
   } = useAppStore()
 
   const { activeLayers, labelsVisible } = viewer
+  const activeTour = viewer.activeTour ? TOURS.find((t) => t.id === viewer.activeTour) : undefined
+  const tourStep = activeTour?.steps[viewer.tourStep]
 
   const [mounted, setMounted] = useState(false)
 
@@ -1291,10 +1673,19 @@ export function ViewerArea() {
         <color attach="background" args={[0x0d0d1a]} />
         <fog attach="fog" args={[0x0d0d1a, 10, 50]} />
 
-        <ambientLight intensity={0.8} />
+        {/* Image-based lighting from a studio environment, with plain
+            lights as the fallback (the preset fetches an HDR from a CDN —
+            see EnvErrorBoundary). */}
+        <EnvErrorBoundary>
+          <Suspense fallback={null}>
+            <Environment preset="city" />
+          </Suspense>
+        </EnvErrorBoundary>
+        <ambientLight intensity={0.3} />
+        <hemisphereLight args={['#ffffff', '#1a1a2e', 0.4]} />
         <directionalLight
           position={[10, 15, 10]}
-          intensity={2}
+          intensity={1.5}
           castShadow
           shadow-mapSize-width={2048}
           shadow-mapSize-height={2048}
@@ -1305,9 +1696,13 @@ export function ViewerArea() {
           shadow-camera-top={15}
           shadow-camera-bottom={-15}
         />
-        <directionalLight position={[-5, 5, -5]} intensity={1} />
+        <directionalLight position={[-5, 5, -5]} intensity={0.8} />
 
-        {/* Ground plane with grid */}
+        {/* Ground disc + grid */}
+        <mesh position={[0, -6.05, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+          <circleGeometry args={[12, 48]} />
+          <meshStandardMaterial color="#141428" roughness={0.9} metalness={0} />
+        </mesh>
         <primitive object={new THREE.GridHelper(20, 1, 0x333344, 0x222233)} position={[0, -6, 0] as const} />
         <ContactShadows position={[0, -6, 0]} opacity={0.3} scale={20} blur={2} />
 
@@ -1317,12 +1712,20 @@ export function ViewerArea() {
           selectedStructure={viewer.selectedStructure}
           isolatedStructure={viewer.isolatedStructure}
           transparentStructures={viewer.transparentStructures}
+          hiddenStructures={viewer.hiddenStructures}
           activeLayers={activeLayers}
           labelsVisible={labelsVisible}
+          xrayMode={viewer.xrayMode}
+          explodeFactor={viewer.explodeFactor}
+          dissectTool={viewer.dissectTool}
+          quiz3D={viewer.quiz3D}
+          showAttachments={viewer.showAttachments}
         />
 
-        <CameraController currentView={viewer.currentView} region={viewer.selectedRegion} />
+        <CameraController />
+        <TourApplier />
         <OrbitControls
+          makeDefault
           enablePan={true}
           enableZoom={true}
           enableRotate={true}
@@ -1354,6 +1757,41 @@ export function ViewerArea() {
           <p className="empty-state-text">
             Pick a region in the sidebar (Shoulder, Brachium, Carpus…) to see its bones in 3D.
           </p>
+        </div>
+      )}
+
+      {/* "Find it" quiz banner: the target name and the last answer. */}
+      {viewer.quiz3D.mode === 'find' && (
+        <div className="quiz3d-banner" role="status">
+          <span>
+            Find it in 3D: <strong>{viewer.quiz3D.targetLabel}</strong> — click it in the viewer
+          </span>
+          {viewer.quiz3D.lastAnswer && (
+            <span style={{ color: viewer.quiz3D.lastAnswer.correct ? '#2ecc71' : '#e74c3c', fontWeight: 700 }}>
+              {viewer.quiz3D.lastAnswer.correct ? 'Correct!' : 'Not that one — try again'}
+            </span>
+          )}
+          <button className="btn btn-ghost btn-sm" onClick={clearQuiz3D}>Exit</button>
+        </div>
+      )}
+
+      {/* Guided tour bar: step note + Prev / Next / Exit. */}
+      {activeTour && tourStep && (
+        <div className="tour-bar" role="status">
+          <div style={{ flex: 1 }}>
+            <strong>{activeTour.title}</strong>
+            <span style={{ marginLeft: '8px', color: 'var(--color-text-muted)' }}>
+              Step {viewer.tourStep + 1} of {activeTour.steps.length}
+            </span>
+            <div style={{ marginTop: '4px' }}>{tourStep.note}</div>
+          </div>
+          <button className="btn btn-secondary btn-sm" onClick={prevTourStep} disabled={viewer.tourStep === 0}>
+            Previous
+          </button>
+          <button className="btn btn-primary btn-sm" onClick={nextTourStep}>
+            {viewer.tourStep === activeTour.steps.length - 1 ? 'Finish' : 'Next'}
+          </button>
+          <button className="btn btn-ghost btn-sm" onClick={exitTour}>Exit tour</button>
         </div>
       )}
 
