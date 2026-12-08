@@ -38,6 +38,15 @@ const REGION_VIEWS: Record<string, AnatomicalView[]> = {
   default: ['cranial', 'caudal', 'medial', 'lateral', 'dorsal', 'palmar', 'proximal', 'distal', 'threeQuarter'],
 }
 
+// Home view: the whole limb in frame. The limb spans y +3.2 (scapula top)
+// to y -5.5 (distal phalanx), centre ≈ y -1. At distance 16 with fov 40
+// the visible half-height is ~5.8, so the whole limb fits with margin.
+const HOME_VIEW = {
+  position: [0, -1, 16] as const,
+  target: [0, -1, 0] as const,
+  fov: 40,
+}
+
 // Maps the joint-sphere ids used in the 3D view to the ids of the
 // corresponding system items in systems.ts (Assiut textbook content).
 // radioulnar-proximal / radioulnar-distal have no systems.ts entry, so
@@ -107,6 +116,22 @@ export function getStructureWorldInfo(
   }
   for (const v of getVesselStructures(species, region)) {
     if (v.id === structureId) return { position: mid(v.points), size: 0.6 }
+  }
+  return null
+}
+
+// Region-independent lookup: find a structure in ANY region. Fly-to must
+// work even when the current region is not the structure's region (the
+// sidebar lists every region, so a click often targets another region).
+const ALL_REGIONS = ['shoulder', 'brachium', 'antebrachium', 'carpus', 'metacarpus', 'digits']
+
+function findStructureWorldInfo(
+  species: SpeciesCategory,
+  structureId: string,
+): { position: [number, number, number]; size: number; region: string } | null {
+  for (const region of ALL_REGIONS) {
+    const info = getStructureWorldInfo(species, region, structureId)
+    if (info) return { ...info, region }
   }
   return null
 }
@@ -689,6 +714,8 @@ function StructureMesh({
 }: StructureMeshProps) {
   const meshRef = useRef<THREE.Group>(null!)
   const [hovered, setHovered] = useState(false)
+  // In "Find it" quiz mode the label is the most obvious thing to click.
+  const findMode = useAppStore((s) => s.viewer.quiz3D.mode === 'find')
 
   // Determine material properties
   const isActive = selected || highlighted || hovered
@@ -780,11 +807,24 @@ function StructureMesh({
               background: 'rgba(0,0,0,0.6)',
               padding: '1px 6px',
               borderRadius: '4px',
-              pointerEvents: 'none',
+              // In "Find it" mode the label answers with this structure
+              // instead of letting the click fall through to whatever mesh
+              // sits behind it. Otherwise labels stay click-through so
+              // dragging the scene still works from anywhere.
+              pointerEvents: findMode ? 'auto' : 'none',
+              cursor: findMode ? 'pointer' : 'default',
               whiteSpace: 'nowrap',
             }}
           >
-            {label}
+            <span
+              onClick={(e) => {
+                if (!findMode) return
+                e.stopPropagation()
+                onClick()
+              }}
+            >
+              {label}
+            </span>
           </Html>
         </>
       )}
@@ -954,6 +994,21 @@ function RealModelScene({
     ? [1, 1, 1]
     : (scale as [number, number, number])
 
+  // A real long-bone scan must NOT get the procedural rotation. The
+  // procedural rotation ([PI/2, 0, 0]) lays the lathe's Y axis onto Z, but
+  // the axis alignment above already puts the scan's long axis on Z — so
+  // applying the procedural rotation as well swings the scan onto the Y
+  // axis: the humerus/radius/ulna rendered standing vertically, overlapping
+  // the neighbouring regions, instead of lying along Z in their slot (at
+  // default zoom a vertical scan reads as a smooth white cylinder). The
+  // scapula is not a long bone, so its rotation is untouched.
+  const effectiveRotation: [number, number, number] = isLongBone
+    ? [0, 0, 0]
+    : (rotation as [number, number, number])
+
+  // In "Find it" quiz mode the label is the most obvious thing to click.
+  const findMode = useAppStore((s) => s.viewer.quiz3D.mode === 'find')
+
   // Colour the scan like the procedural shape (bone / muscle colour, plus
   // the selection highlight and the transparent / isolated dimming). The
   // cached scene is rendered once per bone, so mutating its materials in
@@ -977,7 +1032,7 @@ function RealModelScene({
   return (
     <group
       position={position as [number, number, number]}
-      rotation={rotation as [number, number, number]}
+      rotation={effectiveRotation}
       scale={effectiveScale}
       onClick={(e) => {
         e.stopPropagation()
@@ -1014,11 +1069,24 @@ function RealModelScene({
               background: 'rgba(0,0,0,0.6)',
               padding: '1px 6px',
               borderRadius: '4px',
-              pointerEvents: 'none',
+              // In "Find it" mode the label answers with this structure
+              // instead of letting the click fall through to whatever mesh
+              // sits behind it. Otherwise labels stay click-through so
+              // dragging the scene still works from anywhere.
+              pointerEvents: findMode ? 'auto' : 'none',
+              cursor: findMode ? 'pointer' : 'default',
               whiteSpace: 'nowrap',
             }}
           >
-            {label}
+            <span
+              onClick={(e) => {
+                if (!findMode) return
+                e.stopPropagation()
+                onClick()
+              }}
+            >
+              {label}
+            </span>
           </Html>
         </>
       )}
@@ -1039,8 +1107,11 @@ function AttachmentMarkers({
   explodeFactor: number
   hiddenStructures: string[]
 }) {
-  const originGeo = React.useMemo(() => new THREE.SphereGeometry(0.09, 12, 12), [])
-  const insertionGeo = React.useMemo(() => new THREE.SphereGeometry(0.09, 12, 12), [])
+  // Unit spheres: each marker is scaled to its own muscle below, so a
+  // marker never dwarfs a small muscle (the old fixed 0.09 radius was ~90%
+  // of a small belly's width).
+  const originGeo = React.useMemo(() => new THREE.SphereGeometry(1, 12, 12), [])
+  const insertionGeo = React.useMemo(() => new THREE.SphereGeometry(1, 12, 12), [])
   const originMat = React.useMemo(
     () => new THREE.MeshStandardMaterial({ color: '#f39c12', emissive: '#f39c12', emissiveIntensity: 0.4, roughness: 0.4 }),
     [],
@@ -1051,16 +1122,19 @@ function AttachmentMarkers({
   )
 
   const markers = React.useMemo(() => {
-    const out: { position: [number, number, number]; kind: 'origin' | 'insertion' }[] = []
+    const out: { position: [number, number, number]; kind: 'origin' | 'insertion'; radius: number }[] = []
     for (const m of muscles) {
       if (hiddenStructures.includes(m.id)) continue
       const pos = new THREE.Vector3(m.position[0], m.position[1], m.position[2])
       const e = new THREE.Euler(m.rotation[0], m.rotation[1], m.rotation[2])
       const off = explodeOffset(m.position as [number, number, number], explodeFactor)
       const offV = new THREE.Vector3(off[0], off[1], off[2])
+      // ~30% of the belly radius (the fusiform belly is 0.4 * scale[0] at
+      // its widest), floored so the smallest muscles still get a dot.
+      const radius = Math.max(0.035, 0.3 * 0.4 * m.scale[0])
       for (const [kind, y] of [['origin', 1.15], ['insertion', -1.15]] as const) {
         const v = new THREE.Vector3(0, y * m.scale[1], 0).applyEuler(e).add(pos).add(offV)
-        out.push({ position: [v.x, v.y, v.z], kind })
+        out.push({ position: [v.x, v.y, v.z], kind, radius })
       }
     }
     return out
@@ -1074,6 +1148,7 @@ function AttachmentMarkers({
           geometry={mk.kind === 'origin' ? originGeo : insertionGeo}
           material={mk.kind === 'origin' ? originMat : insertionMat}
           position={mk.position}
+          scale={mk.radius}
         />
       ))}
     </group>
@@ -1148,10 +1223,12 @@ function ThoracicLimbModel({
     store.selectStructure(id, type)
   }
 
-  const handleTubeClick = (id: string, fallback: () => void) => {
+  // In "Find it" mode a click answers with answerId when given (a tendon
+  // is part of its muscle, so clicking it answers with the muscle).
+  const handleTubeClick = (id: string, fallback: () => void, answerId?: string) => {
     const store = useAppStore.getState()
     if (quiz3D.mode === 'find') {
-      store.answerQuiz3D(id)
+      store.answerQuiz3D(answerId ?? id)
       return
     }
     if (dissectTool === 'hide') {
@@ -1242,12 +1319,16 @@ function ThoracicLimbModel({
                 isolated={dimmed(tendon.id)}
                 labelsVisible={labelsVisible}
                 onClick={() =>
-                  handleTubeClick(tendon.id, () => {
-                    // A tendon opens its parent muscle's detail panel.
-                    if (tendon.muscleId) {
-                      useAppStore.getState().selectStructure(tendon.muscleId, 'muscle')
-                    }
-                  })
+                  handleTubeClick(
+                    tendon.id,
+                    () => {
+                      // A tendon opens its parent muscle's detail panel.
+                      if (tendon.muscleId) {
+                        useAppStore.getState().selectStructure(tendon.muscleId, 'muscle')
+                      }
+                    },
+                    tendon.muscleId,
+                  )
                 }
               />
             </group>
@@ -1528,23 +1609,34 @@ function CameraController() {
         dur: 900,
       }
     }
-    if (
-      cameraCommand.kind === 'focus' &&
-      cameraCommand.structureId &&
-      state.selectedSpecies &&
-      state.selectedRegion
-    ) {
-      const info = getStructureWorldInfo(state.selectedSpecies, state.selectedRegion, cameraCommand.structureId)
+    // For a 'focus' command, fly toward the requested structure — looked
+    // up in ANY region, not just the current one. The sidebar lists every
+    // region, so a click usually targets a structure from another region;
+    // the old lookup returned null and the camera silently fell through to
+    // the region view preset, so fly-to looked like it never happened.
+    if (cameraCommand.kind === 'focus' && cameraCommand.structureId && state.selectedSpecies) {
+      const info = findStructureWorldInfo(state.selectedSpecies, cameraCommand.structureId)
       if (info) {
         const target = new THREE.Vector3(info.position[0], info.position[1], info.position[2])
         const anchor = controls ? controls.target.clone() : target
         const dir = camera.position.clone().sub(anchor)
         if (dir.lengthSq() < 0.01) dir.set(1, 0.25, 0.6)
         dir.normalize()
-        const dist = THREE.MathUtils.clamp(info.size * 1.7, 2.4, 7)
-        startTween(target.clone().add(dir.multiplyScalar(dist)), target, 32)
+        // Frame the whole structure with margin. The old size*1.7 at fov 32
+        // filled the viewport with the bone (scapula/phalanx close-ups).
+        const dist = THREE.MathUtils.clamp(info.size * 2.6, 3.5, 9)
+        startTween(target.clone().add(dir.multiplyScalar(dist)), target, 35)
         return
       }
+    }
+    // 'home' goes to the whole-limb view, not a region preset.
+    if (cameraCommand.kind === 'home') {
+      startTween(
+        new THREE.Vector3(...HOME_VIEW.position),
+        new THREE.Vector3(...HOME_VIEW.target),
+        HOME_VIEW.fov,
+      )
+      return
     }
     // View preset / home: use the requested view when the region supports
     // it, else the region's first view.
@@ -1558,6 +1650,47 @@ function CameraController() {
   }, [cameraCommand, camera, controls])
 
   useFrame(() => {
+    // Self-healing camera: if a bad command ever leaves the camera with a
+    // non-finite position/target, or pointing far away from the limb, snap
+    // back to the home view instead of staying on a blank black viewer.
+    // (Reset/Fly To could not recover the blank viewer because they went
+    // through the same broken cross-region path; this guard repairs any bad
+    // state within one frame, whatever caused it.)
+    if (
+      !Number.isFinite(camera.position.x) ||
+      !Number.isFinite(camera.position.y) ||
+      !Number.isFinite(camera.position.z)
+    ) {
+      camera.position.set(...HOME_VIEW.position)
+      if (controls) {
+        controls.target.set(...HOME_VIEW.target)
+        controls.update()
+      }
+      tweenRef.current = null
+      return
+    }
+    if (controls) {
+      const t = controls.target
+      if (!Number.isFinite(t.x) || !Number.isFinite(t.y) || !Number.isFinite(t.z)) {
+        controls.target.set(...HOME_VIEW.target)
+        controls.update()
+        tweenRef.current = null
+        return
+      }
+      // The limb spans y +3.2..-5.5 and x/z within ~±4. A target far outside
+      // that means the camera is looking at empty space.
+      if (Math.abs(t.x) > 12 || t.y > 8 || t.y < -10 || Math.abs(t.z) > 12) {
+        tweenRef.current = null
+        camera.position.set(...HOME_VIEW.position)
+        controls.target.set(...HOME_VIEW.target)
+        if ('fov' in camera) {
+          ;(camera as THREE.PerspectiveCamera).fov = HOME_VIEW.fov
+          camera.updateProjectionMatrix()
+        }
+        controls.update()
+        return
+      }
+    }
     const tween = tweenRef.current
     if (!tween) return
     const t = Math.min(1, (performance.now() - tween.start) / tween.dur)
@@ -1596,7 +1729,10 @@ function TourApplier() {
       return
     }
     const store = useAppStore.getState()
-    store.setSelectedSpecies(step.species)
+    // A tour step does not own a species: follow the species the user
+    // already picked (default equine). Steps used to hardcode 'equine', so
+    // every tour step said "Horse" even with Dog selected.
+    store.setSelectedSpecies(step.species ?? store.viewer.selectedSpecies ?? 'equine')
     store.setSelectedRegion(step.region)
     store.setCurrentView(step.view)
     if (step.structureId) {
@@ -1659,10 +1795,51 @@ export function ViewerArea() {
     ? REGION_VIEWS[viewer.selectedRegion] || REGION_VIEWS.default
     : REGION_VIEWS.default
 
+  // Quiz / tour banners live in a normal-flow strip above the canvas, never
+  // as absolute overlays: the overlay banners never rendered live, and the
+  // overlay ViewerControls sat below the fold.
+  const showTopStrip = viewer.quiz3D.mode === 'find' || !!(activeTour && tourStep)
+
   return (
     <div className="viewer-area">
+      {showTopStrip && (
+        <div className="viewer-top-strip">
+          {viewer.quiz3D.mode === 'find' && (
+            <div className="quiz3d-banner" role="status">
+              <span>
+                Find it in 3D: <strong>{viewer.quiz3D.targetLabel ?? viewer.quiz3D.targetId ?? '…'}</strong> — click it in the viewer
+              </span>
+              {viewer.quiz3D.lastAnswer && (
+                <span style={{ color: viewer.quiz3D.lastAnswer.correct ? '#2ecc71' : '#e74c3c', fontWeight: 700 }}>
+                  {viewer.quiz3D.lastAnswer.correct ? 'Correct!' : 'Not that one — try again'}
+                </span>
+              )}
+              <button className="btn btn-ghost btn-sm" onClick={clearQuiz3D}>Exit</button>
+            </div>
+          )}
+          {activeTour && tourStep && (
+            <div className="tour-bar" role="status">
+              <div style={{ flex: 1 }}>
+                <strong>{activeTour.title}</strong>
+                <span style={{ marginLeft: '8px', color: 'var(--color-text-muted)' }}>
+                  Step {viewer.tourStep + 1} of {activeTour.steps.length}
+                </span>
+                <div style={{ marginTop: '4px' }}>{tourStep.note}</div>
+              </div>
+              <button className="btn btn-secondary btn-sm" onClick={prevTourStep} disabled={viewer.tourStep === 0}>
+                Previous
+              </button>
+              <button className="btn btn-primary btn-sm" onClick={nextTourStep}>
+                {viewer.tourStep === activeTour.steps.length - 1 ? 'Finish' : 'Next'}
+              </button>
+              <button className="btn btn-ghost btn-sm" onClick={exitTour}>Exit tour</button>
+            </div>
+          )}
+        </div>
+      )}
+      <div className="viewer-canvas-wrap">
       <Canvas
-        camera={{ position: [0, 0, 6.5] }}
+        camera={{ position: [0, -1, 16], fov: 40 }}
         gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true }}
         shadows={true}
         performance={{ min: 0.5, max: 2 }}
@@ -1760,48 +1937,14 @@ export function ViewerArea() {
         </div>
       )}
 
-      {/* "Find it" quiz banner: the target name and the last answer. */}
-      {viewer.quiz3D.mode === 'find' && (
-        <div className="quiz3d-banner" role="status">
-          <span>
-            Find it in 3D: <strong>{viewer.quiz3D.targetLabel}</strong> — click it in the viewer
-          </span>
-          {viewer.quiz3D.lastAnswer && (
-            <span style={{ color: viewer.quiz3D.lastAnswer.correct ? '#2ecc71' : '#e74c3c', fontWeight: 700 }}>
-              {viewer.quiz3D.lastAnswer.correct ? 'Correct!' : 'Not that one — try again'}
-            </span>
-          )}
-          <button className="btn btn-ghost btn-sm" onClick={clearQuiz3D}>Exit</button>
-        </div>
-      )}
-
-      {/* Guided tour bar: step note + Prev / Next / Exit. */}
-      {activeTour && tourStep && (
-        <div className="tour-bar" role="status">
-          <div style={{ flex: 1 }}>
-            <strong>{activeTour.title}</strong>
-            <span style={{ marginLeft: '8px', color: 'var(--color-text-muted)' }}>
-              Step {viewer.tourStep + 1} of {activeTour.steps.length}
-            </span>
-            <div style={{ marginTop: '4px' }}>{tourStep.note}</div>
-          </div>
-          <button className="btn btn-secondary btn-sm" onClick={prevTourStep} disabled={viewer.tourStep === 0}>
-            Previous
-          </button>
-          <button className="btn btn-primary btn-sm" onClick={nextTourStep}>
-            {viewer.tourStep === activeTour.steps.length - 1 ? 'Finish' : 'Next'}
-          </button>
-          <button className="btn btn-ghost btn-sm" onClick={exitTour}>Exit tour</button>
-        </div>
-      )}
+      <LayerControls activeLayers={activeLayers} />
+      </div>
 
       <ViewerControls
         currentView={viewer.currentView}
         onViewChange={setCurrentView}
         availableViews={availableViews}
       />
-
-      <LayerControls activeLayers={activeLayers} />
     </div>
   )
 }
