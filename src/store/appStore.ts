@@ -17,6 +17,50 @@ import type {
   AppState,
 } from '../types/anatomy'
 
+const SPECIES_LABELS: Record<SpeciesCategory, string> = {
+  equine: 'Horse',
+  bovine: 'Cattle',
+  buffalo: 'Buffalo',
+  ovine: 'Sheep',
+  caprine: 'Goat',
+  camelid: 'Camel',
+  canine: 'Dog',
+  porcine: 'Pig',
+}
+
+const REGION_LABELS: Record<AnatomicalRegion, string> = {
+  shoulder: 'Shoulder',
+  brachium: 'Brachium',
+  antebrachium: 'Antebrachium',
+  carpus: 'Carpus',
+  metacarpus: 'Metacarpus',
+  digits: 'Digits',
+}
+
+// Breadcrumbs are derived from the species + region, never left empty:
+// the breadcrumb used to read "Select a species to begin" even with a
+// species selected, because nothing ever populated it.
+function breadcrumbsFor(species: SpeciesCategory | null, region: AnatomicalRegion | null) {
+  if (!species) return []
+  const crumbs: BreadcrumbItem[] = [
+    {
+      label: SPECIES_LABELS[species],
+      path: `/species/${species}`,
+      type: 'species' as const,
+      dataId: species,
+    },
+  ]
+  if (region) {
+    crumbs.push({
+      label: REGION_LABELS[region],
+      path: `/species/${species}/${region}`,
+      type: 'region' as const,
+      dataId: region,
+    })
+  }
+  return crumbs
+}
+
 interface AppStore extends AppState {
   // Viewer actions
   setSelectedSpecies: (species: SpeciesCategory | null) => void
@@ -153,24 +197,29 @@ export const useAppStore = create<AppStore>()(
 
       // Viewer actions
       setSelectedSpecies: (species) =>
-        set((state) => ({
-          viewer: {
-            ...state.viewer,
-            selectedSpecies: species,
-            // Picking a species with no region selected left the 3D viewer
-            // blank (ThoracicLimbModel renders nothing without a region),
-            // so users thought the 3D was broken. Default to the first
-            // region so bones appear immediately. A region already chosen
-            // is kept, so switching species compares the same region.
-            selectedRegion: species
-              ? (state.viewer.selectedRegion ?? 'shoulder')
-              : state.viewer.selectedRegion,
-          },
-        })),
+        set((state) => {
+          const region = species
+            ? (state.viewer.selectedRegion ?? 'shoulder')
+            : state.viewer.selectedRegion
+          return {
+            viewer: {
+              ...state.viewer,
+              selectedSpecies: species,
+              // Picking a species with no region selected left the 3D viewer
+              // blank (ThoracicLimbModel renders nothing without a region),
+              // so users thought the 3D was broken. Default to the first
+              // region so bones appear immediately. A region already chosen
+              // is kept, so switching species compares the same region.
+              selectedRegion: region,
+            },
+            breadcrumbs: breadcrumbsFor(species, region),
+          }
+        }),
 
       setSelectedRegion: (region) =>
         set((state) => ({
           viewer: { ...state.viewer, selectedRegion: region },
+          breadcrumbs: breadcrumbsFor(state.viewer.selectedSpecies, region),
         })),
 
       setSelectedStructure: (structureId) =>
@@ -186,26 +235,38 @@ export const useAppStore = create<AppStore>()(
         set((state) => {
           const species = state.viewer.selectedSpecies ?? 'equine'
           if (structureType === 'bone') {
+            const bone = anatomicalDatabase.getBone(structureId, species) ?? null
+            // Fly-to looks the structure up in the current region, so
+            // selecting a structure from another region left the camera
+            // behind (and, after a saved-view restore, on a blank viewer).
+            // Move to the structure's own region first.
+            const region = bone?.region ?? state.viewer.selectedRegion
             return {
               viewer: {
                 ...state.viewer,
                 selectedStructure: structureId,
+                selectedRegion: region,
                 cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
               },
-              currentBone: anatomicalDatabase.getBone(structureId, species) ?? null,
+              breadcrumbs: breadcrumbsFor(species, region),
+              currentBone: bone,
               currentMuscle: null,
               currentSystemItem: null,
               ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
             }
           }
+          const muscle = anatomicalDatabase.getMuscle(structureId, species) ?? null
+          const muscleRegion = muscle?.region ?? state.viewer.selectedRegion
           return {
             viewer: {
               ...state.viewer,
               selectedStructure: structureId,
+              selectedRegion: muscleRegion,
               cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
             },
+            breadcrumbs: breadcrumbsFor(species, muscleRegion),
             currentBone: null,
-            currentMuscle: anatomicalDatabase.getMuscle(structureId, species) ?? null,
+            currentMuscle: muscle,
             currentSystemItem: null,
             ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
           }
@@ -214,19 +275,25 @@ export const useAppStore = create<AppStore>()(
       // Select a system item (joint / nerve / artery / hoof): resolve it
       // from systems.ts and open the info panel on its detail view.
       selectSystemItem: (systemItemId) =>
-        set((state) => ({
-          viewer: {
-            ...state.viewer,
-            selectedStructure: systemItemId,
-            // Joint spheres fly the camera too (nerve/artery items resolve
-            // to no 3D position, so the controller falls back to the view).
-            cameraCommand: { kind: 'focus', structureId: systemItemId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
-          },
-          currentBone: null,
-          currentMuscle: null,
-          currentSystemItem: anatomicalDatabase.getSystemItem(systemItemId) ?? null,
-          ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
-        })),
+        set((state) => {
+          const systemItem = anatomicalDatabase.getSystemItem(systemItemId) ?? null
+          const region = systemItem?.region ?? state.viewer.selectedRegion
+          return {
+            viewer: {
+              ...state.viewer,
+              selectedStructure: systemItemId,
+              selectedRegion: region,
+              // Joint spheres fly the camera too (nerve/artery items resolve
+              // to no 3D position, so the controller falls back to the view).
+              cameraCommand: { kind: 'focus', structureId: systemItemId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+            },
+            breadcrumbs: breadcrumbsFor(state.viewer.selectedSpecies, region),
+            currentBone: null,
+            currentMuscle: null,
+            currentSystemItem: systemItem,
+            ui: { ...state.ui, panelOpen: true, panelType: 'info' as const },
+          }
+        }),
 
       setSelectedLandmark: (landmarkId) =>
         set((state) => ({
@@ -319,12 +386,23 @@ export const useAppStore = create<AppStore>()(
         })),
 
       requestFocus: (structureId) =>
-        set((state) => ({
-          viewer: {
-            ...state.viewer,
-            cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
-          },
-        })),
+        set((state) => {
+          const species = state.viewer.selectedSpecies ?? 'equine'
+          const record =
+            anatomicalDatabase.getBone(structureId, species) ??
+            anatomicalDatabase.getMuscle(structureId, species) ??
+            anatomicalDatabase.getSystemItem(structureId) ??
+            null
+          const region = record?.region ?? state.viewer.selectedRegion
+          return {
+            viewer: {
+              ...state.viewer,
+              selectedRegion: region,
+              cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+            },
+            breadcrumbs: breadcrumbsFor(species, region),
+          }
+        }),
 
       setQuiz3D: (quiz) =>
         set((state) => ({
