@@ -30,6 +30,21 @@ interface AppStore extends AppState {
   toggleTransparentStructure: (structureId: string) => void
   clearTransparentStructures: () => void
   toggleLabels: () => void
+  toggleHiddenStructure: (structureId: string) => void
+  clearHiddenStructures: () => void
+  setDissectTool: (tool: 'select' | 'hide' | 'fade') => void
+  toggleXray: () => void
+  toggleAttachments: () => void
+  setExplodeFactor: (factor: number) => void
+  requestFocus: (structureId: string) => void
+  setQuiz3D: (quiz: { mode: 'find' | 'identify' | null; targetId?: string | null; targetLabel?: string | null }) => void
+  answerQuiz3D: (clickedId: string) => void
+  clearQuiz3D: () => void
+  startTour: (tourId: string) => void
+  setTourStep: (step: number) => void
+  nextTourStep: () => void
+  prevTourStep: () => void
+  exitTour: () => void
   setCameraPosition: (position: [number, number, number]) => void
   setCameraTarget: (target: [number, number, number]) => void
   resetViewer: () => void
@@ -91,9 +106,18 @@ const defaultViewerState: ViewerState = {
   activeLayers: ['bones', 'muscles', 'joints', 'tendons', 'neurovascular'],
   isolatedStructure: null,
   transparentStructures: [],
+  hiddenStructures: [],
   labelsVisible: true,
   cameraPosition: [0, 0, 5],
   cameraTarget: [0, 0, 0],
+  cameraCommand: null,
+  dissectTool: 'select',
+  xrayMode: false,
+  showAttachments: false,
+  explodeFactor: 0,
+  quiz3D: { mode: null, targetId: null, targetLabel: null, lastAnswer: null },
+  activeTour: null,
+  tourStep: 0,
 }
 
 const defaultComparisonState: ComparisonState = {
@@ -163,7 +187,11 @@ export const useAppStore = create<AppStore>()(
           const species = state.viewer.selectedSpecies ?? 'equine'
           if (structureType === 'bone') {
             return {
-              viewer: { ...state.viewer, selectedStructure: structureId },
+              viewer: {
+                ...state.viewer,
+                selectedStructure: structureId,
+                cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+              },
               currentBone: anatomicalDatabase.getBone(structureId, species) ?? null,
               currentMuscle: null,
               currentSystemItem: null,
@@ -171,7 +199,11 @@ export const useAppStore = create<AppStore>()(
             }
           }
           return {
-            viewer: { ...state.viewer, selectedStructure: structureId },
+            viewer: {
+              ...state.viewer,
+              selectedStructure: structureId,
+              cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+            },
             currentBone: null,
             currentMuscle: anatomicalDatabase.getMuscle(structureId, species) ?? null,
             currentSystemItem: null,
@@ -183,7 +215,13 @@ export const useAppStore = create<AppStore>()(
       // from systems.ts and open the info panel on its detail view.
       selectSystemItem: (systemItemId) =>
         set((state) => ({
-          viewer: { ...state.viewer, selectedStructure: systemItemId },
+          viewer: {
+            ...state.viewer,
+            selectedStructure: systemItemId,
+            // Joint spheres fly the camera too (nerve/artery items resolve
+            // to no 3D position, so the controller falls back to the view).
+            cameraCommand: { kind: 'focus', structureId: systemItemId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+          },
           currentBone: null,
           currentMuscle: null,
           currentSystemItem: anatomicalDatabase.getSystemItem(systemItemId) ?? null,
@@ -197,7 +235,11 @@ export const useAppStore = create<AppStore>()(
 
       setCurrentView: (view) =>
         set((state) => ({
-          viewer: { ...state.viewer, currentView: view },
+          viewer: {
+            ...state.viewer,
+            currentView: view,
+            cameraCommand: { kind: 'view', view, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+          },
           comparison: { ...state.comparison, currentView: view },
         })),
 
@@ -241,6 +283,110 @@ export const useAppStore = create<AppStore>()(
           viewer: { ...state.viewer, labelsVisible: !state.viewer.labelsVisible },
         })),
 
+      toggleHiddenStructure: (structureId) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            hiddenStructures: state.viewer.hiddenStructures.includes(structureId)
+              ? state.viewer.hiddenStructures.filter((s) => s !== structureId)
+              : [...state.viewer.hiddenStructures, structureId],
+          },
+        })),
+
+      clearHiddenStructures: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, hiddenStructures: [] },
+        })),
+
+      setDissectTool: (tool) =>
+        set((state) => ({
+          viewer: { ...state.viewer, dissectTool: tool },
+        })),
+
+      toggleXray: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, xrayMode: !state.viewer.xrayMode },
+        })),
+
+      toggleAttachments: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, showAttachments: !state.viewer.showAttachments },
+        })),
+
+      setExplodeFactor: (factor) =>
+        set((state) => ({
+          viewer: { ...state.viewer, explodeFactor: factor },
+        })),
+
+      requestFocus: (structureId) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            cameraCommand: { kind: 'focus', structureId, nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
+          },
+        })),
+
+      setQuiz3D: (quiz) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            quiz3D: {
+              mode: quiz.mode,
+              targetId: quiz.targetId ?? null,
+              targetLabel: quiz.targetLabel ?? null,
+              lastAnswer: null,
+            },
+          },
+        })),
+
+      answerQuiz3D: (clickedId) =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            quiz3D: {
+              ...state.viewer.quiz3D,
+              lastAnswer: {
+                correct: state.viewer.quiz3D.targetId === clickedId,
+                clickedId,
+                nonce: (state.viewer.quiz3D.lastAnswer?.nonce ?? 0) + 1,
+              },
+            },
+          },
+        })),
+
+      clearQuiz3D: () =>
+        set((state) => ({
+          viewer: {
+            ...state.viewer,
+            quiz3D: { mode: null, targetId: null, targetLabel: null, lastAnswer: null },
+          },
+        })),
+
+      startTour: (tourId) =>
+        set((state) => ({
+          viewer: { ...state.viewer, activeTour: tourId, tourStep: 0 },
+        })),
+
+      setTourStep: (step) =>
+        set((state) => ({
+          viewer: { ...state.viewer, tourStep: step },
+        })),
+
+      nextTourStep: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, tourStep: state.viewer.tourStep + 1 },
+        })),
+
+      prevTourStep: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, tourStep: Math.max(0, state.viewer.tourStep - 1) },
+        })),
+
+      exitTour: () =>
+        set((state) => ({
+          viewer: { ...state.viewer, activeTour: null, tourStep: 0 },
+        })),
+
       setCameraPosition: (position) =>
         set((state) => ({
           viewer: { ...state.viewer, cameraPosition: position },
@@ -263,10 +409,17 @@ export const useAppStore = create<AppStore>()(
             currentView: 'lateral',
             cameraPosition: [0, 0, 5],
             cameraTarget: [0, 0, 0],
+            cameraCommand: { kind: 'home', nonce: (state.viewer.cameraCommand?.nonce ?? 0) + 1 },
             selectedStructure: null,
             selectedLandmark: null,
             isolatedStructure: null,
             transparentStructures: [],
+            hiddenStructures: [],
+            xrayMode: false,
+            explodeFactor: 0,
+            quiz3D: { mode: null, targetId: null, targetLabel: null, lastAnswer: null },
+            activeTour: null,
+            tourStep: 0,
           },
           currentBone: null,
           currentMuscle: null,
