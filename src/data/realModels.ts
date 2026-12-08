@@ -31,6 +31,18 @@
 //   MorphoSource (free account + open-download STL, then convert to GLB)
 //   or another source. No real tendon / vessel / nerve models were found
 //   downloadable anywhere — those layers stay procedural for now.
+//
+// UPDATE 2026-12-08 (bone hunt): buffalo scapula + humerus + middle
+//   phalanx came from the SAME author's Zenodo mirror (Digital Reference
+//   Archaeozoological Collection, Inst. of Archaeology and Ethnology,
+//   Polish Academy of Sciences — CC BY 4.0 on Zenodo; the author lists
+//   CC BY-NC-ND on his Sketchfab copies, the Zenodo CC BY copy is used).
+//   Buffalo radius+ulna is one fused mesh — staged but NOT wired (see
+//   the pending entries below). Sketchfab downloads are BLOCKED as of
+//   2026-12-08: /v3/models/{uid}/download returns 401 even with the
+//   token (the api.sketchfab.com approval grant expired 2026-12-07).
+//   The 41-model batch (hidden_files/bone-hunt/download_batch.tsv)
+//   cannot run until Mo re-approves the api.sketchfab.com access card.
 
 import type { ModelAsset } from '../types/anatomy'
 
@@ -123,6 +135,61 @@ export const REAL_MODELS: RealModelEntry[] = [
     license: 'Sketchfab — download disabled by owner',
     externalId: '47eb26eec5b34e259a1d21de222d9240',
     notes: 'NOT downloadable from Sketchfab (isDownloadable: false). Needs MorphoSource or another source.',
+  },
+  // --- Buffalo (Bubalus bubalis) bones — PiotrOsypinski, Digital Reference
+  // Archaeozoological Collection, via Zenodo (CC BY 4.0). Photogrammetry
+  // (Agisoft Metashape), adult female skeleton. All simplified to 5% of
+  // triangles with gltf-transform (see hidden_files/bone-hunt/downloads/
+  // for the raw GLBs). Staged + wired 2026-12-08.
+  {
+    species: 'buffalo',
+    structureId: 'scapula',
+    path: '/models/bones/buffalo/scapula.glb',
+    status: 'available',
+    source: 'Digital Reference Archaeozoological Collection, Inst. of Archaeology and Ethnology, Polish Academy of Sciences (PiotrOsypinski), via Zenodo',
+    license: 'CC BY 4.0 (Zenodo record 10294842; same author lists CC BY-NC-ND on Sketchfab)',
+    externalId: 'ade07ff164994026a1f310d421ef1b02',
+    notes: 'Left scapula, adult female Bubalus bubalis. Simplified to 5% triangles (9,967 tris, 552 KB).',
+  },
+  {
+    species: 'buffalo',
+    structureId: 'humerus',
+    path: '/models/bones/buffalo/humerus.glb',
+    status: 'available',
+    source: 'Digital Reference Archaeozoological Collection, Inst. of Archaeology and Ethnology, Polish Academy of Sciences (PiotrOsypinski), via Zenodo',
+    license: 'CC BY 4.0 (Zenodo record 10363932; same author lists CC BY-NC-ND on Sketchfab)',
+    externalId: '189846ede17740bb8c07c8441a4f2d62',
+    notes: 'Left humerus, adult female Bubalus bubalis. Simplified to 5% triangles (6,894 tris, 322 KB).',
+  },
+  {
+    species: 'buffalo',
+    structureId: 'middle-phalanx-3',
+    path: '/models/bones/buffalo/middle-phalanx-3.glb',
+    status: 'available',
+    source: 'Digital Reference Archaeozoological Collection, Inst. of Archaeology and Ethnology, Polish Academy of Sciences (PiotrOsypinski), via Zenodo',
+    license: 'CC BY 4.0 (Zenodo record 10256023; same author lists CC BY-NC-ND on Sketchfab)',
+    externalId: 'b8436da1c4f248bc9f122aa063649c95',
+    notes: 'CAVEAT: record calls it "II Phalanx" (= middle phalanx in archaeozoological numbering); ~4 cm size fits a middle phalanx. Digit (III vs IV) and fore- vs hindlimb are NOT stated on the record — wired to middle-phalanx-3 (main digit) as best guess; fore/hind middle phalanges are near-identical. Simplified to 5% triangles (3,000 tris, 129 KB).',
+  },
+  {
+    species: 'buffalo',
+    structureId: 'radius',
+    path: '/models/bones/buffalo/radius-ulna.glb',
+    status: 'pending',
+    source: 'Digital Reference Archaeozoological Collection, Inst. of Archaeology and Ethnology, Polish Academy of Sciences (PiotrOsypinski), via Zenodo',
+    license: 'CC BY 4.0 (Zenodo record 10282566; same author lists CC BY-NC-ND on Sketchfab)',
+    externalId: 'd016a23297944f2db6a6f92625f39bf0',
+    notes: 'FUSED radius+ulna in ONE mesh (single primitive, cannot split by mesh). File staged as radius-ulna.glb (4,736 tris, 197 KB) but NOT wired: wiring it to radius alone would leave a procedural ulna overlapping the fused ulna. Needs a viewer change (hide the procedural ulna when a fused radioulna is available) or manual segmentation before flipping to available.',
+  },
+  {
+    species: 'buffalo',
+    structureId: 'ulna',
+    path: '/models/bones/buffalo/radius-ulna.glb',
+    status: 'pending',
+    source: 'Digital Reference Archaeozoological Collection, Inst. of Archaeology and Ethnology, Polish Academy of Sciences (PiotrOsypinski), via Zenodo',
+    license: 'CC BY 4.0 (Zenodo record 10282566; same author lists CC BY-NC-ND on Sketchfab)',
+    externalId: 'd016a23297944f2db6a6f92625f39bf0',
+    notes: 'Same fused radius+ulna mesh as the radius entry above — see its note. Do not flip to available independently.',
   },
 ]
 

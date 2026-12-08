@@ -5,7 +5,10 @@
 import type { AnatomicalRegion, AnatomicalView, SpeciesCategory } from '../types/anatomy'
 
 export interface TourStep {
-  species: SpeciesCategory
+  // Optional: when absent, the tour follows the species the user already
+  // picked. Steps used to hardcode 'equine', so every tour step said
+  // "Horse" even with Dog selected.
+  species?: SpeciesCategory
   region: AnatomicalRegion
   view: AnatomicalView
   structureId?: string
@@ -27,32 +30,28 @@ export const TOURS: Tour[] = [
     description: 'Start at the scapula, meet the rotator-cuff muscles, and finish at the shoulder joint.',
     steps: [
       {
-        species: 'equine',
-        region: 'shoulder',
+          region: 'shoulder',
         view: 'lateral',
         structureId: 'scapula',
         structureType: 'bone',
-        note: 'The scapula — a flat triangular blade. In the horse its spine divides the lateral surface in a 1:2 ratio, and there is no acromion.',
+        note: 'The scapula — a flat triangular blade. Its spine divides the lateral surface into the supraspinous and infraspinous fossae.',
       },
       {
-        species: 'equine',
-        region: 'shoulder',
+          region: 'shoulder',
         view: 'lateral',
         structureId: 'supraspinatus',
         structureType: 'muscle',
         note: 'Supraspinatus fills the supraspinous fossa, above the spine. Its tendon runs to the greater tubercle of the humerus.',
       },
       {
-        species: 'equine',
-        region: 'shoulder',
+          region: 'shoulder',
         view: 'medial',
         structureId: 'subscapularis',
         structureType: 'muscle',
         note: 'Subscapularis covers the whole medial (costal) surface of the scapula — flip to the medial view to see it.',
       },
       {
-        species: 'equine',
-        region: 'shoulder',
+          region: 'shoulder',
         view: 'threeQuarter',
         structureId: 'shoulder-joint',
         structureType: 'joint',
@@ -66,48 +65,42 @@ export const TOURS: Tour[] = [
     description: 'One bone per region, from the shoulder to the hoof — the whole thoracic limb in six stops.',
     steps: [
       {
-        species: 'equine',
-        region: 'shoulder',
+          region: 'shoulder',
         view: 'lateral',
         structureId: 'scapula',
         structureType: 'bone',
         note: 'Top of the limb: the scapula, the only bone of the shoulder region.',
       },
       {
-        species: 'equine',
-        region: 'brachium',
+          region: 'brachium',
         view: 'cranial',
         structureId: 'humerus',
         structureType: 'bone',
         note: 'The humerus — the long bone of the arm, with the greater tubercle laterally and the deltoid tuberosity mid-shaft.',
       },
       {
-        species: 'equine',
-        region: 'antebrachium',
+          region: 'antebrachium',
         view: 'cranial',
         structureId: 'radius',
         structureType: 'bone',
         note: 'The radius carries the weight in the forearm; the ulna lies behind it, its olecranon forming the point of the elbow.',
       },
       {
-        species: 'equine',
-        region: 'carpus',
+          region: 'carpus',
         view: 'dorsal',
         structureId: 'radial-carpal',
         structureType: 'bone',
         note: 'The carpus: two rows of small cuboidal bones. The radial carpal sits on the medial side of the proximal row.',
       },
       {
-        species: 'equine',
-        region: 'metacarpus',
+          region: 'metacarpus',
         view: 'dorsal',
         structureId: 'metacarpal-3',
         structureType: 'bone',
-        note: 'The cannon bone (MC III) — in the horse the third metacarpal does all the work; MC II and IV are the small splint bones.',
+        note: 'The third metacarpal (MC III) — the main weight-bearing metacarpal of the digit; in the horse it is the cannon bone, with MC II and IV reduced to splint bones.',
       },
       {
-        species: 'equine',
-        region: 'digits',
+          region: 'digits',
         view: 'dorsal',
         structureId: 'proximal-phalanx-3',
         structureType: 'bone',
